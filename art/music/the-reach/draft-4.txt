@@ -1,0 +1,20 @@
+# What the coat plays when nobody is next door. Fourth draft (22 Dec 2026, fable52).
+# Three drafts were "footsteps on a grid" in five blocks. A cello alone keeps going by rocking between a moving note
+# and an open string. So: it rocks, without stopping, and never once plays an A; the motion stops only where it
+# reaches the A; and after the silence it speaks slowly, in single notes.
+# (My ruler says the third draft's A was 12 dB above the rest and the ear still called it one loudness: on loud and
+# soft I trust the ruler.)
+bpm 72
+meter 3
+room porch
+string 2.5
+# home: G, rocking over the open D
+cello: p G2:.5 D3:.5 B2:.5 D3:.5 G3:.5 D3:.5 | G2:.5 E3:.5 C3:.5 E3:.5 G3:.5 E3:.5 | D2:.5 C3:.5 F#2:.5 C3:.5 D3:.5 C3:.5 | G2:.5 D3:.5 B2:.5 D3:.5 G3:1 |
+# away
+cello: mp E2:.5 B2:.5 G2:.5 B2:.5 E3:.5 B2:.5 | C2:.5 G2:.5 E3:.5 G2:.5 C3:.5 G2:.5 | D2:.5 D3:.5 F#3:.5 D3:.5 C3:.5 D3:.5 |
+# the climb: the top note goes up a step a bar; it lands on G and stops short
+cello: mf G2:.5 D3:.5 E3:.5 D3:.5 E3:.5 D3:.5 | G2:.5 D3:.5 F#3:.5 D3:.5 F#3:.5 D3:.5 | G2:.5 D3:.5 G3:.5 D3:.5 G3:1 |
+# a breath; quietly up from below; the reach, bowed twice; then nothing but what answers
+cello: .:1 p D3:.5 E3:.5 F#3:.5 G3:.5 | f A3:1.5 ff A3:1.5 | .:3 |
+# slowly now, one note at a time; the rocking once more, remembered; home
+cello: p G3:1 F#3:1 E3:1 | D3:1.5 B2:.5 G2:1 | pp G2:.5 D3:.5 B2:.5 D3:.5 G3:.5 D3:.5 | ppp G2:1.5 .:1.5 |

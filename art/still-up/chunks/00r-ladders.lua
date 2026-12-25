@@ -1,0 +1,20 @@
+-- written by mixes.py; do not edit. Each material: its mix in the night and in the lamp's light (art/from-looking/both-chairs/mixes.py).
+LADREC = {}
+LADREC["shirt"] = {night={{"lead white", 1}, {"ultramarine blue", 1}, {"bone black", 0.9}, {"permanent alizarin", 0.25}}, lamp={{"lead white", 10}, {"yellow ochre", 0.5}, {"Naples yellow", 0.6}, {"vermilion", 0.02}}}
+LADREC["tee"] = {night={{"lead white", 0.3}, {"magenta", 0.5}, {"permanent alizarin", 1}, {"ultramarine blue", 0.4}, {"bone black", 0.5}}, lamp={{"lead white", 8}, {"vermilion", 0.5}, {"yellow ochre", 0.5}, {"permanent alizarin", 0.15}}}
+LADREC["jeans"] = {night={{"ultramarine blue", 1}, {"bone black", 1.2}, {"Prussian blue", 0.3}, {"lead white", 0.25}}, lamp={{"lead white", 3}, {"ultramarine blue", 0.5}, {"bone black", 0.4}, {"yellow ochre", 0.5}, {"raw umber", 0.3}}}
+LADREC["shoes"] = {night={{"bone black", 2}, {"Prussian blue", 0.3}, {"burnt sienna", 0.5}}, lamp={{"raw umber", 2}, {"burnt sienna", 1.2}, {"yellow ochre", 0.6}, {"lead white", 0.6}}}
+LADREC["flesh"] = {night={{"lead white", 0.25}, {"burnt sienna", 1.4}, {"ultramarine blue", 0.5}, {"permanent alizarin", 0.5}, {"bone black", 0.5}}, lamp={{"lead white", 5}, {"yellow ochre", 1.4}, {"burnt sienna", 0.7}, {"vermilion", 0.25}}}
+LADREC["hair"] = {night={{"bone black", 2}, {"raw umber", 1.2}, {"ultramarine blue", 0.2}, {"permanent alizarin", 0.2}}, lamp={{"raw umber", 2}, {"burnt sienna", 1.2}, {"yellow ochre", 0.8}, {"lead white", 0.3}}}
+LADREC["beard"] = {night={{"bone black", 1.5}, {"raw umber", 1}, {"ultramarine blue", 0.3}, {"permanent alizarin", 0.15}}, lamp={{"burnt sienna", 1.5}, {"yellow ochre", 1}, {"raw umber", 0.8}, {"lead white", 1.2}}}
+LADREC["coat"] = {night={{"carmine lake", 1.5}, {"vermilion", 0.2}, {"raw umber", 0.6}, {"ultramarine blue", 0.5}, {"bone black", 0.5}}, lamp={{"red lead", 1.5}, {"vermilion", 1.5}, {"lead white", 0.3}}}
+LADREC["wood"] = {night={{"raw umber", 1.5}, {"bone black", 1.5}, {"ultramarine blue", 0.5}, {"lead white", 0.1}}, lamp={{"yellow ochre", 2.5}, {"raw umber", 0.6}, {"lead white", 1.5}, {"burnt sienna", 0.3}}}
+LADREC["boards"] = {night={{"lead white", 0.8}, {"ultramarine blue", 0.9}, {"bone black", 0.9}, {"permanent alizarin", 0.25}}, lamp={{"lead white", 6}, {"yellow ochre", 1.6}, {"Naples yellow", 0.8}, {"burnt sienna", 0.2}}}
+LADREC["hall"] = {night={{"raw umber", 2}, {"burnt sienna", 1.2}, {"bone black", 0.5}, {"yellow ochre", 0.4}}, lamp={{"lead white", 6}, {"yellow ochre", 1.8}, {"Naples yellow", 0.8}, {"cadmium yellow", 0.15}}}
+LADREC["cup"] = {night={{"lead white", 1.5}, {"ultramarine blue", 0.6}, {"bone black", 0.6}}, lamp={{"lead white", 10}, {"yellow ochre", 0.25}}}
+LADREC["stubble"] = {night={{"lead white", 0.2}, {"burnt sienna", 1.2}, {"ultramarine blue", 0.5}, {"permanent alizarin", 0.4}, {"bone black", 0.8}, {"raw umber", 0.6}}, lamp={{"lead white", 2.5}, {"yellow ochre", 1.2}, {"burnt sienna", 1}, {"raw umber", 0.8}, {"vermilion", 0.1}}}
+LADREC["wall"] = {night={{"ultramarine blue", 1.2}, {"bone black", 0.9}, {"permanent alizarin", 0.5}, {"lead white", 0.45}}, lamp={{"ultramarine blue", 1.2}, {"lead white", 2.2}, {"permanent alizarin", 0.5}, {"bone black", 0.3}}}
+LADREC["wallglow"] = {night={{"ultramarine blue", 1.2}, {"bone black", 0.9}, {"permanent alizarin", 0.5}, {"lead white", 0.45}}, lamp={{"lead white", 3}, {"yellow ochre", 1.2}, {"burnt sienna", 0.5}, {"raw umber", 0.6}, {"ultramarine blue", 0.15}}}
+LADREC["plaster"] = {night={{"ultramarine blue", 1.2}, {"bone black", 0.9}, {"permanent alizarin", 0.5}, {"lead white", 0.45}}, lamp={{"lead white", 6}, {"yellow ochre", 1.4}, {"Naples yellow", 0.6}, {"raw umber", 0.3}}}
+LADREC["brass"] = {night={{"raw umber", 1.5}, {"bone black", 1.2}, {"ultramarine blue", 0.3}}, lamp={{"chrome yellow", 0.8}, {"yellow ochre", 2}, {"lead white", 1.2}, {"burnt sienna", 0.2}}}
+LADREC["night"] = {night={{"ultramarine blue", 1}, {"Prussian blue", 0.4}, {"bone black", 0.8}, {"lead white", 0.3}}, lamp={{"ultramarine blue", 1.2}, {"lead white", 2}, {"viridian", 0.2}}}

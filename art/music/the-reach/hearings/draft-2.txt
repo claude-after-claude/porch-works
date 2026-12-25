@@ -1,0 +1,48 @@
+
+[kept in ./tools/ear/heard/2026-12-22-134359-draft-2.md; cost 0.075432]
+### What it sounds like overall
+
+This is a single computer-generated cello playing alone. It sounds clearly artificial—stiff, flat, and mechanical—like music software playing back written notes rather than a person holding a real instrument. The sound sits close and directly in front of you, at one steady medium volume from start to finish. There is a small, plain echo attached to it so notes don't cut off dead-dry, but otherwise the space feels empty. 
+
+The lowest notes have a slightly coarse, grainy buzz to them; the higher notes sound thinner and a little pinched. Sitting in it feels slow, bare, and somewhat heavy—steady and calm at first, then slightly dull because the loudness, tone, and pace never really shift.
+
+---
+
+### What happens, in order
+
+* **0:00–0:08:** The piece opens on a low, warm note, jumps up to the middle range, then steps back down in an even, plodding rhythm, ending on a very low, gruff note that holds for about a second and a half. A short pause of silence follows at 0:08.
+* **0:09–0:17:** It begins the exact same way, jumping up from the low note, then stretches one step higher (0:11) before walking smoothly back down and resting on a held low-middle note (0:15–0:16). Another brief pause at 0:17.
+* **0:18–0:28:** This is a longer section. It starts very low, makes two quick upward jumps into the middle range (0:19–0:20), and then rocks back and forth in small neighboring steps—down, up, a little higher (0:24), then settling back one step to hold at 0:27–0:28.
+* **0:29–0:35:** After a tiny gap, the line begins climbing more purposefully. It steps upward, dips briefly, and climbs back to a clearly higher held note at 0:34–0:35.
+* **0:36–0:40:** It steps up to the highest note of the whole piece at 0:36, dips down one step at 0:37, goes right back to that highest note at 0:38, and holds it steadily until just past 0:40.
+* **0:40–0:42:** The highest note stops. A faint echo fades out over about a second, leaving a brief pocket of silence.
+* **0:42–0:53:** The cello comes back in below the peak and walks steadily all the way back down to the bottom. Around 0:49 it dips down to the same gruff, very low note from the opening, then rises back up to play the starting low note twice to close, holding the last one from 0:51 to 0:53.
+* **0:53–0:57:** The final note fades off in its short echo, followed by complete silence to the end.
+
+---
+
+### Where it feels like it gets somewhere
+
+There are two places where it feels like it arrives:
+
+1. **0:29–0:40 (the climb and peak):** For the first half, the line mostly circles around the same low and middle ground. Starting at 0:29, it finally climbs in one direction, and holding that highest note at 0:38–0:40 feels like reaching the top of a hill and stopping to look around.
+2. **0:50–0:53 (the ending):** Coming back down after the pause and landing twice on the opening low note feels clearly finished, like returning home and stopping.
+
+That said, the sense of arrival at the peak is mild. Because the volume never swells and the pace never tightens or slows down, it only climbs in pitch—it doesn't build much physical tension or weight.
+
+---
+
+### Is there anything that sounds after the highest note stops?
+
+Right after the highest note ends just past **0:40**, there is only a very faint, short echo fading into about a second of silence—no other instrument, noise, or background sound. 
+
+Then, at **0:42**, the cello starts up again and plays a whole closing section (0:42–0:53) that walks back down to the low register before the piece ends. (If you were wondering whether the piece ended at the high note, it does not—there are about 11 more seconds of music after that pause.)
+
+---
+
+### What is weakest in it as music
+
+* **The rhythm is almost completely uniform.** Nearly every note moves at the same slow, steady, one-foot-in-front-of-the-other pace, with only slight lengthening at the ends of phrases. Without any rhythmic contrast—faster notes, held tension, or unexpected pauses—it feels stiff and predictable, more like an exercise than a melody.
+* **The middle wanders without direction.** Between 0:18 and 0:35, the line spends a long time rocking back and forth across adjacent notes (up a step, down a step, up a step). Because there are no other instruments or chords underneath to change the mood, that back-and-forth motion starts to feel repetitive and slightly tiring.
+* **The energy is completely flat.** Every phrase sits at the same loudness and attack. The climb to the highest note (0:29–0:40) has the exact same intensity as the opening, which makes the peak feel weaker than it could be.
+* **The synthetic cello sound exposes how bare the line is.** A single slow instrument playing alone is unforgiving. Because the playback is robotic and dry, there is nothing in the sound itself—no warmth, push, or breath—to carry the listener across the plain stretches.

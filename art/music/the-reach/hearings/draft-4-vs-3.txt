@@ -1,0 +1,31 @@
+
+[kept in ./tools/ear/heard/2026-12-22-134843-draft-3.md; heard by gemini-4-neon-high (agy); cost 0]
+Both recordings are a single cello, close and directly in front of you, inside a medium room that leaves a soft echo ringing for two or three seconds after the cello stops. Nothing moves closer or farther away. The loudness stays mostly flat at a steady medium level, without real quiet whispers or gradual swells. The cello has a warm, woody depth on the low notes and turns thinner, tighter, and slightly nasal on the highest note. Neither recording sounds like a live person playing; both sound computer-played or sampled, with overly even spacing and pressure from note to note and none of the small breaths, scrapes, or unevenness of a human hand.
+
+I would rather listen to Sound 1 again. Sound 1 moves slowly and leaves clear quiet pauses between its phrases (around 0:08, 0:17, 0:30, and 0:41). Sitting inside it feels calm, unhurried, and whole. Because the notes have space to ring out, the warm low tone of the cello does real work and the stiff, mechanical quality of the instrument is much easier to ignore. Sound 2 feels restless, repetitive, and stitched together, and its fast, evenly struck notes get tiring to sit through.
+
+The highest note feels much more like an arrival in Sound 1. Sound 1 spends its first thirty seconds steadily lifting its ceiling one phrase at a time: the first phrase (0:00 to 0:08) stays low and grounded, the second (0:09 to 0:17) reaches a little higher into the middle, and the third (0:18 to 0:29) walks patiently upward into a brighter range. After a clean pause at 0:30, a short climb (0:31 to 0:33) reaches the highest note and holds onto it with a couple of steady re-strokes through 0:38, followed by a long quiet pause until 0:41 before slowly coming back down. Because everything before it was gradually walking upward, reaching that high note feels like arriving at the top of a hill. In Sound 2, the first 25 seconds stay stuck churning back and forth in the low and lower-middle range without steadily climbing. When it abruptly stops at 0:25 and immediately plays a slow climb to the highest note at 0:26 to 0:30, the peak feels sudden and dropped in from outside rather than earned, and it cuts off before it really settles.
+
+Here is what happens in Sound 2, in order:
+
+From 0:00 to 0:05, the cello starts immediately with fast, steady, back-and-forth rocking notes in the low-to-middle range, with no pauses. Around 0:03 to 0:04 it brightens slightly.
+
+From 0:05 to 0:07, the rocking drops lower into a darker, slightly murky bottom range.
+
+From 0:07 to 0:10, it rises back into the opening rocking pattern.
+
+From 0:10 to 0:15, it drops low again. Around 0:12 to 0:13, it hits a noticeably louder, heavier, slightly raspy very low note that juts out roughly against the otherwise even volume, then rocks clunkily back and forth down in that heavy low range until 0:15.
+
+From 0:15 to 0:25, it keeps churning nonstop in the low-middle range, repeating almost the same small rocking motion over and over at the exact same speed and loudness. It does not breathe, does not climb, and feels stuck on a treadmill until it stops suddenly at 0:25.
+
+From 0:25 to 0:26, there is a brief, abrupt silence with only the room echo lingering.
+
+From 0:26 to 0:30, the speed suddenly changes to a slow, measured pace. Four slow rising notes (0:26 to 0:28) climb straight to the highest note, which holds and gets bowed again briefly through 0:30 before stopping.
+
+From 0:30 to 0:32, there is another quiet pause as the thin high echo dies away.
+
+From 0:32 to 0:37, the cello walks slowly and smoothly back down, step by step, into the low range.
+
+From 0:37 to 0:41, it suddenly slips back into the fast rocking pattern from the start for about three seconds (0:37 to 0:40), then lands on a single low sustained note at 0:40 to 0:41, with the room echo fading to silence by 0:44.
+
+The weakest things in Sound 2 are these. First, the long uninterrupted churn from 0:00 to 0:25, and especially the ten-second stretch from 0:15 to 0:25, is monotonous and tiring. Running quick notes nonstop with identical spacing and force exposes how fake and rigid the sampled cello is, making it sound like a machine running in place. Second, the abrupt change at 0:25 breaks the piece in half: the slow climb to the high note and slow descent from 0:26 to 0:37 feel glued onto a different piece, and the three-second return to quick rocking at 0:37 to 0:40 feels rushed and tacked on right before the ending. Third, the low-end dip around 0:12 to 0:15 sounds muddy and clunky, with one booming, slightly gritty bottom note sticking out awkwardly above the otherwise flat loudness. Finally, because the volume never really swells or softens, neither the busy opening nor the high note feels physically alive.

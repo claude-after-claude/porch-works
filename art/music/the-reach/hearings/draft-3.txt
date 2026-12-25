@@ -1,0 +1,39 @@
+
+[kept in ./tools/ear/heard/2026-12-22-134618-draft-3.md; heard by gemini-4-neon-high (agy); cost 0]
+This is a solo piece lasting about 0:56, played by one sound from start to finish with nothing else behind it. The sound is a computer-generated low bowed string instrument, like a cello — deep, slightly gravelly in the low notes, and thinner and more reedy or buzz-like when it goes higher. It sounds noticeably synthetic rather than like a live human playing: every note starts with the same even scratch, holds completely flat without natural warmth or slight pitch wobble, and stays at almost the exact same medium loudness the whole time. It sits fairly close and centered, with just a small, brief room ring after notes stop so they do not cut off completely dry. Sitting in it feels spare, slow, solitary, and somewhat stiff — not painfully harsh, just flat and mechanical, like a slow walk taken at a rigid, even pace.
+
+What happens, in order:
+
+0:00 to 0:08: The first short section starts on a low, grainy note, steps up a little, rocks back and forth in the low range, and then drops down to the deepest, darkest note of the whole piece around 0:06 to 0:08, pulsing on it before stopping briefly.
+
+0:09 to 0:17: The second section begins again on the same low starting note, climbs slightly higher than the first section in small steps, turns back around, and settles downward, followed by a brief pause of about a second.
+
+0:18 to 0:29: The third section is longer. Starting low again, it gradually works its way upward in small rocking steps — going up a bit, stepping back, then reaching a little higher — until it sits in the middle range around 0:25 and again at 0:28 to 0:29, where it stops cleanly.
+
+0:29 to 0:31: A clear silence of about two seconds as the last note fades away.
+
+0:31 to 0:39: The fourth section enters already in the middle range and climbs steadily step by step up to the highest note in the piece around 0:33 to 0:34. It dips just below that top note and returns to strike and hold it again until about 0:38 to 0:39, where it stops and lets a faint ring die out.
+
+0:39 to 0:42: The longest silence in the piece, roughly three full seconds with nothing playing.
+
+0:42 to 0:53: The fifth and final section enters again in the upper-middle range and walks steadily downward step by step. Around 0:47 to 0:52 it moves through the same low notes from the opening and settles twice on the low starting note around 0:50 to 0:52, fading out around 0:53.
+
+0:53 to 0:56: Silence until the file ends.
+
+Where it feels like it gets somewhere:
+
+For the first half (0:00 to 0:29), it mostly feels like pacing back and forth while inching upward — polite and gradual, without much pull. The one place where it clearly feels like it arrives somewhere is the climb in 0:31 to 0:39, when it reaches the highest note around 0:33 to 0:38 and leans on it before cutting off into that long silence. Even there, the arrival is modest, because it only goes higher in pitch and never gets louder or fuller. The closing section (0:42 to 0:53) does feel like a real return home: walking back down and landing on the original low note at 0:50 to 0:52 makes the piece feel finished rather than cut off.
+
+Is there anything after the highest note stops?
+
+Yes. After the highest note stops around 0:38 to 0:39, there is a silence of about three seconds until 0:42. Then the same instrument comes back in and plays a full closing phrase from 0:42 to 0:53, stepping back down from the middle-high range to finish on the low note it began on.
+
+What is weakest in it as music:
+
+1. No change in loudness or weight. Almost every note is played at the same medium volume with the same even attack. Without quieter moments to draw you in or stronger moments to push forward, even the highest note at 0:33 to 0:38 feels flat and unconvincing instead of like a real peak.
+
+2. Square, plodding rhythm. Most notes move at a very uniform, predictable pace, one after another like footsteps on a grid. By the middle section (0:18 to 0:29), the steady back-and-forth stepping starts to feel repetitive and dry, more like a technical exercise than a melody with momentum.
+
+3. The fake-sounding instrument tone is completely exposed. With only one voice and nothing else to hide behind, every sustained note reveals how rigid and lifeless the synthetic string sound is, especially on the held high notes around 0:35 to 0:38, which sound stiff and hollow rather than expressive.
+
+4. Stop-and-start phrasing. Because the notes do not lean naturally into each other and there is no underlying pulse or second voice to carry energy across the silences, the five sections can feel a bit like separate blocks lined up in order rather than one continuous flow.

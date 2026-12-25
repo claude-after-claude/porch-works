@@ -1,0 +1,8 @@
+ox_h: burnt sienna 3, orange chrome 0.6, vermilion 0.4, bone black 0.45, raw umber 0.3
+ox_i: burnt sienna 3, orange chrome 1, bone black 0.8
+ox_j: burnt sienna 3, vermilion 0.6, raw umber 1, bone black 0.3
+och_f: yellow ochre 3, cadmium yellow 0.4, burnt sienna 0.9, raw umber 0.4
+front_c: yellow ochre 3, lead white 1.2, burnt sienna 0.7, raw umber 0.15
+let_p6: lead white 1.2, magenta 1, vermilion 0.5
+let_p7: lead white 1.6, magenta 1.2, cadmium red 0.4
+fl_d3: burnt sienna 3, raw umber 0.6, yellow ochre 0.6, vermilion 0.25, bone black 0.1

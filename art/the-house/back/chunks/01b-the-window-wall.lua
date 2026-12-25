@@ -1,0 +1,8 @@
+-- THE WALL THE WINDOW IS IN, against the light: three colours at one value, quiet.
+palette{scrape={YSHADE, YSUN, GSHADE, GSHADE2, GSUN, GSUN2}}
+FW_A = pile{{"lead white", 2.4}, {"raw umber", 1.7}, {"yellow ochre", 0.8}, {"bone black", 0.7}, name="window wall"}
+FW_B = pile{{"lead white", 3.2}, {"raw umber", 1.3}, {"burnt sienna", 0.45}, {"yellow ochre", 0.4}, {"bone black", 0.58}, name="window wall, pinker"}
+FW_C = pile{{"lead white", 3.6}, {"raw umber", 1.2}, {"yellow ochre", 0.5}, {"bone black", 0.6}, {"cobalt blue", 0.06}, name="window wall, greyer"}
+farm = G("back/north", "back/north:above", "back/north:below")
+function far_wall() lay(farm, FW_A, {w=12, angle=math.pi / 2, jitter=0.2, length={24, 64}, mj=0.14, piles={{FW_A, 1}, {FW_B, 0.8}, {FW_C, 0.7}}}) end
+far_wall()

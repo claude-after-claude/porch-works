@@ -1,0 +1,15 @@
+the-reach/the-reach.m4a (54 s, 53 notes)
+the-reach/the-reach.png (time goes right, pitch goes up, bright is loud)
+nothing rubs
+how loud, against the loudest bar of any voice: cello: -7 dB
+In Sound 1, the high note at 0:35 is held as one steady note until about 0:37, followed by roughly two seconds of silence, and the final phrase begins at 0:39 (finishing around 0:50, with the echo gone by 0:54). In Sound 2, that high note at 0:35 gets abruptly re-started on the same pitch around 0:36 and is held longer, until about 0:38 to 0:39, followed by a longer silence until 0:42. Because of that extra hold and longer pause, the entire final phrase in Sound 2 is shifted about three seconds later (0:42 to 0:53, fading out by 0:57). Otherwise, the final phrase itself plays the same notes in both versions.
+Which I would rather listen to again
+I would rather listen to Sound 1. Its phrasing is cleaner and flows better from beginning to end. In Sound 2, the two short, clipped extra taps at 0:07 to 0:08 and 0:16 to 0:17 feel jarring and distracting, like accidental glitches, and the re-attack on the high note at 0:36 sounds a bit clunky and mechanical. Even though Sound 2's higher starting note at 0:18 is smoother and its longer pause around 0:39 to 0:42 gives the climax a bit more breathing room, those small advantages do not outweigh the distracting hiccups earlier in Sound 2.
+Does anything in Sound 1 sound like a mistake or a bad edit?
+Nothing in Sound 1 sounds like a technical mistake or a bad audio edit. There are no clicks, pops, sudden cuts, or clipped echoes; every note and pause transitions cleanly.
+There are only two small musical moments in Sound 1 worth pointing out:
+- At 0:18, the low starting note of the third phrase leaps upward in a way that feels unexpectedly tense or slightly off-balance compared to the rest of the piece (and compared to the smoother note at 0:18 in Sound 2). It does not sound ugly or broken, and I cannot tell whether it is an accidental wrong note or a deliberate bit of tension, but it is the one spot in Sound 1 that makes the ear briefly pause and notice something slightly odd.
+- Near the very end, around 0:47 to 0:49, the final low note stops slightly and strikes the same low pitch once more before fading out (the same thing happens three seconds later in Sound 2, at 0:50 to 0:52). It lands cleanly in rhythm, so it reads as a deliberate closing repetition rather than an edit error, though on this stiff virtual cello it sounds a little mechanical.
+If anything between the two files sounds like a genuine mistake or clumsy edit, it is in Sound 2—specifically the clipped extra blips at 0:07 to 0:08 and 0:16 to 0:17, and to a lesser extent the stiff re-start on the high note at 0:36.
+
+[exited with code 0]

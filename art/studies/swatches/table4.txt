@@ -1,0 +1,34 @@
+t2c: lead white 1.0, burnt sienna 2.2, raw umber 1.6, yellow ochre 0.6, bone black 0.05
+h6c: lead white 10, burnt sienna 0.12, yellow ochre 0.12, vermilion 0.06
+n4b: lead white 4, burnt sienna 0.6, yellow ochre 0.4, raw umber 0.6, vermilion 0.1, bone black 0.03
+s1c: raw umber 2, bone black 1.8, yellow ochre 1.4, viridian 0.2
+s2c: raw umber 1.4, bone black 0.9, yellow ochre 1.4, lead white 1.0, viridian 0.25
+s3c: lead white 2.8, raw umber 0.6, bone black 0.6, yellow ochre 0.8, viridian 0.2
+s4c: lead white 5, raw umber 0.3, bone black 0.4, yellow ochre 0.5, viridian 0.14
+s5c: lead white 8, raw umber 0.15, bone black 0.22, yellow ochre 0.3, viridian 0.09
+p1c: yellow ochre 2, raw umber 1.0, viridian 0.7, bone black 1.0
+p3c: lead white 4, yellow ochre 1.6, viridian 0.45, raw umber 0.1
+p4c: lead white 9, yellow ochre 1.3, viridian 0.3
+fo1c: burnt sienna 3, bone black 0.9, permanent alizarin 0.4, orange chrome 0.3
+fo5c: lead white 6, yellow ochre 2, orange chrome 0.3
+bean2: viridian 1.2, yellow ochre 2, bone black 1.2, raw umber 0.5
+tomato2: vermilion 3, orange chrome 1
+tb2b: bone black 3, lead white 1.3, raw umber 0.2
+tbwb: bone black 3, raw umber 1.2, lead white 0.6
+glare2: lead white 8, bone black 0.3, cobalt blue 0.12
+g2b: lead white 6, bone black 0.5, cobalt blue 0.1, raw umber 0.1
+g3b: lead white 10, bone black 0.08, cobalt blue 0.05
+c1b: lead white 10, cobalt blue 0.008
+c2b: lead white 4, raw umber 0.9, bone black 0.2, yellow ochre 0.15
+c3b: lead white 2, raw umber 1.6, bone black 0.4, yellow ochre 0.2
+c4b: raw umber 3, bone black 1.6, lead white 0.3
+lidb: lead white 3.4, raw umber 1.1, bone black 0.25, yellow ochre 0.15
+boxa2: lead white 1, burnt sienna 2, vermilion 0.3, raw umber 1.3
+cloth2: lead white 6, raw umber 0.9, yellow ochre 0.3
+card_a2: lead white 0.8, raw umber 2.2, yellow ochre 0.8, burnt sienna 0.5, bone black 0.1
+card_b2: lead white 0.8, raw umber 2.4, yellow ochre 0.6, bone black 0.2
+cushion2: lead white 1.5, viridian 0.6, raw umber 1.0, bone black 0.5, yellow ochre 0.2
+round_top2: lead white 3, yellow ochre 1.6, burnt sienna 0.3, raw umber 0.6
+round_edge2: raw umber 3, yellow ochre 1, burnt sienna 0.5, bone black 0.4
+bottle2: cobalt violet 3, permanent alizarin 1.2, lead white 0.4
+bottle_d2: cobalt violet 3, permanent alizarin 0.8, bone black 0.3

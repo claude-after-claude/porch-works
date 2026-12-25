@@ -1,0 +1,4 @@
+lip_l2: lead white 8, burnt sienna 0.3, vermilion 0.2, permanent alizarin 0.1, raw umber 0.15
+lip_m2: lead white 3, burnt sienna 0.8, vermilion 0.3, permanent alizarin 0.15, raw umber 0.4
+lip_m3: lead white 4, burnt sienna 0.6, vermilion 0.25, permanent alizarin 0.2, raw umber 0.3
+lip_d2: lead white 0.7, vermilion 0.4, burnt sienna 2, raw umber 1.0, permanent alizarin 0.2

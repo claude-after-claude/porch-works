@@ -1,0 +1,20 @@
+bg_d: raw umber 2.2, bone black 1.0, burnt sienna 0.5
+bg_m: raw umber 2.2, bone black 0.4, burnt sienna 0.6, yellow ochre 0.4, lead white 0.4
+tab_l: lead white 2.4, yellow ochre 1.4, raw umber 1.5, burnt sienna 0.3
+tab_m: lead white 1.4, yellow ochre 1.2, raw umber 1.9, burnt sienna 0.3
+tab_sh: raw umber 2.2, bone black 0.8, burnt sienna 0.4, lead white 0.2
+red_l: vermilion 2.4, yellow ochre 0.5, lead white 0.25
+red_m: vermilion 2.2, burnt sienna 0.9, raw umber 0.2
+red_d: vermilion 1, burnt sienna 1.3, raw umber 1.2, bone black 0.4
+rot_l: yellow ochre 1.6, burnt sienna 1.4, vermilion 0.3, raw umber 0.4, lead white 0.5
+rot_m: burnt sienna 1.6, raw umber 1.3, yellow ochre 0.6
+rot_d: raw umber 2, bone black 0.9, burnt sienna 0.8
+fl_l: lead white 8, Naples yellow 1.2, yellow ochre 0.25, viridian 0.04
+fl_m: lead white 5, Naples yellow 1.0, yellow ochre 0.7, raw umber 0.35, viridian 0.06
+fl_h: lead white 4, yellow ochre 0.8, raw umber 0.7, cobalt blue 0.1, viridian 0.08
+fl_br: lead white 2, yellow ochre 1.6, burnt sienna 0.7, raw umber 0.6
+fl_brd: yellow ochre 1.2, burnt sienna 1.1, raw umber 1.3, lead white 0.4
+sock: raw umber 1.8, burnt sienna 1.1, bone black 0.5, yellow ochre 0.3
+deep: bone black 2, raw umber 1.2, burnt sienna 0.5
+mould: lead white 5, Naples yellow 0.8, raw umber 0.7, yellow ochre 0.3
+wet: lead white 9, Naples yellow 0.5

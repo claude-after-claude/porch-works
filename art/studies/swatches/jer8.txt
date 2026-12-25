@@ -1,0 +1,4 @@
+| w5r | burnt sienna 1.2, yellow ochre 0.8, lead white 3, orange chrome 0.07, vermilion 0.08 | 211, 146, 98 |
+| w6r | burnt sienna 0.9, yellow ochre 0.7, lead white 4.2, orange chrome 0.07 | 221, 168, 110 |
+| w5s | burnt sienna 1.2, yellow ochre 0.8, lead white 3, orange chrome 0.04, vermilion 0.08 | 211, 148, 105 |
+| w6s | burnt sienna 0.9, yellow ochre 0.7, lead white 4.2, orange chrome 0.04 | 220, 170, 119 |

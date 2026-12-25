@@ -1,0 +1,9 @@
+| fw_a | lead white 3.4, raw umber 1.5, yellow ochre 1, bone black 0.45 | 146, 123, 106 |
+| fw_b | lead white 3.2, raw umber 1.3, burnt sienna 0.45, yellow ochre 0.4, bone black 0.5 | 134, 114, 105 |
+| fw_c | lead white 3.6, raw umber 1.2, yellow ochre 0.5, bone black 0.6, cobalt blue 0.06 | 128, 114, 109 |
+| fw_d | lead white 2.4, raw umber 1.7, yellow ochre 0.8, bone black 0.7 | 126, 106, 94 |
+| nw_a | lead white 7, raw umber 0.9, yellow ochre 0.45, bone black 0.15 | 182, 161, 144 |
+| nw_b | lead white 7, raw umber 0.7, viridian 0.14, bone black 0.18, yellow ochre 0.2 | 167, 160, 152 |
+| nw_c | lead white 4, raw umber 1.2, yellow ochre 0.5, bone black 0.45 | 142, 124, 115 |
+| coral_l | cobalt blue 0.45, lead white 6, bone black 0.18, viridian 0.15 | 105, 143, 174 |
+| coral_m | cobalt blue 0.6, lead white 4.5, bone black 0.3, raw umber 0.2 | 95, 120, 150 |

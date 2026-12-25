@@ -1,0 +1,3 @@
+#!/bin/bash
+# the same easel on a small canvas (600 px), to paint a few marks and look
+cd "$(dirname "$0")" && EASEL_ROOT=$PWD EASEL_BOX=every exec ~/tools/claude-paint-porch/target/release/easel "$@"

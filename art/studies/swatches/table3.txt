@@ -1,0 +1,32 @@
+t1b: burnt sienna 3, raw umber 2.6, yellow ochre 0.4, bone black 0.5, lead white 0.3
+t2b: lead white 0.8, burnt sienna 2.2, raw umber 1.8, yellow ochre 0.6, bone black 0.1
+t3b: lead white 1.8, yellow ochre 0.9, burnt sienna 1.3, raw umber 0.9
+t4b: lead white 3.6, yellow ochre 0.8, burnt sienna 0.7, raw umber 0.45, vermilion 0.06
+t5b: lead white 7, yellow ochre 0.6, burnt sienna 0.4, raw umber 0.25, vermilion 0.05
+t6b: lead white 10, yellow ochre 0.3, burnt sienna 0.18, raw umber 0.1, vermilion 0.04
+t7b: lead white 10, yellow ochre 0.06, burnt sienna 0.04, vermilion 0.01
+h1b: bone black 2.5, burnt sienna 2, raw umber 1.5
+h2b: burnt sienna 3, raw umber 1.6, bone black 0.35, lead white 0.2
+h3b: lead white 0.7, burnt sienna 2.4, raw umber 1.7, yellow ochre 0.3, vermilion 0.12, bone black 0.1
+h4b: lead white 2.2, burnt sienna 1.2, yellow ochre 0.5, raw umber 0.9, vermilion 0.15, bone black 0.05
+h5b: lead white 5.5, burnt sienna 0.55, yellow ochre 0.4, raw umber 0.35, vermilion 0.15
+h6b: lead white 10, burnt sienna 0.2, yellow ochre 0.2, vermilion 0.08, raw umber 0.05
+n4: lead white 4.5, burnt sienna 0.6, yellow ochre 0.45, raw umber 0.4, vermilion 0.12
+n5: lead white 7, burnt sienna 0.35, yellow ochre 0.3, raw umber 0.2, vermilion 0.1
+s1b: raw umber 3, bone black 1.5, yellow ochre 0.8, viridian 0.1
+s2b: raw umber 2.2, bone black 0.7, yellow ochre 0.9, lead white 0.9, viridian 0.12
+s3b: lead white 2.6, raw umber 1.2, bone black 0.5, yellow ochre 0.5, viridian 0.12
+s4b: lead white 4.2, raw umber 0.7, bone black 0.35, yellow ochre 0.3, viridian 0.1
+s5b: lead white 7, raw umber 0.4, bone black 0.2, yellow ochre 0.2, viridian 0.07
+s6b: lead white 10, bone black 0.04, yellow ochre 0.04, viridian 0.02
+wb: lead white 9, raw umber 0.5, yellow ochre 0.15, bone black 0.03
+w_db: lead white 8, raw umber 0.7, yellow ochre 0.2, bone black 0.06
+w_lb: lead white 10, raw umber 0.3, yellow ochre 0.12
+p1b: yellow ochre 2, raw umber 1.2, viridian 0.5, bone black 0.6
+p2b: lead white 1.5, yellow ochre 2, viridian 0.5, raw umber 0.5, bone black 0.1
+p3b: lead white 3, yellow ochre 1.5, viridian 0.5, raw umber 0.15
+p4b: lead white 6, yellow ochre 1.0, viridian 0.4
+fo1b: burnt sienna 3, raw umber 1, bone black 0.8, orange chrome 0.3
+fo2b: burnt sienna 3, orange chrome 0.3, raw umber 0.8, vermilion 0.2
+fo4b: orange chrome 1.5, yellow ochre 2, burnt sienna 1, lead white 0.6
+fo5b: lead white 4, yellow ochre 2, orange chrome 0.4

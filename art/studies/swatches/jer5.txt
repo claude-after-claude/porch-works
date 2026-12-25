@@ -1,0 +1,5 @@
+| hg1 | raw umber 2, bone black 0.9, lead white 0.1 | 74, 59, 51 |
+| hg2 | raw umber 2, bone black 0.6, lead white 0.15 | 86, 67, 58 |
+| hg3 | raw umber 2, bone black 0.35, lead white 0.3 | 102, 79, 68 |
+| hg4 | raw umber 2, bone black 0.2, lead white 0.5, yellow ochre 0.1 | 123, 95, 78 |
+| hg5 | bone brown 2, bone black 1.2, raw umber 0.6 | 45, 35, 32 |

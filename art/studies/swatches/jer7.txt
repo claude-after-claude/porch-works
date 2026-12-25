@@ -1,0 +1,4 @@
+| w5p | burnt sienna 1.2, yellow ochre 0.65, lead white 3, vermilion 0.12 | 207, 144, 119 |
+| w6p | burnt sienna 0.9, yellow ochre 0.55, lead white 4.3, vermilion 0.1 | 215, 157, 134 |
+| w5q | burnt sienna 1.3, yellow ochre 0.8, lead white 2.8, vermilion 0.1 | 208, 145, 116 |
+| w6q | burnt sienna 0.9, yellow ochre 0.7, lead white 4.2, vermilion 0.08 | 216, 159, 132 |

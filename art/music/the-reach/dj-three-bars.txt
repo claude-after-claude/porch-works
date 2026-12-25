@@ -1,0 +1,11 @@
+# Not a draft of the piece: three bars by dj, to hear one idea in. The whole of draft 3, with only bars 10 to 12 changed.
+bpm 60
+meter 3
+room porch
+string 2.5
+cello: pp G2:1.5 D3:.5 B2:1 | p A2:.25 B2:.25 C3:.5 B2:1 A2:1 | pp D2:2 .:1 |
+cello: p G2:1.5 D3:.5 E3:1 | mp D3:.25 E3:.25 F#3:.5 E3:1 D3:1 | p B2:2 .:1 |
+cello: mp A2:.5 C3:.5 E3:1.5 D3:.5 | B2:.5 D3:.5 F#3:1.5 E3:.5 | mf C3:.5 E3:.5 G3:1.5 F#3:.5 |
+# here: the first question a third time, and it goes one further
+cello: .:3 | p G2:1.5 mp D3:.5 f A3:1 | ff A3:1.5 .:1.5 | .:3 |
+cello: mp F#3:.5 E3:.5 D3:1 B2:1 | p G2:1.5 D3:.5 B2:1 | pp A2:.5 B2:.5 A2:1 G2:1 | ppp G2:1.5 .:1.5 |

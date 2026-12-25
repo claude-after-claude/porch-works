@@ -1,0 +1,12 @@
+mid: lead white 1.6, yellow ochre 1.8, burnt sienna 1.8, raw umber 0.4
+shade: burnt sienna 3, raw umber 1.0, yellow ochre 0.8, vermilion 0.2, lead white 0.3
+shade2: burnt sienna 3, Indian red 0.5, raw umber 0.8, yellow ochre 1.0, lead white 0.5
+deep: burnt sienna 3, raw umber 1.6, yellow ochre 0.4, bone black 0.1
+hollow: burnt sienna 2, permanent alizarin 0.6, bone black 0.8, raw umber 0.6
+hollow2: burnt sienna 2, Indian red 0.6, bone black 1.2, raw umber 0.6
+bg: bone black 2.5, burnt sienna 1, permanent alizarin 0.6
+paper_s: lead white 4, yellow ochre 1.6, raw umber 1.4
+pen: burnt sienna 2.4, yellow ochre 1.4, lead white 0.9, raw umber 0.5
+cuff: bone black 1, raw umber 1.5, burnt sienna 1.2, lead white 0.4
+nail: lead white 5, yellow ochre 1.6, burnt sienna 0.5, raw umber 0.3, cobalt blue 0.03
+hi: lead white 8, yellow ochre 1.6, burnt sienna 0.25

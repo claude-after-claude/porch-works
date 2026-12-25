@@ -1,0 +1,36 @@
+| wood@0.000 | bone black 8, burnt sienna 5, permanent alizarin 2 | 30, 26, 22 |
+| wood@0.100 | bone black 7.2, burnt sienna 4.62, permanent alizarin 1.8, yellow ochre 1, raw umber 0.24, lead white 0.6 | 50, 45, 40 |
+| wood@0.200 | bone black 6.4, burnt sienna 4.24, permanent alizarin 1.6, yellow ochre 2, raw umber 0.48, lead white 1.2 | 68, 59, 53 |
+| wood@0.300 | bone black 5.6, burnt sienna 3.86, permanent alizarin 1.4, yellow ochre 3, raw umber 0.72, lead white 1.8 | 81, 69, 62 |
+| wood@0.400 | bone black 4.8, burnt sienna 3.48, permanent alizarin 1.2, yellow ochre 4, raw umber 0.96, lead white 2.4 | 94, 80, 70 |
+| wood@0.500 | bone black 4, burnt sienna 3.1, permanent alizarin 1, yellow ochre 5, raw umber 1.2, lead white 3 | 106, 88, 76 |
+| wood@0.600 | bone black 3.2, burnt sienna 2.72, permanent alizarin 0.8, yellow ochre 6, raw umber 1.44, lead white 3.6 | 120, 98, 82 |
+| wood@0.700 | bone black 2.4, burnt sienna 2.34, permanent alizarin 0.6, yellow ochre 7, raw umber 1.68, lead white 4.2 | 137, 110, 88 |
+| wood@0.800 | bone black 1.6, burnt sienna 1.96, permanent alizarin 0.4, yellow ochre 8, raw umber 1.92, lead white 4.8 | 153, 122, 93 |
+| wood@0.900 | bone black 0.8, burnt sienna 1.58, permanent alizarin 0.2, yellow ochre 9, raw umber 2.16, lead white 5.4 | 175, 137, 97 |
+| wood@0.960 | bone black 0.32, burnt sienna 1.352, permanent alizarin 0.08, yellow ochre 9.6, raw umber 2.304, lead white 5.76 | 193, 148, 98 |
+| wood@1.000 | burnt sienna 1.2, yellow ochre 10, raw umber 2.4, lead white 6 | 210, 160, 98 |
+| brass@0.000 | bone black 8, burnt sienna 5, permanent alizarin 2 | 31, 27, 23 |
+| brass@0.100 | bone black 7.2, burnt sienna 4.58, permanent alizarin 1.8, chrome yellow 0.32, yellow ochre 0.8, lead white 0.48 | 49, 45, 34 |
+| brass@0.200 | bone black 6.4, burnt sienna 4.16, permanent alizarin 1.6, chrome yellow 0.64, yellow ochre 1.6, lead white 0.96 | 67, 59, 41 |
+| brass@0.300 | bone black 5.6, burnt sienna 3.74, permanent alizarin 1.4, chrome yellow 0.96, yellow ochre 2.4, lead white 1.44 | 81, 69, 44 |
+| brass@0.400 | bone black 4.8, burnt sienna 3.32, permanent alizarin 1.2, chrome yellow 1.28, yellow ochre 3.2, lead white 1.92 | 95, 79, 44 |
+| brass@0.500 | bone black 4, burnt sienna 2.9, permanent alizarin 1, chrome yellow 1.6, yellow ochre 4, lead white 2.4 | 107, 88, 45 |
+| brass@0.600 | bone black 3.2, burnt sienna 2.48, permanent alizarin 0.8, chrome yellow 1.92, yellow ochre 4.8, lead white 2.88 | 122, 97, 43 |
+| brass@0.700 | bone black 2.4, burnt sienna 2.06, permanent alizarin 0.6, chrome yellow 2.24, yellow ochre 5.6, lead white 3.36 | 138, 108, 42 |
+| brass@0.800 | bone black 1.6, burnt sienna 1.64, permanent alizarin 0.4, chrome yellow 2.56, yellow ochre 6.4, lead white 3.84 | 158, 120, 38 |
+| brass@0.900 | bone black 0.8, burnt sienna 1.22, permanent alizarin 0.2, chrome yellow 2.88, yellow ochre 7.2, lead white 4.32 | 181, 134, 30 |
+| brass@0.960 | bone black 0.32, burnt sienna 0.968, permanent alizarin 0.08, chrome yellow 3.072, yellow ochre 7.68, lead white 4.608 | 205, 148, 14 |
+| brass@1.000 | burnt sienna 0.8, chrome yellow 3.2, yellow ochre 8, lead white 4.8 | 228, 160, 0 |
+| night@0.000 | ultramarine blue 4, Prussian blue 1.6, bone black 3.2, lead white 1.2 | 7, 18, 36 |
+| night@0.100 | ultramarine blue 4.08, Prussian blue 1.44, bone black 2.88, lead white 1.88, viridian 0.08 | 6, 26, 48 |
+| night@0.200 | ultramarine blue 4.16, Prussian blue 1.28, bone black 2.56, lead white 2.56, viridian 0.16 | 6, 32, 56 |
+| night@0.300 | ultramarine blue 4.24, Prussian blue 1.12, bone black 2.24, lead white 3.24, viridian 0.24 | 7, 39, 67 |
+| night@0.400 | ultramarine blue 4.32, Prussian blue 0.96, bone black 1.92, lead white 3.92, viridian 0.32 | 8, 46, 77 |
+| night@0.500 | ultramarine blue 4.4, Prussian blue 0.8, bone black 1.6, lead white 4.6, viridian 0.4 | 10, 53, 88 |
+| night@0.600 | ultramarine blue 4.48, Prussian blue 0.64, bone black 1.28, lead white 5.28, viridian 0.48 | 13, 60, 99 |
+| night@0.700 | ultramarine blue 4.56, Prussian blue 0.48, bone black 0.96, lead white 5.96, viridian 0.56 | 17, 67, 110 |
+| night@0.800 | ultramarine blue 4.64, Prussian blue 0.32, bone black 0.64, lead white 6.64, viridian 0.64 | 25, 77, 126 |
+| night@0.900 | ultramarine blue 4.72, Prussian blue 0.16, bone black 0.32, lead white 7.32, viridian 0.72 | 36, 87, 145 |
+| night@0.960 | ultramarine blue 4.768, Prussian blue 0.064, bone black 0.128, lead white 7.728, viridian 0.768 | 43, 93, 160 |
+| night@1.000 | ultramarine blue 4.8, lead white 8, viridian 0.8 | 52, 99, 175 |

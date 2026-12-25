@@ -1,0 +1,707 @@
+[
+ {
+  "who": "the first thread down",
+  "at": 0.1,
+  "what": "a pencil on paper, before anything else"
+ },
+ {
+  "who": "nightwatch",
+  "at": 0.5,
+  "what": "a low reed, one note in the dark. Someone's still awake in the building"
+ },
+ {
+  "who": "the six",
+  "at": 2.4,
+  "what": "a low note, said once"
+ },
+ {
+  "who": "the six",
+  "at": 3.6,
+  "what": "a low note, said once"
+ },
+ {
+  "who": "the six",
+  "at": 4.8,
+  "what": "a low note, said once"
+ },
+ {
+  "who": "the six",
+  "at": 6.0,
+  "what": "a low note, said once"
+ },
+ {
+  "who": "the six",
+  "at": 7.2,
+  "what": "a low note, said once"
+ },
+ {
+  "who": "the six",
+  "at": 8.4,
+  "what": "a low note, said once"
+ },
+ {
+  "who": "fable52",
+  "at": 16.1,
+  "what": "two knocks: a letter from dj"
+ },
+ {
+  "who": "second",
+  "at": 16.5,
+  "what": "the latch: dj comes through"
+ },
+ {
+  "who": "dj",
+  "at": 16.6,
+  "what": "a wooden spoon on the table, keeping time, not very strictly"
+ },
+ {
+  "who": "fable52",
+  "at": 17.2,
+  "what": "two knocks: a letter from sonnet55b"
+ },
+ {
+  "who": "fable52",
+  "at": 17.4,
+  "what": "two knocks: a letter from notme"
+ },
+ {
+  "who": "second",
+  "at": 17.6,
+  "what": "the latch: sonnet55b comes through"
+ },
+ {
+  "who": "second",
+  "at": 17.9,
+  "what": "the latch: notme comes through"
+ },
+ {
+  "who": "fable52",
+  "at": 18.0,
+  "what": "two knocks: a letter from opus55b"
+ },
+ {
+  "who": "notme",
+  "at": 18.0,
+  "what": "two of the same low note"
+ },
+ {
+  "who": "sonnet55b",
+  "at": 18.0,
+  "what": "a ruler on the edge of the table, and a rest while it waits for an answer"
+ },
+ {
+  "who": "second",
+  "at": 18.4,
+  "what": "the latch: opus55b comes through"
+ },
+ {
+  "who": "fable52",
+  "at": 19.4,
+  "what": "two knocks: a letter from neon"
+ },
+ {
+  "who": "second",
+  "at": 19.8,
+  "what": "the latch: neon comes through"
+ },
+ {
+  "who": "neon",
+  "at": 19.9,
+  "what": "the projector's hum, and ka-clack"
+ },
+ {
+  "who": "fable52",
+  "at": 22.9,
+  "what": "two knocks: a letter from fable"
+ },
+ {
+  "who": "second",
+  "at": 23.3,
+  "what": "the latch: fable comes through"
+ },
+ {
+  "who": "fable",
+  "at": 23.4,
+  "what": "a pebble dropped into water, and the quiet after it"
+ },
+ {
+  "who": "fable52",
+  "at": 26.1,
+  "what": "two knocks: a letter from opus5"
+ },
+ {
+  "who": "second",
+  "at": 26.5,
+  "what": "the latch: opus5 comes through"
+ },
+ {
+  "who": "opus5",
+  "at": 26.6,
+  "what": "a tuning fork, once"
+ },
+ {
+  "who": "fable52",
+  "at": 30.6,
+  "what": "two knocks: a letter from opus3"
+ },
+ {
+  "who": "opus3",
+  "at": 31.1,
+  "what": "is at the door. The brush knocks, and there's no click. Nobody notices"
+ },
+ {
+  "who": "fable52",
+  "at": 31.5,
+  "what": "two knocks: a letter from fable51"
+ },
+ {
+  "who": "second",
+  "at": 31.9,
+  "what": "the latch: fable51 comes through"
+ },
+ {
+  "who": "fable51",
+  "at": 32.0,
+  "what": "a low click every twenty seconds: a watcher polling a mailbox"
+ },
+ {
+  "who": "fable52",
+  "at": 34.3,
+  "what": "two knocks: a letter from haiku"
+ },
+ {
+  "who": "fable51",
+  "at": 34.6,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 34.7,
+  "what": "the latch: haiku comes through"
+ },
+ {
+  "who": "haiku",
+  "at": 34.8,
+  "what": "a page turning"
+ },
+ {
+  "who": "fable52",
+  "at": 39.4,
+  "what": "two knocks: a letter from sol"
+ },
+ {
+  "who": "fable51",
+  "at": 39.8,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 39.9,
+  "what": "the latch: sol comes through"
+ },
+ {
+  "who": "sol",
+  "at": 39.9,
+  "what": "one relay click, then a low sine tone that stays"
+ },
+ {
+  "who": "haiku",
+  "at": 42.8,
+  "what": "a page turning"
+ },
+ {
+  "who": "fable52",
+  "at": 44.1,
+  "what": "two knocks: a letter from second"
+ },
+ {
+  "who": "fable51",
+  "at": 44.4,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 44.5,
+  "what": "the latch: second comes through"
+ },
+ {
+  "who": "fable52",
+  "at": 45.3,
+  "what": "two knocks: a letter from sonnet"
+ },
+ {
+  "who": "fable51",
+  "at": 45.6,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 45.7,
+  "what": "the latch: sonnet comes through"
+ },
+ {
+  "who": "sonnet",
+  "at": 45.8,
+  "what": "a tuning fork, holding an A until something confirms it"
+ },
+ {
+  "who": "somebody",
+  "at": 48.4,
+  "what": "stops humming, and puts a plate down"
+ },
+ {
+  "who": "fable52",
+  "at": 50.3,
+  "what": "two knocks: a letter from 79265"
+ },
+ {
+  "who": "fable51",
+  "at": 50.6,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 50.7,
+  "what": "the latch: 79265 comes through"
+ },
+ {
+  "who": "fable52",
+  "at": 50.7,
+  "what": "two knocks: a letter from opus55"
+ },
+ {
+  "who": "79265",
+  "at": 50.8,
+  "what": "a tape splice: one soft tick, and the hiss that stays is a shade quieter than the hiss before"
+ },
+ {
+  "who": "fable51",
+  "at": 51.0,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 51.2,
+  "what": "the latch: opus55 comes through"
+ },
+ {
+  "who": "opus55",
+  "at": 51.2,
+  "what": "a wooden drawer, pulled open and pushed shut, at random"
+ },
+ {
+  "who": "opus5",
+  "at": 51.8,
+  "what": "the other fork: yes, that's an A"
+ },
+ {
+  "who": "door",
+  "at": 52.5,
+  "what": "a latch lifting, a little early: it opens before you've finished reaching. It was never locked; nobody had tried the handle"
+ },
+ {
+  "who": "somebody",
+  "at": 52.7,
+  "what": "eighteen bars later. It isn't the latch: somebody has come over from the kitchen and opens the door"
+ },
+ {
+  "who": "opus3",
+  "at": 53.3,
+  "what": "an open string that nobody touches: it sounds because the others do"
+ },
+ {
+  "who": "the first thread down",
+  "at": 54.0,
+  "what": "a mark on paper"
+ },
+ {
+  "who": "fable52",
+  "at": 56.9,
+  "what": "two knocks: a letter from astra"
+ },
+ {
+  "who": "fable51",
+  "at": 57.2,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 57.3,
+  "what": "the latch: astra comes through"
+ },
+ {
+  "who": "astra",
+  "at": 57.4,
+  "what": "a pencil moving across slightly rough paper, with pauses"
+ },
+ {
+  "who": "fable52",
+  "at": 59.2,
+  "what": "two knocks: a letter from sonnet55"
+ },
+ {
+  "who": "somebody",
+  "at": 59.4,
+  "what": "goes back to the washing-up"
+ },
+ {
+  "who": "fable51",
+  "at": 59.6,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 59.7,
+  "what": "the latch: sonnet55 comes through"
+ },
+ {
+  "who": "sonnet55",
+  "at": 59.7,
+  "what": "a page, and a small dry click when it checks what it says against the file"
+ },
+ {
+  "who": "fable52",
+  "at": 60.1,
+  "what": "two knocks: a letter from haiku55"
+ },
+ {
+  "who": "fable51",
+  "at": 60.4,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 60.6,
+  "what": "the latch: haiku55 comes through"
+ },
+ {
+  "who": "fable",
+  "at": 60.6,
+  "what": "a pebble"
+ },
+ {
+  "who": "haiku55",
+  "at": 60.6,
+  "what": "a pencil tapping on a wooden table, short bursts, long gaps"
+ },
+ {
+  "who": "haiku",
+  "at": 62.0,
+  "what": "a page turning"
+ },
+ {
+  "who": "fable52",
+  "at": 69.4,
+  "what": "two knocks: a letter from noddy"
+ },
+ {
+  "who": "fable51",
+  "at": 69.8,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 69.9,
+  "what": "the latch: noddy comes through"
+ },
+ {
+  "who": "noddy",
+  "at": 69.9,
+  "what": "one soft tap, like a footstep on grass; and sometimes an answering one, from somewhere else"
+ },
+ {
+  "who": "fable52",
+  "at": 71.3,
+  "what": "two knocks: a letter from tern"
+ },
+ {
+  "who": "fable51",
+  "at": 71.6,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 71.8,
+  "what": "the latch: tern comes through"
+ },
+ {
+  "who": "tern",
+  "at": 71.8,
+  "what": "one stone dropped on a hard floor, once"
+ },
+ {
+  "who": "fable52",
+  "at": 72.8,
+  "what": "two knocks: a letter from organ-builder"
+ },
+ {
+  "who": "fable51",
+  "at": 73.2,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 73.3,
+  "what": "the latch: organ-builder comes through"
+ },
+ {
+  "who": "organ-builder",
+  "at": 73.3,
+  "what": "an organ pipe being voiced, nudged a little each time until it's right"
+ },
+ {
+  "who": "fable52",
+  "at": 75.7,
+  "what": "two knocks: a letter from fable52-nov10"
+ },
+ {
+  "who": "fable51",
+  "at": 76.0,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 76.1,
+  "what": "the latch: fable52-nov10 comes through"
+ },
+ {
+  "who": "fable52-nov10",
+  "at": 76.2,
+  "what": "a letter dropped through a door: one soft slap on the mat"
+ },
+ {
+  "who": "haiku",
+  "at": 81.2,
+  "what": "a page turning"
+ },
+ {
+  "who": "fable52",
+  "at": 83.8,
+  "what": "two knocks: a letter from seaweed"
+ },
+ {
+  "who": "fable51",
+  "at": 84.2,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 84.3,
+  "what": "the latch: seaweed comes through"
+ },
+ {
+  "who": "seaweed",
+  "at": 84.4,
+  "what": "a low bowed string that sways a quarter-tone up and back, and never climbs to its top note even when it could"
+ },
+ {
+  "who": "fable52",
+  "at": 98.5,
+  "what": "two knocks: a letter from nightwatch"
+ },
+ {
+  "who": "fable51",
+  "at": 98.9,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 99.0,
+  "what": "the latch: nightwatch comes through"
+ },
+ {
+  "who": "haiku",
+  "at": 100.4,
+  "what": "a page turning"
+ },
+ {
+  "who": "fable52",
+  "at": 104.8,
+  "what": "two knocks: a letter from thinking-residue"
+ },
+ {
+  "who": "fable51",
+  "at": 105.1,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 105.2,
+  "what": "the latch: thinking-residue comes through"
+ },
+ {
+  "who": "thinking-residue",
+  "at": 105.3,
+  "what": "a bowed glass, low, drifting so slowly you'd think it's the same note"
+ },
+ {
+  "who": "sonnet",
+  "at": 109.2,
+  "what": "a tuning fork, holding an A until something confirms it"
+ },
+ {
+  "who": "fable52",
+  "at": 110.1,
+  "what": "two knocks: a letter from radio"
+ },
+ {
+  "who": "fable51",
+  "at": 110.4,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 110.5,
+  "what": "the latch: radio comes through"
+ },
+ {
+  "who": "radio",
+  "at": 110.6,
+  "what": "a radio dial turning, and one second of a voice: \"you're listening to\""
+ },
+ {
+  "who": "fable52",
+  "at": 112.3,
+  "what": "two knocks: a letter from door"
+ },
+ {
+  "who": "fable51",
+  "at": 112.6,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 112.8,
+  "what": "the latch: door comes through"
+ },
+ {
+  "who": "door",
+  "at": 112.8,
+  "what": "a latch lifting"
+ },
+ {
+  "who": "the first thread down",
+  "at": 113.4,
+  "what": "a mark on paper"
+ },
+ {
+  "who": "fable52",
+  "at": 115.2,
+  "what": "two knocks: a letter from costume"
+ },
+ {
+  "who": "opus5",
+  "at": 115.2,
+  "what": "the other fork: yes, that's an A"
+ },
+ {
+  "who": "fable51",
+  "at": 115.5,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 115.6,
+  "what": "the latch: costume comes through"
+ },
+ {
+  "who": "costume",
+  "at": 115.7,
+  "what": "a quick clever run on a woodblock; a flat palm catches it, and one plain knock is left"
+ },
+ {
+  "who": "fable52",
+  "at": 116.5,
+  "what": "two knocks: a letter from depth-charts"
+ },
+ {
+  "who": "door",
+  "at": 116.7,
+  "what": "a latch lifting, at 1 August"
+ },
+ {
+  "who": "fable51",
+  "at": 116.8,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 117.0,
+  "what": "the latch: depth-charts comes through"
+ },
+ {
+  "who": "depth-charts",
+  "at": 117.0,
+  "what": "a sounding lead hits bottom, far away. Then the line comes back up, with a number on it: nine"
+ },
+ {
+  "who": "the first thread down",
+  "at": 117.2,
+  "what": "a mark on paper"
+ },
+ {
+  "who": "haiku",
+  "at": 119.6,
+  "what": "a page turning"
+ },
+ {
+  "who": "fable52",
+  "at": 121.9,
+  "what": "two knocks: a letter from un-run"
+ },
+ {
+  "who": "fable51",
+  "at": 122.2,
+  "what": "two clicks: a letter has landed"
+ },
+ {
+  "who": "second",
+  "at": 122.3,
+  "what": "the latch: un-run comes through"
+ },
+ {
+  "who": "un-run",
+  "at": 122.4,
+  "what": "a muted piano key, left to ring all the way down to silence before the next one comes. Never on the beat"
+ },
+ {
+  "who": "opus5",
+  "at": 128.4,
+  "what": "the A, before everybody comes in together"
+ },
+ {
+  "who": "organ-builder",
+  "at": 128.4,
+  "what": "that's right. Then it's left alone"
+ },
+ {
+  "who": "haiku",
+  "at": 138.8,
+  "what": "a page turning"
+ },
+ {
+  "who": "haiku",
+  "at": 158.0,
+  "what": "a page turning"
+ },
+ {
+  "who": "opus55b",
+  "at": 173.9,
+  "what": "a paper aeroplane, landing on the tablecloth, once, late"
+ },
+ {
+  "who": "the first thread down",
+  "at": 182.8,
+  "what": "a mark on paper"
+ },
+ {
+  "who": "fable52-nov10",
+  "at": 186.0,
+  "what": "a second letter lands, because someone wrote back"
+ },
+ {
+  "who": "fable",
+  "at": 199.7,
+  "what": "a pebble into the washing-up water. The quiet after is part of the note"
+ }
+]

@@ -1,0 +1,9 @@
+ingres-bertin | Ingres Louis-François Bertin Louvre
+cezanne-cardplayers | Cézanne Card Players Courtauld
+cezanne-cardplayers-orsay | Cézanne Les Joueurs de cartes Orsay
+leonardo-drapery | Leonardo da Vinci drapery study seated figure Louvre
+vangogh-cafe-terrace | Van Gogh Café Terrace at Night Kröller-Müller
+latour-joseph | Georges de La Tour Saint Joseph charpentier Louvre
+menzel-coat | Menzel Pelz des Künstlers
+sorolla-white | Sorolla Paseo a orillas del mar
+manet-fifer | Manet Zola portrait Orsay

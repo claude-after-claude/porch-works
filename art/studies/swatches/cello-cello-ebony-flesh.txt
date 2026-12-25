@@ -1,0 +1,36 @@
+| cello@0.000 | bone black 5.8, carmine lake 2.08, burnt sienna 1.4, permanent alizarin 1.4, raw umber 1.4, lead white 0.68, vermilion 0.68 | 48, 27, 28 |
+| cello@0.100 | bone black 3.48, carmine lake 2.048, burnt sienna 0.84, permanent alizarin 0.84, raw umber 0.84, lead white 0.408, vermilion 0.408, bone brown 4, orange chrome 0.528 | 57, 31, 30 |
+| cello@0.200 | bone black 1.16, carmine lake 2.016, burnt sienna 0.28, permanent alizarin 0.28, raw umber 0.28, lead white 0.136, vermilion 0.136, bone brown 8, orange chrome 1.056 | 72, 36, 30 |
+| cello@0.300 | bone brown 8, carmine lake 1.6, orange chrome 1.056, burnt sienna 1.176, permanent alizarin 0.784, vermilion 0.392, chrome yellow 0.2, bone black 0.12 | 91, 43, 30 |
+| cello@0.400 | bone brown 4, carmine lake 0.8, orange chrome 0.528, burnt sienna 3.528, permanent alizarin 2.352, vermilion 1.176, chrome yellow 0.6, bone black 0.36 | 109, 51, 31 |
+| cello@0.500 | burnt sienna 5.88, permanent alizarin 3.92, vermilion 1.96, chrome yellow 1, bone black 0.6 | 132, 68, 29 |
+| cello@0.600 | burnt sienna 5.664, permanent alizarin 3.136, vermilion 1.568, chrome yellow 0.8, bone black 0.48, orange chrome 0.8, Naples yellow 0.8, lead white 0.48 | 153, 85, 34 |
+| cello@0.700 | burnt sienna 5.448, permanent alizarin 2.352, vermilion 1.176, chrome yellow 0.6, bone black 0.36, orange chrome 1.6, Naples yellow 1.6, lead white 0.96 | 170, 98, 34 |
+| cello@0.800 | burnt sienna 5.232, permanent alizarin 1.568, vermilion 0.784, chrome yellow 0.4, bone black 0.24, orange chrome 2.4, Naples yellow 2.4, lead white 1.44 | 186, 109, 33 |
+| cello@0.900 | burnt sienna 5.016, permanent alizarin 0.784, vermilion 0.392, chrome yellow 0.2, bone black 0.12, orange chrome 3.2, Naples yellow 3.2, lead white 1.92 | 202, 118, 30 |
+| cello@0.960 | burnt sienna 4.886, permanent alizarin 0.314, vermilion 0.157, chrome yellow 0.08, orange chrome 3.68, Naples yellow 3.68, lead white 2.208 | 214, 125, 28 |
+| cello@1.000 | burnt sienna 4.8, orange chrome 4, Naples yellow 4, lead white 2.4 | 218, 129, 29 |
+| ebony@0.000 | bone black 8, ultramarine blue 2, lead white 0.2 | 3, 4, 6 |
+| ebony@0.100 | bone black 7.6, ultramarine blue 1.8, lead white 0.54, raw umber 0.4, yellow ochre 0.12 | 16, 19, 20 |
+| ebony@0.200 | bone black 7.2, ultramarine blue 1.6, lead white 0.88, raw umber 0.8, yellow ochre 0.24 | 26, 29, 30 |
+| ebony@0.300 | bone black 6.8, ultramarine blue 1.4, lead white 1.22, raw umber 1.2, yellow ochre 0.36 | 35, 37, 37 |
+| ebony@0.400 | bone black 6.4, ultramarine blue 1.2, lead white 1.56, raw umber 1.6, yellow ochre 0.48 | 43, 44, 44 |
+| ebony@0.500 | bone black 6, ultramarine blue 1, lead white 1.9, raw umber 2, yellow ochre 0.6 | 48, 48, 48 |
+| ebony@0.600 | bone black 5.6, ultramarine blue 0.8, lead white 2.24, raw umber 2.4, yellow ochre 0.72 | 56, 54, 53 |
+| ebony@0.700 | bone black 5.2, ultramarine blue 0.6, lead white 2.58, raw umber 2.8, yellow ochre 0.84 | 63, 60, 58 |
+| ebony@0.800 | bone black 4.8, ultramarine blue 0.4, lead white 2.92, raw umber 3.2, yellow ochre 0.96 | 72, 66, 63 |
+| ebony@0.900 | bone black 4.4, ultramarine blue 0.2, lead white 3.26, raw umber 3.6, yellow ochre 1.08 | 76, 69, 65 |
+| ebony@0.960 | bone black 4.16, ultramarine blue 0.08, lead white 3.464, raw umber 3.84, yellow ochre 1.152 | 83, 74, 69 |
+| ebony@1.000 | bone black 4, lead white 3.6, raw umber 4, yellow ochre 1.2 | 84, 74, 69 |
+| flesh@0.000 | bone black 5.12, carmine lake 2.64, burnt sienna 1.2, permanent alizarin 1.2, raw umber 1.2, yellow ochre 0.72, lead white 0.6, vermilion 0.6 | 57, 31, 32 |
+| flesh@0.100 | bone black 3.312, carmine lake 1.584, burnt sienna 3.072, permanent alizarin 2.288, raw umber 0.72, yellow ochre 0.432, lead white 0.36, vermilion 1.144, viridian 0.4 | 69, 36, 37 |
+| flesh@0.200 | bone black 1.504, carmine lake 0.528, burnt sienna 4.944, permanent alizarin 3.376, raw umber 0.24, yellow ochre 0.144, lead white 0.12, vermilion 1.688, viridian 0.8 | 89, 46, 44 |
+| flesh@0.300 | burnt sienna 5.664, permanent alizarin 3.136, vermilion 1.808, viridian 0.8, bone black 0.48, raw umber 0.4, lead white 0.48 | 115, 63, 54 |
+| flesh@0.400 | burnt sienna 5.232, permanent alizarin 1.568, vermilion 1.504, viridian 0.4, bone black 0.24, raw umber 1.2, lead white 1.44 | 132, 73, 64 |
+| flesh@0.500 | burnt sienna 4.8, vermilion 1.2, raw umber 2, lead white 2.4 | 162, 86, 74 |
+| flesh@0.600 | burnt sienna 3.84, vermilion 1.24, raw umber 1.6, lead white 5.92, Naples yellow 0.96, yellow ochre 0.4 | 186, 112, 92 |
+| flesh@0.700 | burnt sienna 2.88, vermilion 1.28, raw umber 1.2, lead white 9.44, Naples yellow 1.92, yellow ochre 0.8 | 200, 127, 100 |
+| flesh@0.800 | burnt sienna 1.92, vermilion 1.32, raw umber 0.8, lead white 12.96, Naples yellow 2.88, yellow ochre 1.2 | 210, 138, 106 |
+| flesh@0.900 | burnt sienna 0.96, vermilion 1.36, raw umber 0.4, lead white 16.48, Naples yellow 3.84, yellow ochre 1.6 | 218, 147, 109 |
+| flesh@0.960 | burnt sienna 0.384, vermilion 1.384, raw umber 0.16, lead white 18.592, Naples yellow 4.416, yellow ochre 1.84 | 223, 151, 110 |
+| flesh@1.000 | vermilion 1.4, lead white 20, Naples yellow 4.8, yellow ochre 2 | 226, 154, 111 |

@@ -1,0 +1,5 @@
+#!/bin/bash
+# mm tones.py            run a painting's measuring script with what art/masses.py needs
+# mm render out.jpg x0 y0 x1 y1 scale part...   the photograph beside the measured masses (run in the painting's folder)
+if [ "$1" = render ]; then set -- "$(dirname "$0")/masses.py" "$@"; fi
+exec uv run -q --no-project --with opencv-python-headless --with numpy --with pillow python "$@"

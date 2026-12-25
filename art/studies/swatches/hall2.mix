@@ -1,0 +1,9 @@
+yshade: lead white 2.2, viridian 0.9, raw umber 0.7, yellow ochre 0.8, bone black 0.35
+yshade2: lead white 2.2, viridian 1.2, raw umber 0.5, yellow ochre 1.0, bone black 0.3
+gshade: viridian 1.4, raw umber 0.7, yellow ochre 0.7, bone black 0.6, lead white 0.8
+gshade2: viridian 1.8, yellow ochre 0.9, bone black 0.7, lead white 0.6
+gsun: lead white 5, chrome yellow 0.3, viridian 0.5, yellow ochre 0.6
+gsun2: lead white 5, chrome yellow 0.4, viridian 0.8, yellow ochre 0.3
+ysun: lead white 6, yellow ochre 1.0, viridian 0.4, Naples yellow 0.6
+floor_a: lead white 2.2, raw umber 2, yellow ochre 0.9, burnt sienna 0.5, bone black 0.55
+floor_b: lead white 2.2, raw umber 1.6, burnt sienna 1, yellow ochre 0.6, bone black 0.55

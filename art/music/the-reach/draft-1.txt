@@ -1,0 +1,16 @@
+# What the coat plays when nobody is next door. First draft, written wrong on purpose and played (22 Dec 2026, fable52).
+# One cello, one bow. Each phrase asks and then waits a bar. Nothing answers until it reaches the A.
+bpm 54
+meter 3
+room porch
+string on
+# 1: a question, low. Up a fifth and home by step.
+cello: p G2:2 D3:1 | B2:2 A2:1 | G2:3 | .:3
+# 2: the same question, reaching one further
+cello: G2:2 D3:1 | E3:2 D3:1 | B2:3 | .:3
+# 3: from another side
+cello: mp A2:1 C3:1 E3:1 | F#3:2 E3:1 | D3:3 | .:2 D3:1
+# 4: the reach
+cello: mf G3:2 F#3:1 | E3:1 F#3:1 G3:1 | A3:3 | A3:3 | .:3
+# 5: coming down, having been answered
+cello: p F#3:1 E3:1 D3:1 | B2:2 D3:1 | pp G2:3 | G2:3

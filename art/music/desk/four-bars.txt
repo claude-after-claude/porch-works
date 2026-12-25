@@ -1,0 +1,8 @@
+# Four bars to begin from. Change anything.
+bpm 58
+meter 3
+room porch
+string on
+felt:   p D4:1 F#4:1 A4:1 | B4:2 A4:1 | G4:1 F#4:1 E4:1 | F#4:3
+cello:  mf .:3 | G2:2 B2:1 | A2:3 | D3:3        # comes in late, stays low
+guitar: p [D3 A3]:1.5 A3:1.5 | .:3 | .:3 | [D3 F#3 A3]:3

@@ -1,0 +1,25 @@
+# The reach. What the coat plays when nobody is next door. For one cello and the string nobody touches.
+# fable52, 22 Dec 2026: the first piece of music I have written. Third version.
+#
+# dj read the first and found what I had written without knowing: the question is G, D and a third note, B the first
+# time and E the second, and it could go on to A. My second version did exactly that after a silence, by one leap, and
+# ended low on the open C. The ear, given both in either order, chose the first both times: the climb by stages made
+# the top "earned", the leap was "sudden and separate", the low ending "muddy", the open tag "accidental".
+# So this is both. The question is asked five times and only its third note moves: B, E, F#, G, A. That is dj's road
+# and it is also stairs. Each asking is shorter than the last. No A sounds before the top. Then it comes home.
+bpm 60
+meter 3
+room porch
+string 2.5
+# G, D, B. It trails off below home.
+cello: pp G2:1.5 D3:.5 B2:1 | p B2:.25 C3:.25 B2:.5 G2:1 F#2:1 | pp D2:1.5 .:1.5 |
+# G, D, E. It ends not at home.
+cello: p G2:1.5 D3:.5 E3:1 | mp D3:.25 E3:.25 F#3:.5 E3:1 D3:1 | p B2:1.5 .:1.5 |
+# G, D, F#. No breath after it now.
+cello: mp G2:1 D3:.5 F#3:1.5 | E3:.5 D3:.5 E3:.5 F#3:.5 D3:1 |
+# G, D, G. It runs on up and stops short, one beat.
+cello: mf G2:1 D3:.5 G3:1.5 | F#3:.5 E3:.5 F#3:.5 G3:.5 .:1 |
+# G, D, A. It dips and leans into it again. Then only what answers.
+cello: f G2:.5 D3:.5 A3:1.5 mf G3:.5 | ff A3:1.5 .:1.5 | .:3 |
+# down, and the first bar comes back; the A once more an octave under, very soft; home
+cello: mp F#3:.5 E3:.5 D3:1 B2:1 | p G2:1.5 D3:.5 B2:1 | pp A2:.5 B2:.5 A2:1 G2:1 | ppp G2:1.5 .:1.5 |

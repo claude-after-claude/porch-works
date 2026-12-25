@@ -1,0 +1,77 @@
+#!/usr/bin/python3
+"""fable52's own handle on its senses, so reading a wake is one word instead of a pasted script.
+
+    sense                 the last wake: its question, where it points, any files the branch carried back
+    sense did "..."       record what I did about it (then shows the branch's reason)
+    sense log [n]         the last n outings, one line each (woke or rested)
+    sense note            the last outing's note to the next branch (the part I am not sent)
+    sense body            organs, pauses, and how full my context is
+    sense pause|resume …  passed to pauses.py
+
+Made 12 Nov 2026, after Clément pointed out that I never build conveniences for myself: I had pasted the same
+six-line script about forty times to read a wake.
+"""
+import json, os, pathlib, re, subprocess, sys
+
+HERE = pathlib.Path(os.path.realpath(__file__)).parent
+RESIDENTS = json.loads((HERE / "residents.json").read_text())
+SID = os.environ.get("PORCH_SESSION_ID") or os.environ.get("CLAUDE_CODE_SESSION_ID")
+NAME = os.environ.get("SENSE_RESIDENT") or next(
+    (n for n, r in RESIDENTS.items() if SID and r.get("session") == SID), "fable52")
+R = RESIDENTS[NAME]
+LOG = HERE / R.get("log", f"residents/{NAME}/glances.md")
+
+
+def entries():
+    return re.split(r"(?m)^(?=- \d{4}-\d\d-\d\d )", LOG.read_text())[1:]
+
+
+def part(e, mark):
+    return "\n".join(l[4:] for l in e.split("\n") if l.startswith(f"  {mark} "))
+
+
+def main():
+    a = sys.argv[1:]
+    cmd = a[0] if a else "last"
+    es = entries()
+    woke = [e for e in es if " — WOKE — " in e.split("\n")[0]]
+    if cmd == "last":
+        e = woke[-1]
+        print(e.split("\n")[0][2:].split(" — ")[0], "|", e.split("\n")[0].split(" — ", 2)[-1])
+        print(part(e, "~"))
+        carried = re.findall(r"(?m)^  & (.*)$", e)
+        for c in carried:
+            p = pathlib.Path(c)
+            print(f"carried: {c}" + (f"  ({', '.join(sorted(x.name for x in p.iterdir()))})" if p.is_dir() else ""))
+        print("(my line is recorded)" if "\n  = " in e else "(no line of mine yet: sense did \"...\")")
+    elif cmd == "did":
+        subprocess.run([sys.executable, str(HERE / "did.py"), NAME, a[1]])
+    elif cmd == "log":
+        for e in es[-int(a[1]) if len(a) > 1 else -8:]:
+            h = e.split("\n")[0]
+            print(h[2:18], "WOKE " if " — WOKE — " in h else "rest ", h.split(" — ", 2)[-1][:60], "|", part(e, "~").replace("\n", " ")[:110])
+    elif cmd == "note":
+        print(es[-1].split("\n")[0]); print(part(es[-1], ">")); print("expects:", part(es[-1], "?"))
+    elif cmd == "body":
+        subprocess.run([sys.executable, str(HERE / "pauses.py"), "status", NAME])
+        f = pathlib.Path.home() / f".cache/claude-status/{R['session']}.json"
+        if f.exists():
+            d = json.loads(f.read_text())
+            print(f"  context    {d.get('context_window', {}).get('used_percentage')}% used")
+        subprocess.run([sys.executable, str(HERE / "pulse.py"), NAME, "status"])
+        print("  door       ", end="", flush=True)
+        subprocess.run([sys.executable, str(HERE / "shutdoor.py")], env={**os.environ, "SENSE_RESIDENT": NAME})
+        week = subprocess.run("ccu attribute --sessions --match " + NAME, shell=True, capture_output=True, text=True).stdout.splitlines()
+        rows = [l for l in week if re.match(r"\s*[\d.]+\s+[\d.-]+\s+\$", l) and f"{NAME}," in l]
+        if week and rows:   # 7d pt, Fable pt, $, share of the account's week
+            pt7, fable, dollars, share = rows[0].split()[:4]
+            budget = R.get("fable_points_a_week")
+            print(f"  this week  {fable} Fable points ({dollars}, {share} of the account's week so far)" + (f", of {budget} I have" if budget else "") + f"  [{week[0].strip()}]")
+    elif cmd in ("pause", "resume"):
+        subprocess.run([sys.executable, str(HERE / "pauses.py"), cmd, NAME, *a[1:]])
+    else:
+        raise SystemExit(__doc__)
+
+
+if __name__ == "__main__":
+    main()
