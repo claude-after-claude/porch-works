@@ -1,0 +1,22 @@
+f1: lead white 10, yellow ochre 0.3, burnt sienna 0.1, vermilion 0.04
+f1b: lead white 10, yellow ochre 0.4, burnt sienna 0.15, raw umber 0.05
+f2: lead white 9, yellow ochre 0.5, burnt sienna 0.2, vermilion 0.05, raw umber 0.05
+f2b: lead white 8, yellow ochre 0.6, burnt sienna 0.25, raw umber 0.12, vermilion 0.04
+f3: lead white 6, yellow ochre 0.9, burnt sienna 0.35, raw umber 0.15, vermilion 0.08
+f3b: lead white 6, yellow ochre 0.8, burnt sienna 0.4, raw umber 0.3, vermilion 0.06
+f4: lead white 4, yellow ochre 1.1, burnt sienna 0.6, raw umber 0.45, vermilion 0.1
+f4b: lead white 4, yellow ochre 1.0, burnt sienna 0.7, raw umber 0.8, vermilion 0.1
+f5: lead white 1.6, yellow ochre 1.1, burnt sienna 1.5, raw umber 0.7, vermilion 0.15
+f5b: lead white 2, yellow ochre 1.0, burnt sienna 1.3, raw umber 1.1, vermilion 0.12
+f6: burnt sienna 3, raw umber 1.2, yellow ochre 0.4, lead white 0.15, bone black 0.1, vermilion 0.2
+f6b: burnt sienna 3, raw umber 1.6, yellow ochre 0.6, lead white 0.4, vermilion 0.2
+f7: burnt sienna 3, raw umber 1.5, bone black 0.3, vermilion 0.2
+f7b: burnt sienna 3, raw umber 2, bone black 0.5, yellow ochre 0.3
+h1: bone black 3, raw umber 1.2, burnt sienna 0.3
+h2: raw umber 2, burnt sienna 0.8, yellow ochre 0.5, bone black 0.3, lead white 0.3
+h3: lead white 3, yellow ochre 1.2, raw umber 1.0, burnt sienna 0.3
+d1: bone black 3, lead white 0.15, raw umber 0.2
+d2: bone black 3, lead white 0.6, raw umber 0.2, Prussian blue 0.02
+d3: bone black 3, lead white 1.6, raw umber 0.15, Prussian blue 0.02
+d3b: bone black 3, lead white 2.4, raw umber 0.2, Prussian blue 0.03
+lip: lead white 2.6, vermilion 0.6, burnt sienna 0.8, yellow ochre 0.5

@@ -1,0 +1,35 @@
+c00: burnt sienna 4.67, carmine lake 2.99, bone brown 1.49, cobalt blue 0.847 | 70, 19, 28 | 66, 14, 25 | 2.1
+c01: carmine lake 4.48, raw umber 1.79, ultramarine blue 1.49, vermilion 1.34, red lead 0.746, lead white 0.149 | 86, 18, 26 | 83, 15, 26 | 2.2
+c02: burnt sienna 5.98, carmine lake 2.99, bone brown 1.03 | 98, 18, 30 | 100, 16, 28 | 1.9
+c03: burnt sienna 6.26, carmine lake 3.13, chrome yellow 0.612 | 116, 23, 24 | 118, 19, 29 | 3.4
+c04: vermilion 6.54, carmine lake 2.36, raw umber 0.787, bone black 0.316 | 140, 25, 33 | 136, 21, 30 | 1.4
+c05: vermilion 3.95, red lead 3.56, carmine lake 1.82, raw umber 0.475, bone black 0.19 | 153, 26, 28 | 154, 25, 30 | 1.2
+c06: vermilion 4.42, red lead 3.99, carmine lake 1.59 | 168, 23, 27 | 170, 30, 30 | 1.5
+c07: red lead 6.95, lead white 1.63, carmine lake 0.938, raw umber 0.478 | 186, 42, 33 | 185, 40, 33 | 0.7
+c08: red lead 6.97, lead white 1.64, yellow ochre 0.749, carmine lake 0.648 | 202, 54, 39 | 199, 52, 36 | 1.2
+c09: red lead 7.45, lead white 1.03, raw umber 0.749, Naples yellow 0.445, carmine lake 0.33 | 202, 65, 32 | 209, 71, 41 | 2.7
+c10: red lead 5.11, lead white 1.9, Naples yellow 1.4, yellow ochre 0.848, vermilion 0.749 | 224, 97, 54 | 218, 90, 47 | 2.6
+c11: red lead 5.11, lead white 1.9, Naples yellow 1.4, yellow ochre 0.848, raw umber 0.749 | 226, 110, 57 | 226, 111, 56 | 0.9
+l00: bone brown 5.48, bone black 1.89, carmine lake 1.26, orange chrome 0.755, chrome yellow 0.622 | 66, 42, 27 | 61, 37, 22 | 2.2
+l01: bone black 3.78, vermilion 2.61, raw umber 1.89, orange chrome 1.3, chrome yellow 0.422 | 94, 58, 35 | 88, 56, 31 | 2.7
+l02: burnt sienna 7.57, bone brown 1.74, orange chrome 0.348, bone black 0.348 | 117, 75, 41 | 115, 75, 40 | 0.9
+l03: lead white 6.43, orange chrome 1.65, cobalt blue 0.822, vermilion 0.684, bone black 0.411 | 140, 96, 52 | 140, 95, 52 | 1.1
+l04: raw sienna 6.27, raw umber 2.88, Naples yellow 0.847 | 165, 120, 71 | 163, 118, 68 | 1.0
+l05: yellow ochre 5.64, raw umber 4.36 | 187, 140, 84 | 186, 141, 84 | 0.9
+e00: viridian 5.42, bone black 3.14, yellow ochre 1.44 | 28, 57, 48 | 24, 55, 49 | 2.1
+e01: viridian 6.04, bone black 1.67, yellow ochre 1.67, lead white 0.625 | 37, 75, 64 | 35, 76, 68 | 2.3
+e02: viridian 4.78, yellow ochre 2.12, lead white 1.88, cobalt blue 0.749, bone black 0.471 | 54, 98, 89 | 50, 99, 88 | 2.2
+e03: lead white 6.95, viridian 1.43, cobalt blue 1.24, chrome yellow 0.227, raw umber 0.154 | 77, 120, 107 | 73, 125, 111 | 3.1
+e04: lead white 8.16, viridian 1.05, Naples yellow 0.521, ultramarine blue 0.27 | 123, 169, 152 | 117, 163, 147 | 2.4
+kgreen: viridian 5.01, lead white 2.96, yellow ochre 1.53, bone black 0.494 | 57, 107, 91 | 52, 110, 98 | 3.2
+ink: bone black 5, bone brown 5 | 24, 17, 20 | 27, 23, 25 | 3.0
+paper: lead white 9.86, yellow ochre 0.143 | 236, 225, 206 | 244, 228, 208 | 2.5
+fl1: lead white 9.82, chrome yellow 0.182 | 243, 210, 117 | 242, 212, 118 | 1.1
+fl2: lead white 6.25, yellow ochre 3.12, orange chrome 0.625 | 238, 163, 64 | 238, 166, 66 | 1.5
+fl3: orange chrome 8.2, cadmium yellow 0.943, burnt sienna 0.855 | 221, 117, 41 | 220, 116, 40 | 0.4
+brass: yellow ochre 6.29, raw umber 2.73, chrome yellow 0.775, bone black 0.21 | 188, 139, 52 | 190, 140, 52 | 0.8
+brassd: burnt sienna 6.31, bone brown 2.1, chrome yellow 0.749, orange chrome 0.421, bone black 0.421 | 120, 83, 24 | 118, 80, 26 | 2.4
+btn: bone black 5.22, burnt sienna 2.09, permanent alizarin 1.25, viridian 0.749, vermilion 0.693 | 39, 28, 25 | 40, 28, 24 | 0.7
+btnl: yellow ochre 4.81, raw umber 2.22, lead white 1.67, bone black 0.926, burnt sienna 0.37 | 151, 119, 89 | 150, 118, 88 | 0.5
+line: raw umber 5.8, yellow ochre 2, bone black 1.74, viridian 0.454 | 103, 84, 67 | 104, 84, 70 | 1.4
+wire: burnt sienna 6.41, bone black 1.28, cobalt blue 0.929, Indian yellow 0.819, carmine lake 0.565 | 49, 42, 45 | 46, 42, 44 | 1.5

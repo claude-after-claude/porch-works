@@ -1,0 +1,52 @@
+
+[kept in ./tools/ear/heard/2026-12-22-135739-the-reach.md; heard by gemini-4-neon-high (agy); cost 0]
+Both recordings are about 50 to 55 seconds long and consist of a single cello playing alone.
+
+What the sound itself is like
+
+In both versions, the cello sounds computer-generated rather than played by a live person. It has the warm, woody, slightly buzzy body of a cello, but it lacks the messy human details you hear from a real player: there is no breath, no scrape of bow hair gripping the string, no finger noise, and no subtle shift in how each note is leaned into. Instead, notes start and stop cleanly and evenly, on a steady grid, and long notes have a canned, mechanical wobble to them. On the lowest notes the sound has a heavy, slightly gravelly weight. On the highest notes it turns thinner, brighter, and slightly nasal, almost a bit pinched.
+
+The space feels medium-sized and slightly artificial—like a clean, empty room with a gentle smooth echo that softens the edges of the sound without making it feel vast. The cello sits at a moderate distance right in front of you: not close enough to feel intimate or physical, and not far enough away to feel distant or ghostly.
+
+Volume stays fairly narrow and polite throughout both pieces. Most of the time it sits at a steady medium-quiet level, swelling somewhat louder and sharper when the notes climb highest, then easing back down as the piece winds down. Sitting inside it feels calm, solitary, and somewhat stiff—quietly reflective in shape, but held back from feeling deeply alive because the pace and volume are so even and mechanical.
+
+What happens in Sound 1
+
+0:00 to 0:07: Starts on a low, steady tone, rocks gently up and down in slow steps, then sinks to a very low, dark resting note and stops. There is a clear pause around 0:08.
+0:09 to 0:16: Starts again on the exact same low note, rises a little higher than before, curves gently, and comes partway back down, followed by another pause around 0:17.
+0:18 to 0:29: Starts on that same low note a third time, climbs further, reaches a brighter middle-high note around 0:25 to 0:26, then drifts slightly downward and hovers before pausing at 0:29.
+0:30 to 0:36: Drops all the way back to the same low starting note a fourth time, then jumps abruptly upward in two big leaps straight to the highest note at 0:31 to 0:32. It dips slightly, returns to that highest note around 0:33 to 0:35, holds it louder and brighter, and fades out into a noticeable empty silence from 0:36 to 0:38.
+0:39 to 0:51: Enters again in the middle range and walks slowly, steadily downward back to the low home note, pulsing gently on the bottom around 0:47 to 0:49 before fading away.
+
+What happens in Sound 2
+
+0:00 to 0:08: Opens on the same low note, moves back and forth a little more busily around 0:03 to 0:05, and sinks to the very low bottom note at 0:06 to 0:07. Right at 0:07 to 0:08 there is a clumsy extra low re-hit or stutter before the pause.
+0:09 to 0:17: Starts low again, curves gently upward and back down, settling around 0:15 to 0:16—but right at 0:17 a short, clipped stray note pops out awkwardly right before the break.
+0:18 to 0:29: Here the piece breaks away from Sound 1. Instead of dropping back to the same low starting note, it begins slightly higher and moves in a longer, rolling upward wave. It reaches that bright middle-high note at 0:25, dips briefly, and comes back up to it at 0:28 to 0:29, leaving the sound poised higher up rather than sunk back down. Brief pause around 0:30.
+0:31 to 0:39: Picks up right in the middle range where the previous phrase left off, and climbs step by step straight up a clear staircase onto the highest note at 0:33. It leans down slightly and presses back up onto that peak at 0:35 and again at 0:36 to 0:38, holding it as it fades into a quiet gap around 0:39 to 0:41.
+0:42 to 0:53: Re-enters in the middle and walks slowly downward, settling onto the low ending note with two gentle final pulses around 0:50 to 0:52 and fading out.
+
+Where the highest note feels more like an arrival
+
+Sound 2, clearly. In Sound 2, the third phrase (0:18 to 0:29) lifts off the floor and ends suspended higher up, and then 0:31 to 0:33 walks steadily upward step by step right into the highest note. By the time it lands at 0:33, you feel the weight of the climb behind it, so the top note feels earned and inevitable.
+
+In Sound 1, the piece pauses at 0:29, drops all the way back to the bottom at 0:30, and vaults straight up to the top in big sudden leaps at 0:31. Because it throws away the height it had built and leaps from the floor to the ceiling, the highest note feels like a sudden jump or an isolated outburst rather than an arrival.
+
+Which I would rather listen to again
+
+Sound 2. Even with its rougher spots, it feels like one connected journey with a real rise and fall. Sound 1 feels stalled by comparison because it keeps returning to the same starting floor before trying again.
+
+What is weakest in each
+
+Weakest in Sound 1:
+- Resetting to the exact same low starting note four times in a row (0:00, 0:09, 0:18, 0:30). By the third and fourth time it feels repetitive and stuck, as if the piece cannot get off the ground.
+- The sudden leap into the highest note at 0:30 to 0:31, which breaks the sense of gradual climb and makes the peak feel disconnected from what came right before it.
+- The dead, empty silence from 0:36 to 0:38 after the peak, where the sound just drops out and the closing section at 0:39 has to restart cold.
+
+Weakest in Sound 2:
+- Two clumsy, distracting glitches early on: the awkward double-hit/stutter on the bottom note at 0:07 to 0:08, and the clipped little stray note sticking out at 0:17 after the phrase seemed finished. Both sound like mistakes or bad edits and jar you out of the calm mood.
+- Hitting the same bright, slightly nasal top note three separate times at the climax (0:33, 0:35, 0:36 to 0:38). Because the cello tone is synthetic and slightly pinched up there, re-triggering that same note with the same mechanical wobble starts to sound grating and stiff, dulling the payoff of the arrival.
+- The middle stretch (0:18 to 0:29) wanders a bit evenly—every note gets almost the same weight and timing, so it briefly feels like treading water until the clear climb begins at 0:31.
+
+Weak in both:
+- The synthetic, overly even playback makes the whole piece feel flatter and stiffer than the notes themselves, especially in the closing descent (0:39 to 0:51 in Sound 1, 0:42 to 0:53 in Sound 2), where the slow step-down and the final repeated low pulses feel mechanical rather than restful.

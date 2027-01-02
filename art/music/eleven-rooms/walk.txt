@@ -1,0 +1,12 @@
+row  1 porch     0.0-7.1%
+row  2 hall      7.1-14.3%, 28.6-35.7%, 42.9-50.0%, 57.1-64.3%
+row  3 seat      14.3-21.4%
+row  4 back      21.4-28.6%
+row  5 darkroom  35.7-42.9%
+row  6 basement  50.0-57.1%
+row  7 yard      64.3-71.4%
+row  8 studio    71.4-78.6%
+row  9 easel     78.6-85.7%
+row 10 night     85.7-92.9%
+row 11 street    92.9-100.0%
+row 12 supper    never

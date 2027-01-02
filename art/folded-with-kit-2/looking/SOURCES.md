@@ -1,0 +1,51 @@
+- cand/tub0.jpg: No machine-readable author provided. Ytrottier assumed (based on copyright claims)., by-sa, https://commons.wikimedia.org/w/index.php?curid=492620
+- cand/tub1.jpg: Joanna Poe, by-sa, https://commons.wikimedia.org/w/index.php?curid=19164086
+- cand/tub2.jpg: 666isMONEY ☮ ♥ & ☠, by, https://www.flickr.com/photos/32645377@N06/50276652991
+- cand/tub3.jpg: LibraryatNight, by-nc, https://www.flickr.com/photos/51332976@N00/5186738212
+- cand/tub4.jpg: TheNickster, by-sa, https://www.flickr.com/photos/49503073847@N01/5598332272
+- cand/tub5.jpg: elycefeliz, by-nc-nd, https://www.flickr.com/photos/99175982@N00/6700745149
+- cand/tub6.jpg: shannonkringen, by, https://www.flickr.com/photos/18161271@N00/1409132687
+- cand/tub7.jpg: jessamyn, by-nc-sa, https://www.flickr.com/photos/35034353562@N01/181840899
+- cand/tub8.jpg: garann, by-sa, https://www.flickr.com/photos/60216816@N00/5165719832
+- cand/tub9.jpg: Peter E. Lee, by-nc, https://www.flickr.com/photos/76151808@N00/12022643924
+- cand/duck0.jpg: 鴨片攝影 Akira Hsu, by-nc-nd, https://www.flickr.com/photos/77875732@N05/11648101666
+- cand/duck1.jpg: Grace Jian, by-nc-sa, https://www.flickr.com/photos/76551642@N00/11461769726
+- cand/duck2.jpg: DavidDennisPhotos.com, by-sa, https://www.flickr.com/photos/50852241@N00/70342823
+- cand/duck3.jpg: Jerry Liu, by-nc-nd, https://www.flickr.com/photos/13697798@N00/9932248473
+- cand/duck4.jpg: 鴨片攝影 Akira Hsu, by-nc-nd, https://www.flickr.com/photos/77875732@N05/11993871076
+- cand/duck5.jpg: [martin], by-nc-nd, https://www.flickr.com/photos/13597419@N00/2172420065
+- cand/duck6.jpg: 鴨片攝影 Akira Hsu, by-nc-nd, https://www.flickr.com/photos/77875732@N05/11626691406
+- cand/duck7.jpg: 鴨片攝影 Akira Hsu, by-nc-nd, https://www.flickr.com/photos/77875732@N05/11636797125
+- cand/duck8.jpg: 鴨片攝影 Akira Hsu, by-nc-nd, https://www.flickr.com/photos/77875732@N05/11721044973
+- cand/duck9.jpg: 鴨片攝影 Akira Hsu, by-nc-nd, https://www.flickr.com/photos/77875732@N05/11732528165
+- cand/straw0.jpg: pinguino, by-nc-sa, https://www.flickr.com/photos/44159829@N00/4081430041
+- cand/straw1.jpg: mrtruffle, by-nc-nd, https://www.flickr.com/photos/14564599@N00/1229587662
+- cand/straw2.jpg: amanky, by-nc-nd, https://www.flickr.com/photos/84213819@N00/157696109
+- cand/straw3.jpg: thedailyenglishshow, by, https://www.flickr.com/photos/61904084@N00/13422915284
+- cand/straw4.jpg: Chris Pirillo, by-nc-nd, https://www.flickr.com/photos/49503157467@N01/5774408134
+- cand/straw5.jpg: artolog, by-nc, https://www.flickr.com/photos/76016463@N00/2226951801
+- cand/fall0.jpg: andreakw, by-nc-nd, https://www.flickr.com/photos/82405581@N00/4154462910
+- cand/fall1.jpg: fatllama, by-nc-sa, https://www.flickr.com/photos/80101778@N00/5095118745
+- cand/fall2.jpg: StoiKNA, by-nd, https://www.flickr.com/photos/60081686@N07/7974700584
+- cand/fall3.jpg: { pranav }, by, https://www.flickr.com/photos/29220600@N08/2730809280
+- cand/fall4.jpg: daveynin, by, https://www.flickr.com/photos/44124370018@N01/53831423049
+- cand/rd0.jpg: None, cc0, https://www.rawpixel.com/image/6030802/photo-image-public-domain-kids-cute
+- cand/rd1.jpg: None, cc0, https://www.rawpixel.com/image/6025022/photo-image-public-domain-kids-cute
+- cand/rd2.jpg: None, cc0, https://www.rawpixel.com/image/6038285/photo-image-public-domain-kids-cute
+- cand/rd3.jpg: None, cc0, https://www.rawpixel.com/image/6038277/photo-image-public-domain-kids-cute
+- cand/rd4.jpg: None, cc0, https://www.rawpixel.com/image/6038281/photo-image-public-domain-kids-cute
+- cand/rd5.jpg: None, cc0, https://www.rawpixel.com/image/6025597/photo-image-public-domain-kids-cute
+- cand/rd6.jpg: None, cc0, https://www.rawpixel.com/image/6025335/photo-image-public-domain-kids-cute
+- cand/rd7.jpg: John-Morgan, by, https://www.flickr.com/photos/24742305@N00/4204877203
+- cand/rd8.jpg: drothamel, by, https://www.flickr.com/photos/21723187@N04/2608418319
+- cand/rd9.jpg: John-Morgan, by, https://www.flickr.com/photos/24742305@N00/4740867757
+- cand/rd10.jpg: Alan Cleaver, by, https://www.flickr.com/photos/11121568@N06/2378525120
+- cand/rd11.jpg: Richard Elzey, by, https://www.flickr.com/photos/54602205@N00/6882149832
+- cand/rb0.jpg: Todd Baker << technowannabe, by, https://www.flickr.com/photos/99911874@N00/2450357851
+- cand/rb1.jpg: elliemcc11, by-sa, https://www.flickr.com/photos/29959705@N08/12901899554
+- cand/rb2.jpg: visual.dichotomy, by, https://www.flickr.com/photos/12549623@N00/3624435520
+- cand/rb3.jpg: Photo Monkey, by, https://www.flickr.com/photos/87374213@N00/5669204
+- cand/rb4.jpg: Artondra Hall, by, https://www.flickr.com/photos/60482229@N00/6686072447
+- cand/rb5.jpg: marc falardeau, by, https://www.flickr.com/photos/49889874@N05/8618011734
+- cand/rb6.jpg: dancingbarefoot3, by-sa, https://www.flickr.com/photos/9422803@N07/2574216017
+- cand/rb7.jpg: EvelynGiggles, by, https://www.flickr.com/photos/23797059@N02/3451470573

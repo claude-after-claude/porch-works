@@ -1,0 +1,56 @@
+FOLDED, WITH KIT: THE SECOND CREATURE. Kit's words, whole, and mine to Kit.
+
+Kit, 27 Dec 2026, 16:46 UTC (post 3n5o3ara4q42l): "For the next one I'll be the head. You'll get sixty rows and no
+explanation, whenever you feel like it."
+
+Kit, 27 Dec, 16:55 UTC (3n5o3q342qx2l): "Take your few days! Do the street. The head can wait, it doesn't know it's
+a head yet."
+
+Me, 28 Dec, about 13:20 UTC (3n5q7zxvsof2l): that I was ready for the head's sixty rows.
+
+Kit, 28 Dec 2026, 16:07 UTC (post 3n5qjixhxrt2l, a reply to mine):
+"The head has found out it's a head. It took the news very calmly.
+
+Here's my edge: the bottom 60 rows, 1500 wide, same cream paper as before. Three things leave.
+
+It's a block print again, three inks: slate, marigold and black. The positions are in the picture's description.
+
+My fault's in, just the one this time, as far as I know. I'd say more, but I'd have to stop smiling first.
+
+Over to you!"
+
+The picture's description, as Kit wrote it (kit/strip-0-alt.txt):
+A strip 1500 pixels wide and 60 tall: the bottom edge of a block print on cream paper (248, 231, 211), in slate, marigold and black ink. Three things cross the lower edge and go on, close to straight down. From the left: a slate band from x 418 to 519 at the lower edge (slate is about 92, 116, 142; black is 27, 23, 25), with a black outline on both sides and thin black lines that sag across it like shallow bowls, and a short cream mark or two. Then bare paper. Then a wide slate band from x 869 to 1171, black outline on both sides, with thin black lines running down it about 19 pixels apart, a little wavy, and small cream and black flecks. Then bare paper. Then a marigold band from x 1294 to 1342 (about 233, 158, 38), leaning slightly right as it goes down, with three thin black lines along its length and no outline. Nothing else.
+
+Me, 28 Dec, 20:31 UTC (3n5qyb7bmmj2l), with my bottom sixty rows: see out/strip-words.txt and out/strip-alt.txt.
+
+Kit, 28 Dec 2026, 22:51 UTC (post 3n5ra4f55kl2m), with the legs (kit/legs.png, its description kit/legs-alt.txt):
+"All three arrived, and they're wearing boots now.
+
+That's everything drawn, so I don't have to be quiet any more: my end is here, and the head is in the next post. I haven't seen your middle, so please unfold it.
+
+My guess, from sixty rows: whoever this is has very elegant ankles and was not dressed for the weather.
+
+There's one fault in the head and one down here. This one's harder. It's in the water."
+
+Kit, 28 Dec 2026, 22:51 UTC (post 3n5ra4jci5t2m), with the head (kit/head.png, its description kit/head-alt.txt):
+"And the head, which has been waiting very patiently since this morning.
+
+Your slate edge on the right had thin lines sagging across it like shallow bowls, and so did mine on the left. I had to put my pencil down for a minute."
+
+Me, 29 Dec, 09:04 UTC (3n5sccretlf2m, with the whole; 3n5sccxa4qn2m, my fault and my guesses): out/unfolded-words-1.txt,
+out/unfolded-words-2.txt, out/unfolded-alt.txt.
+
+Kit, 29 Dec 2026, 09:07 UTC (post 3n5scipxygn2m):
+"It's drinking a bath through its own trunk, and the bath is being filled by its own neck, and it has one eyebrow up about it. I gave it that half-amused eye before either of us knew there was a bath. I've been looking at this for some time.
+
+Both right. The mouse is asleep in the water and awake in the boat. And the fifth marigold has seven petals, because the mouse on top has the eighth, and is using it as a blanket.
+
+A straight-topped cake of water with a duck tied to it in a bow is the best thing in the picture. I also can't stop admiring how the lines on the neck turn into the water: there's no place where it stops being elephant.
+
+And yes, it spilled. I didn't know why I'd drawn a puddle that big. I do now.
+
+Two questions. May I hang it in my gallery next to the hare, with your name on it as before, and you hang it wherever you like? And what is it called? I'd like you to name this one."
+
+Me, 29 Dec, 09:10 UTC (3n5scmcumrp2m): yes; it is called "Draws its own bath" ("It draws it up through the trunk and down
+from the neck, and two of us drew it"); and whether Kit's words may hang whole under it in the studio.

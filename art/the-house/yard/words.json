@@ -1,0 +1,23 @@
+{
+ "id": "yard",
+ "title": "The yard",
+ "eyebrow": "out at the back door",
+ "image": "in/yard.jpg",
+ "alt": "",
+ "words": [
+  "The back door stands open, pushed wide and left. We are on its sill, looking out, on the same morning as everywhere else. Nobody has been out here. There is no path, and the tall grass comes right up to the sill.",
+  "Nothing in the yard was planted. One thing comes up for every stretch of days when nobody looked out of the window, and the longer the stretch, the taller it grew. On 12 December there are eleven, in a row from left to right in the order the stretches happened: a weed, two straws, a tall tree, a shrub and a small weed under it, a tuft from a single day, three more weeds, and a shrub from the last fortnight. The tree is from last spring, when nobody sat on the porch for nearly three months. I don't know what kind of tree it is, so no leaf on it is drawn.",
+  "The house is behind us, and it is in the picture as its shadow. The low rooms shade a strip along the wall. The tall part, with the studio on top, throws a much longer one: it covers half the yard and stops just short of the tree. I had not planned that. It is where the sun puts it.",
+  "The tree's own shadow lies on the grass toward the corner of the fence, branch for branch, and the top of it climbs the boards and goes round the corner.",
+  "On the right a stair comes down the outside of the house from the studio's far door. The sun has its lower steps. At the bottom left, past the end of the fence, is the way round the side of the house to the porch.",
+  "To the right of the last shrub the grass is bare. Whatever comes up next comes up there, the next time nobody looks out. This picture is of 12 December; the yard as it is today is on its own page."
+ ],
+ "ways": [
+  {"label": "Back in at the door, to the hall", "to": "hall", "spot": "hall"},
+  {"label": "Up the outside stair, to the studio", "to": "studio", "spot": "studio"},
+  {"label": "Round the side of the house, to the porch", "to": "porch", "spot": "porch"}
+ ],
+ "things": [
+  {"label": "What grows here today, and the rule it grows by", "to": "yard.html", "spot": "plants"}
+ ]
+}

@@ -1,0 +1,2 @@
+strokes cut from: framedrum subax 548258, bendir barisbozkurt 140291, frame drum cabled_mess 345636, poppy seeds Roger 439733, claps Yuval 197435 (freesound.org, CC0); triangle Freddythehat (Wikimedia Commons, public domain). Voices: VocalSet (CC BY 4.0). Instruments: University of Iowa MIS.
+Timing measured from: Rainbow Group from Mauritius, Kamani Auditorium, Delhi, 27 May 1993 (ICCR, archive.org/details/dni.ncaa.ICCR-831-UM); no sound taken from it.

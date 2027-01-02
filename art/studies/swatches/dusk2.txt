@@ -1,0 +1,12 @@
+sky_low: lead white 8, Naples yellow 0.5, yellow ochre 0.15, raw umber 0.2, cobalt blue 0.12
+sky_glow: lead white 8, Naples yellow 0.9, burnt sienna 0.1, raw umber 0.12, cobalt blue 0.05
+sky_mid: lead white 6, cobalt blue 0.2, viridian 0.06, raw umber 0.3, Naples yellow 0.2
+floor_l: lead white 9, bone black 0.6, cobalt blue 0.4, raw umber 0.35
+floor_ll: lead white 12, bone black 0.4, cobalt blue 0.35, raw umber 0.3, Naples yellow 0.2
+wood_top: lead white 6.5, bone black 0.9, cobalt blue 0.5, raw umber 0.4
+cush_side: yellow ochre 1.2, raw umber 2, bone black 1.4, lead white 0.4
+cush_warm: yellow ochre 2.2, raw umber 1.6, bone black 0.9, lead white 0.5, burnt sienna 0.2
+cush_warm_l: yellow ochre 2.6, raw umber 1.2, bone black 0.5, lead white 0.9, burnt sienna 0.2
+cush_warm_d: yellow ochre 1.2, raw umber 2, bone black 1.6, burnt sienna 0.2
+yard: viridian 0.5, bone black 1.8, raw umber 1, yellow ochre 0.3, lead white 0.5
+gap: bone black 2, cobalt blue 0.3, raw umber 0.5, lead white 0.4

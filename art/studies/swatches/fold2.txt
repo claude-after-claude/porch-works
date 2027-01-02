@@ -1,0 +1,16 @@
+ground: lead white 4, raw umber 1.5, bone black 0.55, burnt sienna 0.15
+wall_d: lead white 3, raw umber 1.4, bone black 0.8
+wall_l: lead white 4.2, raw umber 1.4, bone black 0.65
+glass_c: lead white 10, cobalt blue 0.012
+glass_w: lead white 10, yellow ochre 0.1, Naples yellow 0.15
+sill: lead white 10, raw umber 0.2, yellow ochre 0.08
+table_f: lead white 8, raw umber 0.7, yellow ochre 0.35, bone black 0.05
+table_n: lead white 5, raw umber 1.2, yellow ochre 0.4, bone black 0.25
+paper: lead white 10, raw umber 0.08, cobalt blue 0.01
+edge: lead white 8, bone black 0.5, raw umber 0.3
+note: lead white 10, cobalt blue 0.02, bone black 0.03
+sh_paper: lead white 9, bone black 0.35, cobalt blue 0.05, raw umber 0.15
+sh_table: lead white 3.5, raw umber 1.4, bone black 0.6, yellow ochre 0.2
+slip: lead white 10, raw umber 0.4, yellow ochre 0.2
+glow: lead white 6, Naples yellow 1.2, yellow ochre 0.6
+core: lead white 8, Naples yellow 1.0

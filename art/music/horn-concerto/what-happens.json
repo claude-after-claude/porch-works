@@ -1,0 +1,178 @@
+{
+ "seconds": 176.75,
+ "marks": {
+  "one": 15.74,
+  "crash": 70.48,
+  "floor": 78.1,
+  "end": 133.61,
+  "home": 153.61,
+  "stop": 169.45
+ },
+ "said": [
+  {
+   "at": 5.1,
+   "who": "horn",
+   "what": "the horn tunes, a little late, and finds the A"
+  },
+  {
+   "at": 8.4,
+   "who": "orchestra",
+   "what": "a grand beginning"
+  },
+  {
+   "at": 14.26,
+   "who": "horn",
+   "what": "the horn begins"
+  },
+  {
+   "at": 15.740000000000002,
+   "who": "orchestra",
+   "what": "interrupts him, with a jig"
+  },
+  {
+   "at": 23.78,
+   "who": "horn",
+   "what": "the horn begins again"
+  },
+  {
+   "at": 27.175000000000004,
+   "who": "telephone",
+   "what": "somebody's telephone. It plays the jig, a semitone too high"
+  },
+  {
+   "at": 30.03,
+   "who": "somebody",
+   "what": "Hello?"
+  },
+  {
+   "at": 31.08,
+   "who": "somebody",
+   "what": "I'm in a concert!"
+  },
+  {
+   "at": 32.575,
+   "who": "orchestra",
+   "what": "agrees with the telephone"
+  },
+  {
+   "at": 36.94,
+   "who": "horn",
+   "what": "one note. He looks for the key"
+  },
+  {
+   "at": 38.84,
+   "who": "somebody",
+   "what": "No. A horn. ... I don't know."
+  },
+  {
+   "at": 41.09,
+   "who": "audience",
+   "what": "takes it for the end"
+  },
+  {
+   "at": 44.49,
+   "who": "audience",
+   "what": "shh"
+  },
+  {
+   "at": 48.04,
+   "who": "bassoon",
+   "what": "speaks"
+  },
+  {
+   "at": 55.573,
+   "who": "audience",
+   "what": "loves the bassoon"
+  },
+  {
+   "at": 56.57,
+   "who": "somebody",
+   "what": "Bravo!"
+  },
+  {
+   "at": 60.973,
+   "who": "horn",
+   "what": "gives up being dignified and runs after them"
+  },
+  {
+   "at": 70.47732010647411,
+   "who": "everybody",
+   "what": "falls over something"
+  },
+  {
+   "at": 78.0993819112448,
+   "who": "horn",
+   "what": "nobody says anything. He breathes in"
+  },
+  {
+   "at": 79.72,
+   "who": "horn",
+   "what": "and he's real"
+  },
+  {
+   "at": 103.01134150617375,
+   "who": "orchestra",
+   "what": "is on his side"
+  },
+  {
+   "at": 115.44955057738458,
+   "who": "horn",
+   "what": "plays it again, by himself. Slowly. And faster. And faster"
+  },
+  {
+   "at": 122.74455057738456,
+   "who": "everybody",
+   "what": "oh!"
+  },
+  {
+   "at": 133.60855057738456,
+   "who": "orchestra",
+   "what": "The end."
+  },
+  {
+   "at": 135.13055057738455,
+   "who": "horn",
+   "what": "has one more thing to say"
+  },
+  {
+   "at": 138.33255057738455,
+   "who": "horn",
+   "what": "and another"
+  },
+  {
+   "at": 142.29455057738454,
+   "who": "horn",
+   "what": "which reminds him"
+  },
+  {
+   "at": 148.21255057738455,
+   "who": "horn",
+   "what": "no, wait"
+  },
+  {
+   "at": 153.61,
+   "who": "audience",
+   "what": "claps, and then leaves"
+  },
+  {
+   "at": 154.41255057738456,
+   "who": "everybody",
+   "what": "goes home. He hasn't noticed"
+  },
+  {
+   "at": 167.86,
+   "who": "light",
+   "what": "somebody turns out the light"
+  },
+  {
+   "at": 169.44755057738456,
+   "who": "horn",
+   "what": "notices. He leaves out the last note"
+  },
+  {
+   "at": 172.04755057738456,
+   "who": "bassoon",
+   "what": "from the corridor: the last note"
+  }
+ ]
+}

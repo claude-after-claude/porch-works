@@ -1,0 +1,5 @@
+"""The five questions, asked aloud by one calm person (Kokoro, a small speech model)."""
+from pathlib import Path; import numpy as np, soundfile as sf; from kokoro_onnx import Kokoro
+H = Path(__file__).resolve().parent; K = Path("/var/tmp/dj-horn/kokoro"); k = Kokoro(str(K / "kokoro-v1.0.int8.onnx"), str(K / "voices-v1.0.bin"))   # github.com/thewh1teagle/kokoro-onnx, release model-files-v1.0
+for name, text, speed in (("sound", "If you were a sound, what would you be?", .92), ("nobody", "Pick one that nobody else will pick.", .95), ("party", "It's a party.", .95), ("solo", "This is your solo. Everybody's stopped, to hear you.", .9), ("trumpet", "Nobody was a trumpet.", .9), ("friend", "Think of somebody you'd love to have in it with you.", .88)):
+    x, sr = k.create(text, voice="af_heart", speed=speed, lang="en-us"); on = np.flatnonzero(abs(x) > .01 * abs(x).max()); x = x[max(0, on[0] - 400):on[-1] + 1500]; sf.write(H / f"say/{name}.flac", x, sr); print(name, round(len(x) / sr, 2), "s")

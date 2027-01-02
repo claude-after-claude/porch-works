@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ding (A Career), to read in its own time</title><meta name="description" content="A radio play for one bell and everybody else, to read at the speed it happens, with or without the sound.">
+<meta name="theme-color" content="#2b1a12">
+<style>
+html,body{margin:0;height:100%;background:#2b1a12;overflow:hidden;font-family:Georgia,"Times New Roman",serif}
+canvas,#stage{position:fixed;inset:0;width:100%;height:100%;display:block}
+#stage{overflow:hidden;transition:none}
+#ding{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);font-size:26px;letter-spacing:.14em;color:#fff3cf;opacity:0;text-shadow:0 0 3px rgba(70,34,6,.75),0 1px 9px rgba(90,46,10,.55),0 0 22px rgba(255,214,130,.8);pointer-events:none}
+.l{position:absolute;transform:translate(-50%,-50%);max-width:min(74vw,17em);width:max-content;text-align:center;line-height:1.25;opacity:0;color:var(--ink);will-change:opacity,transform,filter;font-size:clamp(21px,5.4vw,34px)}
+.l.s{font-size:clamp(14px,3.4vw,19px);font-style:italic;opacity:0;letter-spacing:.02em}
+#ask{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1em;padding:24px;box-sizing:border-box;text-align:center;color:#ecdcc0;font-size:18px;line-height:1.5;background:rgba(30,18,12,.35);transition:opacity 1.4s}
+#ask p{margin:0;max-width:27em} #ask h1{font-weight:400;font-size:34px;margin:0}
+button{font:inherit;color:#ffe9bd;background:none;border:1px solid #a3825a;border-radius:2px;padding:.65em 1.5em;cursor:pointer;min-width:13em} button:hover,button:focus-visible{border-color:#ffe9bd;outline:none}
+#ask a{color:inherit;font-size:15px;opacity:.8}
+#esc{position:fixed;right:max(14px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));color:#fff;opacity:.34;font-size:14px;text-decoration:none;font-style:italic} #esc:hover,#esc:focus-visible{opacity:1}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas><div id="stage" aria-hidden="true"></div><div id="ding" aria-hidden="true">ding</div>
+<a id="esc" href="ding.html">back</a>
+<div id="ask"><h1>Ding (A Career)</h1><p id="msg">The whole play, to read at the speed it happens. Three minutes and a half. Don't look away at sea.</p>
+<button id="loud" type="button">With the sound</button><button id="mute" type="button">In silence</button><a href="ding-script.txt">or all at once, as a script</a></div>
+<script>
+const LEN = /*LEN*/, P = /*P*/, FIRST = /*FIRST*/, N = /*N*/, SCENES = /*SCENES*/, L = /*LINES*/;
+// The rule: the ding is the same 66 times. One word, one place, one size, one curve, one ring of light. Nothing in here may ask which scene it is.
+const STRUCK = (s) => s < 0 ? 0 : Math.min(1, s / .03) * Math.exp(-Math.max(0, s - .10) / .62), RING = (s) => 1 - Math.exp(-s / .22);
+const ROOM = {                       // three colours that run into each other, how bright it is there without the ding, the ink
+  house:   [[150, 88, 46], [196, 128, 70], [92, 50, 30], .95, "#fff0d4"], street: [[44, 52, 84], [70, 66, 92], [26, 30, 52], .42, "#d8dcf2"], office: [[176, 184, 164], [206, 206, 184], [132, 142, 130], 1, "#2c3430"],
+  lift:    [[122, 96, 84], [178, 142, 104], [74, 58, 66], .92, "#fff2dc"], kitchen: [[232, 190, 92], [240, 140, 84], [250, 220, 150], 1, "#5a2413"], studio: [[214, 52, 110], [88, 60, 206], [250, 176, 60], 1, "#ffffff"],
+  concert: [[108, 18, 32], [164, 50, 38], [52, 10, 24], .72, "#ffe6bf"], office2: [[84, 92, 92], [110, 112, 106], [52, 58, 64], .66, "#e9ebdf"], sea: [[14, 74, 92], [40, 118, 124], [8, 36, 58], 0, "#fbf3dc"] };
+const $ = (id) => document.getElementById(id), cv = $("c"), W = 72, H = 72, g = cv.getContext("2d"); cv.width = W; cv.height = H; cv.style.imageRendering = "auto"; cv.style.filter = "blur(6px) saturate(1.08)"; cv.style.transform = "scale(1.08)";
+const im = g.createImageData(W, H), q = new URLSearchParams(location.search), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const ease = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }, mix = (a, b, k) => a + (b - a) * k;
+function weather(t) {                // where we are, and how far already into where we're going: nothing here is cut
+  let i = 0; while (i + 1 < SCENES.length && t >= SCENES[i + 1][0] - 1.1) i++;
+  const [s, r] = SCENES[i], B = ROOM[r]; if (!i) return [B[0], B[1], B[2], B[3], B[4]];
+  const A = ROOM[SCENES[i - 1][1]], k = ease((t - s + 1.1) / (r === "sea" ? 2.4 : 2.2)), c = (n) => A[n].map((v, j) => mix(v, B[n][j], k)); return [c(0), c(1), c(2), mix(A[3], B[3], k), k > .5 ? B[4] : A[4]];
+}
+let start = null, snd = null, off = 0; let over = false; const now = () => over ? LEN : snd ? snd.currentTime : start === null ? null : (performance.now() - start) / 1000 + off;
+const els = L.map((l) => { const e = document.createElement("div"); e.className = "l" + (l.s ? " s" : ""); e.textContent = l.x; if (l.z) e.style.fontSize = l.z; $("stage").append(e); return e; });
+function frame() {
+  const t = now(), T = t === null ? performance.now() / 1000 % 1000 : t, w = innerWidth, h = innerHeight, far = Math.hypot(w, h) / 2;
+  const [a, b, c, amb, ink] = t === null ? [...ROOM.house] : weather(T); $("stage").style.setProperty("--ink", ink);
+  const n = Math.floor((T - FIRST) / P), s = t === null || T < FIRST ? -1 : n < N ? T - FIRST - n * P : T - FIRST - (N - 1) * P, li = STRUCK(s), rad = RING(Math.max(0, s)) * far * 1.15, soft = far * .28;
+  const hit = t !== null && T > HIT && T < HIT + 1.2 ? Math.exp(-(T - HIT) / .16) : 0, d = im.data, u = T * (calm ? .03 : .11);
+  for (let y = 0, p = 0; y < H; y++) for (let x = 0; x < W; x++, p += 4) {
+    const X = x / W * 3.1, Y = y / H * 3.1, qx = Math.sin(Y * 1.7 + u * 1.9) + Math.sin(X * 1.1 - u * 1.3 + 2), qy = Math.sin(X * 1.9 - u * 1.6 + 4) + Math.sin(Y * 1.3 + u * 1.1), v = .5 + .25 * (Math.sin(X + qx * 1.3 + u) + Math.sin(Y * 1.2 + qy * 1.4 - u * .7)), z = .5 + .5 * Math.sin(X * .8 - Y * .9 + qx - qy + u * .8);
+    const r = Math.hypot((x + .5) / W * w - w / 2, (y + .5) / H * h - h / 2), lit = li * ease((rad - r) / soft + .5) * (1 - .35 * r / far), rim = li * Math.exp(-(((r - rad) / (soft * .22)) ** 2)) * .30, k = amb + (1 - amb) * lit;
+    for (let j = 0; j < 3; j++) d[p + j] = (mix(mix(a[j], b[j], v), c[j], z * .62)) * k + [255, 206, 120][j] * (rim * .55 + lit * .10 * (amb > 0 ? 1 : .8)) + 255 * hit; d[p + 3] = 255;
+  }
+  g.putImageData(im, 0, 0); $("ding").style.opacity = li;
+  if (t !== null) {
+    const mask = `linear-gradient(rgba(0,0,0,${amb.toFixed(3)}),rgba(0,0,0,${amb.toFixed(3)})),radial-gradient(circle at 50% 50%,rgba(0,0,0,${li.toFixed(3)}) ${Math.max(0, rad - soft)}px,transparent ${rad + soft * .4}px)`;
+    const st = $("stage").style; st.maskImage = st.webkitMaskImage = amb > .985 ? "none" : mask;
+    L.forEach((l, i) => { const q = T - l.t, e = els[i]; if (q < 0 || q > l.d + 1.2) { if (e.style.opacity !== "0") e.style.opacity = 0; return; }
+      const inn = ease(q / l.i), out = ease((q - l.d) / 1.2), y = l.y + (l.v || 0) * q; e.style.left = l.p + (l.u || 0) * q + "%"; e.style.top = y + "%"; e.style.opacity = inn * (1 - out) * (l.o || 1);
+      e.style.filter = out > 0 ? `blur(${(out * 9).toFixed(1)}px)` : "none"; e.style.transform = `translate(-50%,-50%) scale(${(1 + .02 * q + out * .12).toFixed(3)}) rotate(${l.r || 0}deg)`; });
+    if (T >= LEN - .05) done();
+  }
+  requestAnimationFrame(frame);
+}
+const HIT = /*HIT*/;
+function go(loud) { over = false; const from = +(q.get("t") || 0); $("ask").style.opacity = 0; $("ask").style.pointerEvents = "none"; if (loud) { snd = new Audio("ding.mp3"); snd.currentTime = from; snd.play().catch(() => { snd = null; off = from; start = performance.now(); }); } else { off = from; start = performance.now(); } }
+function done() { if (over) return; over = true; snd = null; start = null; $("msg").textContent = "It goes on, as far as anybody knows."; $("ask").style.opacity = 1; $("ask").style.pointerEvents = ""; }
+$("loud").onclick = () => go(true); $("mute").onclick = () => go(false); if (q.has("auto")) go(false); frame();
+</script></body></html>

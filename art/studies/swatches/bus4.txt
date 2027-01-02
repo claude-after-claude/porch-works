@@ -1,0 +1,6 @@
+g1: viridian 4, yellow ochre 1, bone black 0.5, lead white 0.3
+g2: viridian 3, chrome yellow 0.3, bone black 0.6, lead white 0.3
+g3: copper green 2, viridian 2, yellow ochre 1, bone black 0.4, lead white 0.3
+g4: viridian 3, yellow ochre 0.6, lead white 0.6
+gl1: viridian 3, yellow ochre 1, lead white 2
+gl2: viridian 2, chrome yellow 0.3, lead white 2.5

@@ -1,0 +1,20 @@
+{
+ "eye": [
+  569.1,
+  307.7
+ ],
+ "beak_tip": [
+  731.1,
+  413.0
+ ],
+ "scale_units_per_copy_px": 0.9,
+ "zones": {
+  "plume": 0.0607,
+  "skin": 0.0449,
+  "wattle": 0.0061,
+  "casque": 0.0338,
+  "beak": 0.0122
+ },
+ "share_of_fold": 0.158,
+ "fringe_points": 1427
+}

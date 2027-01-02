@@ -1,0 +1,36 @@
+| flesh@0.000 | lead white 1, burnt sienna 5.6, ultramarine blue 2, permanent alizarin 2, bone black 2 | 54, 52, 59 |
+| flesh@0.200 | lead white 4.8, burnt sienna 5.04, ultramarine blue 1.6, permanent alizarin 1.6, bone black 1.6, yellow ochre 1.12, vermilion 0.2 | 97, 87, 91 |
+| flesh@0.400 | lead white 8.6, burnt sienna 4.48, ultramarine blue 1.2, permanent alizarin 1.2, bone black 1.2, yellow ochre 2.24, vermilion 0.4 | 125, 106, 104 |
+| flesh@0.600 | lead white 12.4, burnt sienna 3.92, ultramarine blue 0.8, permanent alizarin 0.8, bone black 0.8, yellow ochre 3.36, vermilion 0.6 | 152, 123, 113 |
+| flesh@0.750 | lead white 15.25, burnt sienna 3.5, ultramarine blue 0.5, permanent alizarin 0.5, bone black 0.5, yellow ochre 4.2, vermilion 0.75 | 171, 133, 117 |
+| flesh@0.860 | lead white 17.34, burnt sienna 3.192, ultramarine blue 0.28, permanent alizarin 0.28, bone black 0.28, yellow ochre 4.816, vermilion 0.86 | 188, 141, 119 |
+| flesh@0.930 | lead white 18.67, burnt sienna 2.996, ultramarine blue 0.14, permanent alizarin 0.14, bone black 0.14, yellow ochre 5.208, vermilion 0.93 | 202, 146, 120 |
+| flesh@0.970 | lead white 19.43, burnt sienna 2.884, ultramarine blue 0.06, permanent alizarin 0.06, bone black 0.06, yellow ochre 5.432, vermilion 0.97 | 209, 147, 119 |
+| flesh@1.000 | lead white 20, burnt sienna 2.8, yellow ochre 5.6, vermilion 1 | 216, 149, 120 |
+| hair@0.000 | bone black 8, raw umber 4.8, ultramarine blue 0.8, permanent alizarin 0.8 | 37, 34, 30 |
+| hair@0.200 | bone black 6.4, raw umber 5.44, ultramarine blue 0.64, permanent alizarin 0.64, burnt sienna 0.96, yellow ochre 0.64, lead white 0.24 | 55, 48, 43 |
+| hair@0.400 | bone black 4.8, raw umber 6.08, ultramarine blue 0.48, permanent alizarin 0.48, burnt sienna 1.92, yellow ochre 1.28, lead white 0.48 | 74, 61, 54 |
+| hair@0.600 | bone black 3.2, raw umber 6.72, ultramarine blue 0.32, permanent alizarin 0.32, burnt sienna 2.88, yellow ochre 1.92, lead white 0.72 | 96, 76, 65 |
+| hair@0.750 | bone black 2, raw umber 7.2, ultramarine blue 0.2, permanent alizarin 0.2, burnt sienna 3.6, yellow ochre 2.4, lead white 0.9 | 113, 86, 71 |
+| hair@0.860 | bone black 1.12, raw umber 7.552, ultramarine blue 0.112, permanent alizarin 0.112, burnt sienna 4.128, yellow ochre 2.752, lead white 1.032 | 132, 98, 77 |
+| hair@0.930 | bone black 0.56, raw umber 7.776, ultramarine blue 0.056, permanent alizarin 0.056, burnt sienna 4.464, yellow ochre 2.976, lead white 1.116 | 145, 106, 79 |
+| hair@0.970 | bone black 0.24, raw umber 7.904, burnt sienna 4.656, yellow ochre 3.104, lead white 1.164 | 156, 113, 81 |
+| hair@1.000 | raw umber 8, burnt sienna 4.8, yellow ochre 3.2, lead white 1.2 | 163, 117, 81 |
+| beard@0.000 | bone black 6, raw umber 4, ultramarine blue 1.2, permanent alizarin 0.6 | 37, 35, 32 |
+| beard@0.200 | bone black 4.8, raw umber 3.84, ultramarine blue 0.96, permanent alizarin 0.48, burnt sienna 1.2, yellow ochre 0.8, lead white 0.96 | 61, 55, 52 |
+| beard@0.400 | bone black 3.6, raw umber 3.68, ultramarine blue 0.72, permanent alizarin 0.36, burnt sienna 2.4, yellow ochre 1.6, lead white 1.92 | 83, 72, 66 |
+| beard@0.600 | bone black 2.4, raw umber 3.52, ultramarine blue 0.48, permanent alizarin 0.24, burnt sienna 3.6, yellow ochre 2.4, lead white 2.88 | 106, 87, 78 |
+| beard@0.750 | bone black 1.5, raw umber 3.4, ultramarine blue 0.3, permanent alizarin 0.15, burnt sienna 4.5, yellow ochre 3, lead white 3.6 | 129, 102, 87 |
+| beard@0.860 | bone black 0.84, raw umber 3.312, ultramarine blue 0.168, permanent alizarin 0.084, burnt sienna 5.16, yellow ochre 3.44, lead white 4.128 | 146, 113, 92 |
+| beard@0.930 | bone black 0.42, raw umber 3.256, ultramarine blue 0.084, burnt sienna 5.58, yellow ochre 3.72, lead white 4.464 | 164, 123, 95 |
+| beard@0.970 | bone black 0.18, raw umber 3.224, burnt sienna 5.82, yellow ochre 3.88, lead white 4.656 | 176, 129, 95 |
+| beard@1.000 | raw umber 3.2, burnt sienna 6, yellow ochre 4, lead white 4.8 | 186, 135, 96 |
+| coat@0.000 | carmine lake 6, vermilion 0.8, raw umber 2.4, ultramarine blue 2, bone black 2 | 53, 15, 19 |
+| coat@0.200 | carmine lake 4.8, vermilion 1.84, raw umber 1.92, ultramarine blue 1.6, bone black 1.6, red lead 1.2, lead white 0.24 | 76, 22, 26 |
+| coat@0.400 | carmine lake 3.6, vermilion 2.88, raw umber 1.44, ultramarine blue 1.2, bone black 1.2, red lead 2.4, lead white 0.48 | 98, 27, 30 |
+| coat@0.600 | carmine lake 2.4, vermilion 3.92, raw umber 0.96, ultramarine blue 0.8, bone black 0.8, red lead 3.6, lead white 0.72 | 120, 33, 33 |
+| coat@0.750 | carmine lake 1.5, vermilion 4.7, raw umber 0.6, ultramarine blue 0.5, bone black 0.5, red lead 4.5, lead white 0.9 | 139, 39, 35 |
+| coat@0.860 | carmine lake 0.84, vermilion 5.272, raw umber 0.336, ultramarine blue 0.28, bone black 0.28, red lead 5.16, lead white 1.032 | 156, 45, 35 |
+| coat@0.930 | carmine lake 0.42, vermilion 5.636, raw umber 0.168, ultramarine blue 0.14, bone black 0.14, red lead 5.58, lead white 1.116 | 170, 49, 34 |
+| coat@0.970 | carmine lake 0.18, vermilion 5.844, raw umber 0.072, ultramarine blue 0.06, bone black 0.06, red lead 5.82, lead white 1.164 | 180, 52, 33 |
+| coat@1.000 | vermilion 6, red lead 6, lead white 1.2 | 189, 55, 32 |

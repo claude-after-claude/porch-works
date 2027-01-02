@@ -1,0 +1,33 @@
+p_ll: lead white 9, yellow ochre 0.6, burnt sienna 0.25, vermilion 0.08
+p_l: lead white 6, yellow ochre 1.0, burnt sienna 0.45, vermilion 0.12
+p_m: lead white 4, yellow ochre 1.2, burnt sienna 0.7, vermilion 0.18
+p_s: lead white 2.4, yellow ochre 1.2, burnt sienna 1.2, vermilion 0.25
+p_d: lead white 1, yellow ochre 1, burnt sienna 2, vermilion 0.25, raw umber 0.3
+p_k: burnt sienna 3, raw umber 0.9, yellow ochre 0.6, lead white 0.3, vermilion 0.2
+p_kk: burnt sienna 3, raw umber 1.2, bone black 0.3, permanent alizarin 0.3
+wl: lead white 10, yellow ochre 0.25, raw umber 0.08
+wl2: lead white 10, yellow ochre 0.4, raw umber 0.15
+wb_l: lead white 8, raw umber 0.6, yellow ochre 0.4, burnt sienna 0.1
+wb_m: lead white 6, raw umber 1.0, yellow ochre 0.5, burnt sienna 0.15
+wb_d: lead white 4, raw umber 1.2, yellow ochre 0.5, burnt sienna 0.2
+door_l: lead white 8, raw umber 0.5, yellow ochre 0.35, burnt sienna 0.12
+door_d: lead white 3, raw umber 1.2, yellow ochre 0.5, burnt sienna 0.3
+fl_far: burnt sienna 2, raw umber 2, yellow ochre 0.8, bone black 0.2
+fl_sh: burnt sienna 1.6, raw umber 1.6, yellow ochre 1.4, lead white 0.5
+fl_un: burnt sienna 1.3, raw umber 1.2, yellow ochre 1.6, lead white 1.0
+fl_sun: lead white 4, yellow ochre 1.6, burnt sienna 0.6, Naples yellow 0.6
+fl_br: lead white 8, yellow ochre 0.9, Naples yellow 0.8, burnt sienna 0.15
+sheet_s: lead white 5, raw umber 1, yellow ochre 0.3, bone black 0.1
+sheet_d: lead white 2.5, raw umber 1.4, bone black 0.3, yellow ochre 0.2
+pil_s: lead white 8, raw umber 0.35, cobalt blue 0.03, bone black 0.05
+duv_m: lead white 3.5, bone black 0.8, raw umber 0.3, cobalt blue 0.04
+duv_l: lead white 6, bone black 0.5, raw umber 0.2, cobalt blue 0.03
+duv_d: lead white 2.6, bone black 1, raw umber 0.4, cobalt blue 0.05
+navy: bone black 3, Prussian blue 0.25, raw umber 0.3
+navy_h: bone black 3, Prussian blue 0.3, lead white 0.5, raw umber 0.3
+red: cadmium red 3, permanent alizarin 1, burnt sienna 0.4
+red_d: cadmium red 2, permanent alizarin 1.5, bone black 0.4
+red_l: cadmium red 3, vermilion 1, lead white 0.2
+olive: bone black 2, raw umber 1.5, viridian 0.3, yellow ochre 0.4
+olive_l: raw umber 2, yellow ochre 1, bone black 0.6, viridian 0.2
+flop_o: orange chrome 2, burnt sienna 2, raw umber 0.5

@@ -1,0 +1,4452 @@
+{
+ "name": "pelican2",
+ "bpm": 145,
+ "lights": "on",
+ "agreed": "",
+ "effort": "medium",
+ "models": {
+  "trumpet": "opus56",
+  "clarinet": "opus56",
+  "trombone": "opus56",
+  "piano": "opus56",
+  "bass": "opus56",
+  "drums": "opus56"
+ },
+ "began": "2027-01-02 04:06:44 UTC",
+ "rules": "You play the trumpet in a band of six: trumpet, clarinet, trombone, piano, bass, drums. You've never played together before. Nobody here can hear, all of you read. This is a jam: nothing is written, nobody leads, and nobody is going to tell you what it should be.\n\nEverybody writes their next two bars at the same moment. Then you see what all the others played, and everybody writes the next two. So you never know what somebody is about to do, only what they've just done. There are 10 rounds of two bars, in 4/4, at 145 beats a minute. Nothing else has been agreed, not even a key. It will be played afterwards by real recorded instruments, and people will listen to it.\n\nYour instrument: one note at a time. It reaches from E3 to C6. \n\nAnswer with this and nothing else:\nplay: mf F4:1 .:.5 A4:.5 C5:2 | D5:1.5 C5:.5 .:2\nnod: up to eight words the others will see with your bars, like a look across the room. Leave the line out when there's nothing to say.\n\nF4:1 is a note and its beats, .:1 is a rest. Halves, quarters and thirds are fine (:.5, :.25, :1/3). pp p mp mf f ff say how loud from there on. Each bar adds up to 4 beats, and there are two bars with one | between them. (The line above only shows how it's written. It isn't a suggestion.)\n\nYou can rest for as long as you like, .:4 | .:4. What you leave out is part of it too.\n\nTonight is different in one way. You're the house band, and somebody is being announced: a pelican who delivers the post. A very loud voice, like a ringmaster's, shouts him in three times, and you answer. It's going to be a short, silly film, half a minute long. Play it absolutely seriously.\n\nHow it goes (you know this beforehand, the rest is yours):\n1: the band strikes up. 2: the first shout. 3: you answer. 4: the second shout. 5: you answer, bigger. 6: the third shout. 7: you answer, and now it's everything you've got. 8: something has gone wrong with the post. Nobody has agreed what. 9: what's left of it, and hardly anything. 10: the last word. One of you has it, short, and it ought to be funny.\n\nUnder a shout somebody has to keep going, very softly and low, or there's no band, but there's no room there for a tune. In the answers he isn't shouting. What he's carrying, how he walks and whether he can fly is up to you.",
+ "first": [
+  {
+   "trumpet": {
+    "play": "f F4:.5 F4:.25 F4:.25 Bb4:1 D5:.5 Bb4:.5 F5:1 | Eb5:.5 C5:.5 A4:.5 C5:.5 Bb4:1 .:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      0.5,
+      0.25,
+      65,
+      "f"
+     ],
+     [
+      0.75,
+      0.25,
+      65,
+      "f"
+     ],
+     [
+      1.0,
+      1.0,
+      70,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      74,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      77,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      69,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      70,
+      "f"
+     ]
+    ],
+    "nod": "B flat, pompous march, chin up",
+    "thinking": "",
+    "cost": 0.0023320000000000003,
+    "seconds": 6.3,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "f F5:.5 .:.5 F5:.5 G5:.5 A5:.5 F5:.5 D5:.5 C5:.5 | Bb4:.5 C5:.5 D5:.5 E5:.5 F5:1 .:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      79,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      81,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      74,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      74,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      76,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      77,
+      "f"
+     ]
+    ],
+    "nod": "F major, pompous march, chest out, big feet",
+    "thinking": "",
+    "cost": 0.013488,
+    "seconds": 5.4,
+    "tries": []
+   },
+   "trombone": {
+    "play": "f Bb2:1 F3:.5 F3:.5 Bb3:1 F3:1 | Bb2:.5 C3:.5 D3:.5 E3:.5 F3:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      50,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      52,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      53,
+      "f"
+     ]
+    ],
+    "nod": "B flat, pompous march, waddling",
+    "thinking": "",
+    "cost": 0.013099999999999999,
+    "seconds": 4.5,
+    "tries": []
+   },
+   "piano": {
+    "play": "f [Bb2 F3 Bb3 D4]:1 .:.5 [Bb3 D4 F4]:.5 [Bb2 F3 Bb3 D4]:1 [F2 F3 A3 Eb4]:1 | [Bb2 F3 Bb3 D4]:1 [F2 F3 A3 Eb4]:1 [Bb2 D4 F4 Bb4]:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      0.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      0.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      0.0,
+      1.0,
+      62,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      62,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      41,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      57,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      63,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      62,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      41,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      57,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      63,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      62,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      65,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      70,
+      "f"
+     ]
+    ],
+    "nod": "B flat, pompous march. He's very important.",
+    "thinking": "",
+    "cost": 0.0035756,
+    "seconds": 5.4,
+    "tries": []
+   },
+   "bass": {
+    "play": "f Bb1:1 F2:1 Bb1:1 D2:1 | Eb2:1 E2:1 F2:1 F1:.5 A1:.5",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "f"
+     ],
+     [
+      1.0,
+      1.0,
+      41,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      34,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      38,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      39,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      40,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      41,
+      "f"
+     ],
+     [
+      7.0,
+      0.5,
+      29,
+      "f"
+     ],
+     [
+      7.5,
+      0.5,
+      33,
+      "f"
+     ]
+    ],
+    "nod": "B flat, pompous march, he waddles in two",
+    "thinking": "",
+    "cost": 0.012964000000000002,
+    "seconds": 4.5,
+    "tries": []
+   },
+   "drums": {
+    "play": "f [low crash]:1 slap:.5 slap:.5 [low hat]:1 slap:1 | low:.5 slap:.25 slap:.25 [low hat]:1 slap:.5 high:.5 [low crash]:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      0.0,
+      1.0,
+      "crash",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      "hat",
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      "slap",
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      4.5,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      4.75,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      "hat",
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      "high",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "crash",
+      "f"
+     ]
+    ],
+    "nod": "Big flat feet, two-beat march, chin up",
+    "thinking": "",
+    "cost": 0.0023386000000000006,
+    "seconds": 5.3,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "B flat. Low band walks, I wait.",
+    "thinking": "",
+    "cost": 0.009544,
+    "seconds": 0.9,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "pp .:1 F3:.5 .:.5 .:1 F3:.5 .:.5 | .:1 F3:.5 .:.5 Eb3:.5 .:.5 D3:.5 .:.5",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      3.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      5.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      6.0,
+      0.5,
+      51,
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      50,
+      "pp"
+     ]
+    ],
+    "nod": "B flat it is. Tiptoeing under him",
+    "thinking": "",
+    "cost": 0.023688,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "trombone": {
+    "play": "pp Bb2:1 .:1 F2:1 .:1 | Bb2:1 .:1 F2:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      46,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      46,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      41,
+      "pp"
+     ]
+    ],
+    "nod": "soft feet under him, answer in B flat",
+    "thinking": "",
+    "cost": 0.020851799999999997,
+    "seconds": 1.1,
+    "tries": []
+   },
+   "piano": {
+    "play": "pp Bb2:1 .:1 F2:1 .:1 | Bb2:1 .:1 F2:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      46,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      46,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      41,
+      "pp"
+     ]
+    ],
+    "nod": "Just his feet. Then B flat, big.",
+    "thinking": "",
+    "cost": 0.0119592,
+    "seconds": 1.1,
+    "tries": []
+   },
+   "bass": {
+    "play": "pp Bb1:1 .:1 F1:1 .:1 | Bb1:1 .:1 F1:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      34,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      29,
+      "pp"
+     ]
+    ],
+    "nod": "I'll keep the feet going under him",
+    "thinking": "",
+    "cost": 0.020573400000000002,
+    "seconds": 1.2,
+    "tries": []
+   },
+   "drums": {
+    "play": "pp low:1 hat:.5 hat:.5 low:1 hat:1 | low:1 hat:.5 hat:.5 low:1 hat:.5 hat:.5",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      1.0,
+      0.5,
+      "hat",
+      "pp"
+     ],
+     [
+      1.5,
+      0.5,
+      "hat",
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      3.0,
+      1.0,
+      "hat",
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      5.0,
+      0.5,
+      "hat",
+      "pp"
+     ],
+     [
+      5.5,
+      0.5,
+      "hat",
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      "hat",
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      "hat",
+      "pp"
+     ]
+    ],
+    "nod": "Tiptoe in two, then we answer big",
+    "thinking": "",
+    "cost": 0.010545200000000001,
+    "seconds": 1.1,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "f F4:.5 F4:.25 F4:.25 Bb4:1 D5:.5 Bb4:.5 F5:1 | G5:.5 F5:.5 Eb5:.5 C5:.5 Bb4:.5 .:1.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      0.5,
+      0.25,
+      65,
+      "f"
+     ],
+     [
+      0.75,
+      0.25,
+      65,
+      "f"
+     ],
+     [
+      1.0,
+      1.0,
+      70,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      74,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      77,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      79,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      70,
+      "f"
+     ]
+    ],
+    "nod": "Same fanfare each time, higher. Gap's for feet.",
+    "thinking": "",
+    "cost": 0.016929800000000002,
+    "seconds": 2.4,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "f D5:.5 .:.5 D5:.5 Eb5:.5 F5:1 .:1 | .:.5 F5:.25 G5:.25 A5:.25 Bb5:.25 C6:.25 A5:.25 Bb5:.5 F5:.5 D5:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      74,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      74,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      77,
+      "f"
+     ],
+     [
+      4.5,
+      0.25,
+      77,
+      "f"
+     ],
+     [
+      4.75,
+      0.25,
+      79,
+      "f"
+     ],
+     [
+      5.0,
+      0.25,
+      81,
+      "f"
+     ],
+     [
+      5.25,
+      0.25,
+      82,
+      "f"
+     ],
+     [
+      5.5,
+      0.25,
+      84,
+      "f"
+     ],
+     [
+      5.75,
+      0.25,
+      81,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      82,
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      74,
+      "f"
+     ]
+    ],
+    "nod": "Trumpet's tune, I'm the flapping wings",
+    "thinking": "",
+    "cost": 0.03255,
+    "seconds": 2.2,
+    "tries": []
+   },
+   "trombone": {
+    "play": "f Bb3:.5 .:.5 F3:.5 .:.5 D3:.5 Eb3:.5 E3:.5 F3:.5 | Bb3:1 A3:.5 Ab3:.5 G3:.5 Gb3:.5 F3:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      50,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      51,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      52,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      57,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      56,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      54,
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      53,
+      "f"
+     ]
+    ],
+    "nod": "waddling downstairs, heavy bag, save some",
+    "thinking": "",
+    "cost": 0.028478399999999994,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "piano": {
+    "play": "f [Bb2 F3]:.5 [Bb3 D4 F4]:.5 [F2 F3]:.5 [Bb3 D4 F4]:.5 [Bb2 F3]:.5 [Bb3 D4 F4]:.5 [D3 F3]:.5 [Bb3 D4 F4]:.5 | [C3 G3]:.5 [Bb3 Eb4 G4]:.5 [F2 F3]:.5 [A3 Eb4 F4]:.5 [Bb2 F3 Bb3 D4]:1 .:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      0.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      50,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      67,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      62,
+      "f"
+     ]
+    ],
+    "nod": "Oom-pah. Save some, he comes back twice.",
+    "thinking": "",
+    "cost": 0.0229128,
+    "seconds": 3.2,
+    "tries": []
+   },
+   "bass": {
+    "play": "f Bb1:1 D2:.5 F2:.5 G2:1 F2:1 | Eb2:1 E2:1 F2:.5 F1:.5 Bb1:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      38,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      43,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      41,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      39,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      40,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      29,
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      34,
+      "f"
+     ]
+    ],
+    "nod": "Bag's heavy. Stop on four, then tiptoe",
+    "thinking": "",
+    "cost": 0.026799000000000003,
+    "seconds": 1.2,
+    "tries": []
+   },
+   "drums": {
+    "play": "f [low crash]:1 [slap hat]:.5 slap:.5 low:.5 low:.5 [slap hat]:1 | [low hat]:1 slap:.5 slap:.5 low:.5 high:.25 high:.25 [low slap]:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      0.0,
+      1.0,
+      "crash",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      "slap",
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      "hat",
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      "hat",
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      6.5,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      6.75,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "slap",
+      "f"
+     ]
+    ],
+    "nod": "Waddle left, waddle right. Save some for later",
+    "thinking": "",
+    "cost": 0.0180768,
+    "seconds": 1.9,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "Next one: same tune, up to high B flat",
+    "thinking": "",
+    "cost": 0.0258648,
+    "seconds": 0.9,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "pp .:1 F3:.5 .:.5 .:1 F3:.5 .:.5 | .:1 F3:.5 .:.5 Eb3:.5 .:.5 E3:.5 .:.5",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      3.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      5.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      6.0,
+      0.5,
+      51,
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      52,
+      "pp"
+     ]
+    ],
+    "nod": "Tiptoe again. Next time he tries to fly",
+    "thinking": "",
+    "cost": 0.042962600000000004,
+    "seconds": 1.1,
+    "tries": []
+   },
+   "trombone": {
+    "play": "pp F2:2 .:2 | F2:2 Gb2:1 F2:1",
+    "notes": [
+     [
+      0.0,
+      2.0,
+      41,
+      "pp"
+     ],
+     [
+      4.0,
+      2.0,
+      41,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      42,
+      "pp"
+     ],
+     [
+      7.0,
+      1.0,
+      41,
+      "pp"
+     ]
+    ],
+    "nod": "bag getting heavier, then bigger",
+    "thinking": "",
+    "cost": 0.038992799999999994,
+    "seconds": 1.9,
+    "tries": []
+   },
+   "piano": {
+    "play": "pp Bb2:1 .:1 F2:1 .:1 | G2:1 .:1 F2:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      46,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      43,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      41,
+      "pp"
+     ]
+    ],
+    "nod": "Same feet, heavier bag. Next one bigger.",
+    "thinking": "",
+    "cost": 0.0344784,
+    "seconds": 1.2,
+    "tries": []
+   },
+   "bass": {
+    "play": "pp Bb1:1 .:1 F1:1 .:1 | Bb1:1 .:1 F1:1 F1:.5 A1:.5",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      34,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      29,
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      33,
+      "pp"
+     ]
+    ],
+    "nod": "Same feet. Bigger next, still one left",
+    "thinking": "",
+    "cost": 0.0365404,
+    "seconds": 1.4,
+    "tries": []
+   },
+   "drums": {
+    "play": "pp low:1 shaker:.5 shaker:.5 low:1 shaker:1 | low:1 shaker:.5 shaker:.5 low:1 shaker:.25 shaker:.25 shaker:.5",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "pp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      3.0,
+      1.0,
+      "shaker",
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "pp"
+     ],
+     [
+      5.5,
+      0.5,
+      "shaker",
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      7.0,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      7.25,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      "shaker",
+      "pp"
+     ]
+    ],
+    "nod": "Letters rustling in the bag. Bigger next",
+    "thinking": "",
+    "cost": 0.0282876,
+    "seconds": 1.0,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "ff F4:.5 F4:.25 F4:.25 Bb4:.5 D5:.5 F5:1 Bb5:1 | G5:.5 F5:.5 Eb5:.5 C5:.5 Bb4:.5 .:.5 F5:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      65,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      74,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      77,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      82,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      79,
+      "ff"
+     ],
+     [
+      4.5,
+      0.5,
+      77,
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      75,
+      "ff"
+     ],
+     [
+      5.5,
+      0.5,
+      72,
+      "ff"
+     ],
+     [
+      6.0,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      77,
+      "ff"
+     ]
+    ],
+    "nod": "He's off the ground! Nearly. Left it hanging",
+    "thinking": "",
+    "cost": 0.0328184,
+    "seconds": 1.2,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "ff F4:.25 G4:.25 A4:.25 Bb4:.25 C5:.25 D5:.25 Eb5:.25 E5:.25 F5:.5 D5:.5 F5:1 | G5:.25 A5:.25 Bb5:.25 C6:.25 D6:1 C6:.25 A5:.25 F5:.25 Eb5:.25 D5:.5 .:.5",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      67,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      69,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      1.0,
+      0.25,
+      72,
+      "ff"
+     ],
+     [
+      1.25,
+      0.25,
+      74,
+      "ff"
+     ],
+     [
+      1.5,
+      0.25,
+      75,
+      "ff"
+     ],
+     [
+      1.75,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      2.0,
+      0.5,
+      77,
+      "ff"
+     ],
+     [
+      2.5,
+      0.5,
+      74,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      77,
+      "ff"
+     ],
+     [
+      4.0,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      4.25,
+      0.25,
+      81,
+      "ff"
+     ],
+     [
+      4.5,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      4.75,
+      0.25,
+      84,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      86,
+      "ff"
+     ],
+     [
+      6.0,
+      0.25,
+      84,
+      "ff"
+     ],
+     [
+      6.25,
+      0.25,
+      81,
+      "ff"
+     ],
+     [
+      6.5,
+      0.25,
+      77,
+      "ff"
+     ],
+     [
+      6.75,
+      0.25,
+      75,
+      "ff"
+     ],
+     [
+      7.0,
+      0.5,
+      74,
+      "ff"
+     ]
+    ],
+    "nod": "Took off! Landed. Third time he really flies",
+    "thinking": "",
+    "cost": 0.052493000000000005,
+    "seconds": 2.2,
+    "tries": []
+   },
+   "trombone": {
+    "play": "ff Bb2:.5 D3:.5 F3:.5 Bb3:.5 D4:1 Bb3:1 | Eb4:1 C4:.5 A3:.5 Bb3:.5 F3:.5 Bb2:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      46,
+      "ff"
+     ],
+     [
+      0.5,
+      0.5,
+      50,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      53,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      62,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      58,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      63,
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      60,
+      "ff"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "ff"
+     ],
+     [
+      6.0,
+      0.5,
+      58,
+      "ff"
+     ],
+     [
+      6.5,
+      0.5,
+      53,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      46,
+      "ff"
+     ]
+    ],
+    "nod": "running start, not airborne yet",
+    "thinking": "",
+    "cost": 0.04625019999999999,
+    "seconds": 1.4,
+    "tries": []
+   },
+   "piano": {
+    "play": "f [Bb1 Bb2]:.5 [Bb3 D4 F4 Bb4]:.5 [F2 F3]:.5 [Bb3 D4 F4 Bb4]:.5 [G2 G3]:.5 [B3 D4 F4 B4]:.5 [G2 G3]:.5 [B3 D4 F4 B4]:.5 | [C3 C4]:.5 [Bb3 Eb4 G4 C5]:.5 [F2 F3]:.5 [A3 Eb4 F4 C5]:.5 [Bb1 Bb2 F3 Bb3 D4 Bb4]:1 .:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      34,
+      "f"
+     ],
+     [
+      0.0,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      43,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      59,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      71,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      43,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      59,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      71,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      60,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      67,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      34,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      46,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      62,
+      "f"
+     ],
+     [
+      6.0,
+      1.0,
+      70,
+      "f"
+     ]
+    ],
+    "nod": "Running at the cliff. Flight is next.",
+    "thinking": "",
+    "cost": 0.0445158,
+    "seconds": 2.3,
+    "tries": []
+   },
+   "bass": {
+    "play": "f Bb1:.5 Bb2:.5 A2:.5 Ab2:.5 G2:1 F2:.5 D2:.5 | Eb2:.5 Eb2:.5 E2:.5 E2:.5 F2:.5 F1:.5 Bb1:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      34,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      45,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      44,
+      "f"
+     ],
+     [
+      2.0,
+      1.0,
+      43,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      38,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      39,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      39,
+      "f"
+     ],
+     [
+      5.0,
+      0.5,
+      40,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      40,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      41,
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      29,
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      34,
+      "f"
+     ]
+    ],
+    "nod": "Running up, not airborne yet. Save the top",
+    "thinking": "",
+    "cost": 0.044074,
+    "seconds": 1.3,
+    "tries": []
+   },
+   "drums": {
+    "play": "f [low crash]:1 [slap hat]:.5 [low slap]:.5 [low ride]:.5 slap:.25 slap:.25 [slap ride]:1 | [low crash]:.5 slap:.25 slap:.25 high:.25 high:.25 slap:.25 slap:.25 high:.25 high:.25 low:.25 low:.25 [low slap crash]:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      0.0,
+      1.0,
+      "crash",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      "ride",
+      "f"
+     ],
+     [
+      2.5,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      2.75,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      "slap",
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      "ride",
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      "crash",
+      "f"
+     ],
+     [
+      4.5,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      4.75,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      5.0,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      5.25,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      5.5,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      5.75,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      6.0,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      6.25,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      6.5,
+      0.25,
+      "low",
+      "f"
+     ],
+     [
+      6.75,
+      0.25,
+      "low",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "low",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "slap",
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      "crash",
+      "f"
+     ]
+    ],
+    "nod": "Run-up, flap, flap, landed. Almost flew",
+    "thinking": "",
+    "cost": 0.037635,
+    "seconds": 2.3,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "Next: he flies. Ending on a held F7",
+    "thinking": "",
+    "cost": 0.0433172,
+    "seconds": 1.4,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "pp .:1 F3:.5 .:.5 .:1 F3:.5 .:.5 | .:1 F3:.5 .:.5 F3:.5 Gb3:.5 G3:.5 A3:.5",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      3.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      5.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      6.0,
+      0.5,
+      53,
+      "pp"
+     ],
+     [
+      6.5,
+      0.5,
+      54,
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      55,
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      57,
+      "pp"
+     ]
+    ],
+    "nod": "Edge of the cliff. Deep breath. Everything next",
+    "thinking": "",
+    "cost": 0.06541720000000001,
+    "seconds": 1.6,
+    "tries": []
+   },
+   "trombone": {
+    "play": "pp Bb2:1 .:1 F2:1 .:1 | F2:1 Gb2:1 G2:1 A2:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      46,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      5.0,
+      1.0,
+      42,
+      "pp"
+     ],
+     [
+      6.0,
+      1.0,
+      43,
+      "pp"
+     ],
+     [
+      7.0,
+      1.0,
+      45,
+      "pp"
+     ]
+    ],
+    "nod": "cliff edge. now he flies",
+    "thinking": "",
+    "cost": 0.05674479999999999,
+    "seconds": 1.1,
+    "tries": []
+   },
+   "piano": {
+    "play": "pp F2:1 .:1 F2:1 .:1 | F2:1 .:1 F2:.5 F2:.5 F2:.5 A2:.5",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      41,
+      "pp"
+     ],
+     [
+      6.0,
+      0.5,
+      41,
+      "pp"
+     ],
+     [
+      6.5,
+      0.5,
+      41,
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      41,
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      45,
+      "pp"
+     ]
+    ],
+    "nod": "On the edge. Now he flies, all of us.",
+    "thinking": "",
+    "cost": 0.0567186,
+    "seconds": 1.0,
+    "tries": []
+   },
+   "bass": {
+    "play": "pp F1:1 .:1 F1:1 .:1 | F1:1 F1:1 F1:.5 F1:.5 G1:.5 A1:.5",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      5.0,
+      1.0,
+      29,
+      "pp"
+     ],
+     [
+      6.0,
+      0.5,
+      29,
+      "pp"
+     ],
+     [
+      6.5,
+      0.5,
+      29,
+      "pp"
+     ],
+     [
+      7.0,
+      0.5,
+      31,
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      33,
+      "pp"
+     ]
+    ],
+    "nod": "On F, cliff edge. Next bar one, B flat",
+    "thinking": "",
+    "cost": 0.055494600000000005,
+    "seconds": 1.4,
+    "tries": []
+   },
+   "drums": {
+    "play": "pp low:1 .:1 low:1 shaker:.5 shaker:.5 | low:1 .:1 low:.5 low:.5 low:.25 low:.25 low:.25 low:.25",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      2.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "pp"
+     ],
+     [
+      3.5,
+      0.5,
+      "shaker",
+      "pp"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "pp"
+     ],
+     [
+      6.0,
+      0.5,
+      "low",
+      "pp"
+     ],
+     [
+      6.5,
+      0.5,
+      "low",
+      "pp"
+     ],
+     [
+      7.0,
+      0.25,
+      "low",
+      "pp"
+     ],
+     [
+      7.25,
+      0.25,
+      "low",
+      "pp"
+     ],
+     [
+      7.5,
+      0.25,
+      "low",
+      "pp"
+     ],
+     [
+      7.75,
+      0.25,
+      "low",
+      "pp"
+     ]
+    ],
+    "nod": "Edge of the cliff. Deep breath. Jump",
+    "thinking": "",
+    "cost": 0.0501366,
+    "seconds": 1.3,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "ff Bb5:1.5 F5:.25 G5:.25 Bb5:.5 D5:.5 F5:1 | G5:.5 Bb5:.5 A5:.5 G5:.5 C6:2",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      82,
+      "ff"
+     ],
+     [
+      1.5,
+      0.25,
+      77,
+      "ff"
+     ],
+     [
+      1.75,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      2.0,
+      0.5,
+      82,
+      "ff"
+     ],
+     [
+      2.5,
+      0.5,
+      74,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      77,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      79,
+      "ff"
+     ],
+     [
+      4.5,
+      0.5,
+      82,
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      81,
+      "ff"
+     ],
+     [
+      5.5,
+      0.5,
+      79,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      84,
+      "ff"
+     ]
+    ],
+    "nod": "Flying! Don't look down. Who's got the bag?",
+    "thinking": "",
+    "cost": 0.0512714,
+    "seconds": 1.8,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "ff F5:.25 G5:.25 A5:.25 Bb5:.25 D6:1.5 C6:.25 Bb5:.25 D6:.5 F6:.5 | G6:.5 F6:.25 Eb6:.25 D6:.25 C6:.25 Bb5:.25 G5:.25 A5:.25 Bb5:.25 C6:.25 D6:.25 Eb6:1",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      77,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      81,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      1.0,
+      1.5,
+      86,
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      84,
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      86,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      89,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      91,
+      "ff"
+     ],
+     [
+      4.5,
+      0.25,
+      89,
+      "ff"
+     ],
+     [
+      4.75,
+      0.25,
+      87,
+      "ff"
+     ],
+     [
+      5.0,
+      0.25,
+      86,
+      "ff"
+     ],
+     [
+      5.25,
+      0.25,
+      84,
+      "ff"
+     ],
+     [
+      5.5,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      5.75,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      6.0,
+      0.25,
+      81,
+      "ff"
+     ],
+     [
+      6.25,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      6.5,
+      0.25,
+      84,
+      "ff"
+     ],
+     [
+      6.75,
+      0.25,
+      86,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      87,
+      "ff"
+     ]
+    ],
+    "nod": "He's flying! Hanging on F7... don't look down",
+    "thinking": "",
+    "cost": 0.085526,
+    "seconds": 5.1,
+    "tries": [
+     [
+      "play: ff F5:.25 G5:.25 A5:.25 Bb5:.25 D6:1.5 C6:.25 Bb5:.25 D6:.5 F6:.5 .:.25 | G6:.5 F6:.25 Eb6:.25 D6:.25 C6:.25 Bb5:.25 G5:.25 A5:.25 Bb5:.25 C6:.25 D6:.25 Eb6:1\nnod: He's flying! Hanging on F7... don't look down",
+      "bar 1 has 4.25 beats and not 4"
+     ]
+    ]
+   },
+   "trombone": {
+    "play": "ff Bb3:1.5 D4:.5 F4:2 | Eb4:1 D4:.5 C4:.5 Eb4:2",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      58,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      62,
+      "ff"
+     ],
+     [
+      2.0,
+      2.0,
+      65,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      63,
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      62,
+      "ff"
+     ],
+     [
+      5.5,
+      0.5,
+      60,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      63,
+      "ff"
+     ]
+    ],
+    "nod": "wings out! hanging on F7",
+    "thinking": "",
+    "cost": 0.06475319999999998,
+    "seconds": 1.6,
+    "tries": []
+   },
+   "piano": {
+    "play": "ff [Bb1 Bb2 Bb4 D5 F5 Bb5]:1 [F2 F3 Bb4 D5 F5]:.5 [Bb4 D5 F5 Bb5]:.5 [D2 D3 Bb4 D5 F5 Bb5]:1 [Bb1 Bb2 Ab4 D5 F5 Bb5]:1 | [Eb2 Eb3 G4 Bb4 Eb5 G5]:1 [E2 E3 G4 Bb4 Db5 G5]:1 [F2 F3 A4 C5 Eb5 F5]:2",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "ff"
+     ],
+     [
+      0.0,
+      1.0,
+      46,
+      "ff"
+     ],
+     [
+      0.0,
+      1.0,
+      70,
+      "ff"
+     ],
+     [
+      0.0,
+      1.0,
+      74,
+      "ff"
+     ],
+     [
+      0.0,
+      1.0,
+      77,
+      "ff"
+     ],
+     [
+      0.0,
+      1.0,
+      82,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      41,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      53,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      74,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      77,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      74,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      77,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      82,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      38,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      50,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      70,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      74,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      77,
+      "ff"
+     ],
+     [
+      2.0,
+      1.0,
+      82,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      34,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      46,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      68,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      74,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      77,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      82,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      39,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      51,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      67,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      70,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      75,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      79,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      40,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      52,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      67,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      70,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      73,
+      "ff"
+     ],
+     [
+      5.0,
+      1.0,
+      79,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      41,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      53,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      69,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      72,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      75,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      77,
+      "ff"
+     ]
+    ],
+    "nod": "He flies! Hang on that F7. Don't look down.",
+    "thinking": "",
+    "cost": 0.0674472,
+    "seconds": 2.3,
+    "tries": []
+   },
+   "bass": {
+    "play": "ff Bb1:.5 D2:.5 F2:.5 G2:.5 Ab2:.5 Bb2:.5 D3:.5 F3:.5 | G3:1 Eb3:.5 C3:.5 F2:.5 F2:.5 F1:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      34,
+      "ff"
+     ],
+     [
+      0.5,
+      0.5,
+      38,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      41,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      43,
+      "ff"
+     ],
+     [
+      2.0,
+      0.5,
+      44,
+      "ff"
+     ],
+     [
+      2.5,
+      0.5,
+      46,
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      50,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      53,
+      "ff"
+     ],
+     [
+      4.0,
+      1.0,
+      55,
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      51,
+      "ff"
+     ],
+     [
+      5.5,
+      0.5,
+      48,
+      "ff"
+     ],
+     [
+      6.0,
+      0.5,
+      41,
+      "ff"
+     ],
+     [
+      6.5,
+      0.5,
+      41,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      29,
+      "ff"
+     ]
+    ],
+    "nod": "He's up! Hanging on F7. Don't look down",
+    "thinking": "",
+    "cost": 0.0639996,
+    "seconds": 1.4,
+    "tries": []
+   },
+   "drums": {
+    "play": "ff [low crash]:.5 [slap ride]:.5 [low ride]:.5 [slap crash]:.5 [low ride]:.5 [slap ride]:.25 slap:.25 [low crash]:.5 [slap ride]:.5 | [low crash]:.5 [slap ride]:.5 [low slap crash]:.5 slap:.25 slap:.25 high:.25 high:.25 slap:.25 slap:.25 low:.25 low:.25 [slap crash]:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      0.0,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      0.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      0.5,
+      0.5,
+      "ride",
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      "ride",
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      2.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      2.0,
+      0.5,
+      "ride",
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      "ride",
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      "ride",
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      4.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      4.5,
+      0.5,
+      "ride",
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      5.0,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      5.5,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      5.75,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      6.0,
+      0.25,
+      "high",
+      "ff"
+     ],
+     [
+      6.25,
+      0.25,
+      "high",
+      "ff"
+     ],
+     [
+      6.5,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      6.75,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      7.0,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      7.25,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      7.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      7.5,
+      0.5,
+      "crash",
+      "ff"
+     ]
+    ],
+    "nod": "He's flying! Wait, is the bag open?",
+    "thinking": "",
+    "cost": 0.061088,
+    "seconds": 2.5,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mf .:2 F4:.5 F4:.25 F4:.25 B4:1 | .:1 p B4:.5 Bb4:.5 A4:.5 Ab4:.5 E4:1",
+    "notes": [
+     [
+      2.0,
+      0.5,
+      65,
+      "mf"
+     ],
+     [
+      2.5,
+      0.25,
+      65,
+      "mf"
+     ],
+     [
+      2.75,
+      0.25,
+      65,
+      "mf"
+     ],
+     [
+      3.0,
+      1.0,
+      71,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      71,
+      "p"
+     ],
+     [
+      5.5,
+      0.5,
+      70,
+      "p"
+     ],
+     [
+      6.0,
+      0.5,
+      69,
+      "p"
+     ],
+     [
+      6.5,
+      0.5,
+      68,
+      "p"
+     ],
+     [
+      7.0,
+      1.0,
+      64,
+      "p"
+     ]
+    ],
+    "nod": "Bag's open. It's raining letters. Keep saluting.",
+    "thinking": "",
+    "cost": 0.0651306,
+    "seconds": 3.3,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mf Eb6:1 .:1 D6:.25 Db6:.25 .:.5 B5:.25 Bb5:.25 .:.5 | mp G5:1/3 Gb5:1/3 E5:1/3 .:.5 Db5:.25 C5:.25 p A4:.25 Ab4:.25 .:.5 E4:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      87,
+      "mf"
+     ],
+     [
+      2.0,
+      0.25,
+      86,
+      "mf"
+     ],
+     [
+      2.25,
+      0.25,
+      85,
+      "mf"
+     ],
+     [
+      3.0,
+      0.25,
+      83,
+      "mf"
+     ],
+     [
+      3.25,
+      0.25,
+      82,
+      "mf"
+     ],
+     [
+      4.0,
+      0.3333333333333333,
+      79,
+      "mp"
+     ],
+     [
+      4.333333333333333,
+      0.3333333333333333,
+      78,
+      "mp"
+     ],
+     [
+      4.666666666666667,
+      0.3333333333333333,
+      76,
+      "mp"
+     ],
+     [
+      5.5,
+      0.25,
+      73,
+      "mp"
+     ],
+     [
+      5.75,
+      0.25,
+      72,
+      "mp"
+     ],
+     [
+      6.0,
+      0.25,
+      69,
+      "p"
+     ],
+     [
+      6.25,
+      0.25,
+      68,
+      "p"
+     ],
+     [
+      7.0,
+      1.0,
+      64,
+      "p"
+     ]
+    ],
+    "nod": "Bag was open. Letters, all over the sea",
+    "thinking": "",
+    "cost": 0.1001992,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "trombone": {
+    "play": "f Eb4:.5 D4:.5 Db4:.5 C4:.5 B3:.5 Bb3:.5 A3:.5 Ab3:.5 | mf G3:.5 Gb3:.5 E3:.5 Eb3:.5 ff E2:.5 .:1.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      62,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      61,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      60,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      59,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      57,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      56,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      55,
+      "mf"
+     ],
+     [
+      4.5,
+      0.5,
+      54,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      52,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      51,
+      "mf"
+     ],
+     [
+      6.0,
+      0.5,
+      40,
+      "ff"
+     ]
+    ],
+    "nod": "bag's open. there goes the bag. thud",
+    "thinking": "",
+    "cost": 0.07748799999999999,
+    "seconds": 2.0,
+    "tries": []
+   },
+   "piano": {
+    "play": "mf .:1 [E6 F6]:.25 .:.75 [B5 C6]:.25 .:.25 Ab5:.25 .:1.25 | p [E5 F5]:.25 .:.5 D5:.25 B4:.25 .:.75 Ab4:.25 .:.75 [E3 F3]:.25 .:.75",
+    "notes": [
+     [
+      1.0,
+      0.25,
+      88,
+      "mf"
+     ],
+     [
+      1.0,
+      0.25,
+      89,
+      "mf"
+     ],
+     [
+      2.0,
+      0.25,
+      83,
+      "mf"
+     ],
+     [
+      2.0,
+      0.25,
+      84,
+      "mf"
+     ],
+     [
+      2.5,
+      0.25,
+      80,
+      "mf"
+     ],
+     [
+      4.0,
+      0.25,
+      76,
+      "p"
+     ],
+     [
+      4.0,
+      0.25,
+      77,
+      "p"
+     ],
+     [
+      4.75,
+      0.25,
+      74,
+      "p"
+     ],
+     [
+      5.0,
+      0.25,
+      71,
+      "p"
+     ],
+     [
+      6.0,
+      0.25,
+      68,
+      "p"
+     ],
+     [
+      7.0,
+      0.25,
+      52,
+      "p"
+     ],
+     [
+      7.0,
+      0.25,
+      53,
+      "p"
+     ]
+    ],
+    "nod": "Bag's open. Letters, one by one, falling.",
+    "thinking": "",
+    "cost": 0.0815508,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "bass": {
+    "play": "mp .:2 G3:.5 .:.5 Gb3:.5 .:.5 | mf F3:.25 E3:.25 Eb3:.25 D3:.25 Db3:.25 B2:.25 A2:.25 G2:.25 f E1:1 .:1",
+    "notes": [
+     [
+      2.0,
+      0.5,
+      55,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      54,
+      "mp"
+     ],
+     [
+      4.0,
+      0.25,
+      53,
+      "mf"
+     ],
+     [
+      4.25,
+      0.25,
+      52,
+      "mf"
+     ],
+     [
+      4.5,
+      0.25,
+      51,
+      "mf"
+     ],
+     [
+      4.75,
+      0.25,
+      50,
+      "mf"
+     ],
+     [
+      5.0,
+      0.25,
+      49,
+      "mf"
+     ],
+     [
+      5.25,
+      0.25,
+      47,
+      "mf"
+     ],
+     [
+      5.5,
+      0.25,
+      45,
+      "mf"
+     ],
+     [
+      5.75,
+      0.25,
+      43,
+      "mf"
+     ],
+     [
+      6.0,
+      1.0,
+      28,
+      "f"
+     ]
+    ],
+    "nod": "The bag was open. That was the bag",
+    "thinking": "",
+    "cost": 0.07658580000000001,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "drums": {
+    "play": "mf .:2 slap:.25 .:.75 high:.25 .:.75 | p shaker:.25 shaker:.25 shaker:.25 shaker:.25 shaker:.5 .:.5 mf slap:.25 high:.25 low:.25 .:.25 f low:1",
+    "notes": [
+     [
+      2.0,
+      0.25,
+      "slap",
+      "mf"
+     ],
+     [
+      3.0,
+      0.25,
+      "high",
+      "mf"
+     ],
+     [
+      4.0,
+      0.25,
+      "shaker",
+      "p"
+     ],
+     [
+      4.25,
+      0.25,
+      "shaker",
+      "p"
+     ],
+     [
+      4.5,
+      0.25,
+      "shaker",
+      "p"
+     ],
+     [
+      4.75,
+      0.25,
+      "shaker",
+      "p"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "p"
+     ],
+     [
+      6.0,
+      0.25,
+      "slap",
+      "mf"
+     ],
+     [
+      6.25,
+      0.25,
+      "high",
+      "mf"
+     ],
+     [
+      6.5,
+      0.25,
+      "low",
+      "mf"
+     ],
+     [
+      7.0,
+      1.0,
+      "low",
+      "f"
+     ]
+    ],
+    "nod": "Bag's open. Letters everywhere. One heavy parcel",
+    "thinking": "",
+    "cost": 0.0749402,
+    "seconds": 2.4,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": ".:4 | pp F4:.5 F4:.25 F4:.25 A4:1 .:2",
+    "notes": [
+     [
+      4.0,
+      0.5,
+      65,
+      "pp"
+     ],
+     [
+      4.5,
+      0.25,
+      65,
+      "pp"
+     ],
+     [
+      4.75,
+      0.25,
+      65,
+      "pp"
+     ],
+     [
+      5.0,
+      1.0,
+      69,
+      "pp"
+     ]
+    ],
+    "nod": "One letter left. Trombone, you deliver it.",
+    "thinking": "",
+    "cost": 0.0769512,
+    "seconds": 1.9,
+    "tries": []
+   },
+   "clarinet": {
+    "play": ".:4 | pp .:1 F4:.5 Gb4:.5 .:2",
+    "notes": [
+     [
+      5.0,
+      0.5,
+      65,
+      "pp"
+     ],
+     [
+      5.5,
+      0.5,
+      66,
+      "pp"
+     ]
+    ],
+    "nod": "One letter left. Last word isn't mine",
+    "thinking": "",
+    "cost": 0.1116242,
+    "seconds": 1.4,
+    "tries": []
+   },
+   "trombone": {
+    "play": ".:4 | .:2 pp F2:.5 .:1.5",
+    "notes": [
+     [
+      6.0,
+      0.5,
+      41,
+      "pp"
+     ]
+    ],
+    "nod": "trumpet, the last word is yours",
+    "thinking": "",
+    "cost": 0.09064959999999998,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "piano": {
+    "play": "pp .:4 | .:2 [E6 F6]:.25 .:1.75",
+    "notes": [
+     [
+      6.0,
+      0.25,
+      88,
+      "pp"
+     ],
+     [
+      6.0,
+      0.25,
+      89,
+      "pp"
+     ]
+    ],
+    "nod": "One letter left. Trombone, it's addressed to you.",
+    "thinking": "",
+    "cost": 0.09244440000000001,
+    "seconds": 1.0,
+    "tries": []
+   },
+   "bass": {
+    "play": "pp .:2 Bb1:.5 .:1.5 | F1:.5 .:3.5",
+    "notes": [
+     [
+      2.0,
+      0.5,
+      34,
+      "pp"
+     ],
+     [
+      4.0,
+      0.5,
+      29,
+      "pp"
+     ]
+    ],
+    "nod": "Two wet feet. Trumpet, last word's yours",
+    "thinking": "",
+    "cost": 0.08763180000000001,
+    "seconds": 1.3,
+    "tries": []
+   },
+   "drums": {
+    "play": "pp .:4 | .:2 shaker:.25 .:1.75",
+    "notes": [
+     [
+      6.0,
+      0.25,
+      "shaker",
+      "pp"
+     ]
+    ],
+    "nod": "One letter, still coming down. Not my word",
+    "thinking": "",
+    "cost": 0.08521519999999999,
+    "seconds": 1.2,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": ".:2 p F4:.5 F4:.25 F4:.25 .:1 | .:1 mf Bb4:.25 .:2.75",
+    "notes": [
+     [
+      2.0,
+      0.5,
+      65,
+      "p"
+     ],
+     [
+      2.5,
+      0.25,
+      65,
+      "p"
+     ],
+     [
+      2.75,
+      0.25,
+      65,
+      "p"
+     ],
+     [
+      5.0,
+      0.25,
+      70,
+      "mf"
+     ]
+    ],
+    "nod": "Delivered. Wrong address.",
+    "thinking": "",
+    "cost": 0.089835,
+    "seconds": 4.1,
+    "tries": []
+   },
+   "clarinet": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "",
+    "thinking": "",
+    "cost": 0.1182358,
+    "seconds": 0.8,
+    "tries": []
+   },
+   "trombone": {
+    "play": ".:4 | mp F2:.5 F2:.25 F2:.25 f Bb2:.5 .:2.5",
+    "notes": [
+     [
+      4.0,
+      0.5,
+      41,
+      "mp"
+     ],
+     [
+      4.5,
+      0.25,
+      41,
+      "mp"
+     ],
+     [
+      4.75,
+      0.25,
+      41,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      46,
+      "f"
+     ]
+    ],
+    "nod": "signed for",
+    "thinking": "",
+    "cost": 0.10389939999999998,
+    "seconds": 4.2,
+    "tries": []
+   },
+   "piano": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "",
+    "thinking": "",
+    "cost": 0.0991134,
+    "seconds": 1.0,
+    "tries": []
+   },
+   "bass": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "Not me. Trombone, sign for it",
+    "thinking": "",
+    "cost": 0.0943728,
+    "seconds": 1.1,
+    "tries": []
+   },
+   "drums": {
+    "play": ".:4 | .:4",
+    "notes": [],
+    "nod": "",
+    "thinking": "",
+    "cost": 0.09105419999999999,
+    "seconds": 0.7,
+    "tries": []
+   }
+  }
+ ],
+ "after_first": {
+  "trumpet": "The ending was pure luck. I'd handed the last word to the trombone in the same breath he handed it to me, so we both took it. I played the fanfare small, he played it back two octaves down, and then we landed on the same B flat on the same beat. If either of us had been half a beat out, it would've sounded like two people stuck in a doorway.\n\nThe first bar was a mess: clarinet came in thinking F, the rest of us B flat, and the clarinet and trombone both had E naturals over my E flat to prove it. After that it held together, mostly because the low end kept those feet walking under the shouts. I was happy to shut up there.\n\nMy answers were a bit safe, though. The first was nearly the strike-up again, and the second was the same tune with a high note stuck on. In the big one, clarinet and I were both up in the rafters fighting over who was the pelican. The best bit was the bag opening: trombone sliding all the way down to that thud, piano dropping letters one at a time, and me still trying to salute in the wrong key. Nobody winked, and that's why it's funny.",
+  "clarinet": "I walked in announcing F major while the other five had already settled on B flat, so that's my grand entrance. After that the tiptoeing under the shouts worked, and the trumpet was smart to keep bringing back the same fanfare, because by the third time you knew who this bird was. In the big flight I was all over the top of him with sixteenths. It's exciting, but there's more clarinet in it than a pelican needs.\n\nThe best bit was the bag. Nobody had agreed on anything, and all of us dropped the letters, then the trombone, bass and drums each threw in the heavy parcel, not quite together, which is funnier. I should have left round nine alone, though: the trumpet had his sad little fanfare and I put a wobble right under his last note.\n\nAnd then the ending: the trombone and the trumpet had each been told it was theirs, so both took it. The trumpet starts the fanfare, the trombone finishes it down in the cellar, and they hit the B flat on the same beat. You couldn't have rehearsed that. Best thing I did all night was shut up for it.",
+  "trombone": "Trumpet and I spent round 9 handing each other the last word, so in the end we both took it. He played the fanfare, I answered it down in the cellar, and we hit the B flat on the same beat without either of us knowing. That's the best thing in the set, and it was pure luck.\n\nThe crash was good too: bass and I hit the bottom E together, and then the drums dropped one more parcel a beat late. My slide hogged the start of that, though. I came straight in on the downbeat at forte, when a beat of nothing after the big F7 would have been funnier.\n\nUnder the shouts, three of us were playing practically the same two notes. It kept the feet going, but I could have left them to the bass and nobody would have missed me. And the first answer was already pretty full, so \"bigger\" mostly meant louder until he actually flew. The flying was worth it, though. I got to sit on a high F and mean it.\n\nPoor bird. One letter delivered, and I signed for it.",
+  "piano": "Well, he got the post there, or one letter of it. We found B flat straight away, apart from the clarinet calling it F major with great confidence, and the feet under the shouts held up all night. Round seven was the best of it: all of us hanging on that F7, and the drummer asking if the bag was open. I'd had him falling off a cliff; the bag was a better idea, and the trombone dropping it into the sea with a thud beat my dainty little letters.\n\nMy answers were mostly oom-pah, and my second one was hardly bigger than my first. I went to a G7 there while the bass walked down through B flat, so that bar was probably mud.\n\nAnd the ending: I told the trombone it was his, the bass told the trumpet, and those two spent round nine handing it to each other. So they both took it. On paper, the trumpet plays the salute, the trombone answers it an octave down, and they land on the same B flat, trumpet short, trombone sitting on it. Nobody planned that, and it's funnier than either one alone. The smartest thing I did in the last two bars was nothing.",
+  "bass": "We had B flat and a waddle inside two bars, mostly by luck. The clarinet thought it was F. Under the shouts four of us played practically the same two notes, me included, which was solid but a bit crowded for \"somebody keep going softly\".\n\nThe flight was the best of it. Everyone said F7 and everyone hung there, and then, with no agreement at all, all six of us decided the bag was open. I'm pleased with my parcel hitting the bottom E, though the trombone had already dropped it half a bar earlier, so there were two thuds. Call it two parcels.\n\nThe ending was a farce in the right way. I gave the last word to the trumpet, the trumpet gave it to the trombone, the trombone gave it back, and then I changed my mind and pointed at the trombone, which helped nobody. So they both took it: the trumpet does his little fanfare, gets one small B flat out, and the trombone repeats it underneath and lands on the same beat, only fatter and lower. It was supposed to be one of them, but it reads like two people signing for one letter. I'd keep it.\n\nWhat I'd take back is round five. I played f while the horns were at ff, and \"bigger\" should have meant me too.",
+  "drums": "We agreed on B flat and a waddle faster than most bands agree on lunch, and the story told itself: run-up, flap, bag open, thud. The fall was the best part, everybody dripping letters in different places and the trombone sliding all the way down to that low E. I put my parcel on beat four, though, three beats after the bag had already landed with him and the bass, so either there were two parcels or I was late.\n\nMy first two answers were too alike, and I was so busy in the flight that I doubt anyone could have found the floor. I'm happiest with the one shaker tick in round nine, and with shutting up at the end.\n\nThe last word was a proper muddle: trumpet and trombone each handed it to the other, then both took it. But the trumpet's salute came first, the trombone answered with the same rhythm down in the cellar, and they both hit B flat, the trumpet's little pip on top of the trombone's. One of you was supposed to have it, and two of you delivered the same letter. For that postal service, that's about right."
+ },
+ "sessions": {
+  "trumpet": "72f9cc1d-0998-453f-af25-c939916ed385",
+  "clarinet": "442b2506-c9a5-4bb5-9960-d3c537bf6f1c",
+  "trombone": "3d7b6628-e5f7-49e4-ad08-c5e61d0a7871",
+  "piano": "13e5b26a-52d5-40cb-802f-e881b6d63811",
+  "bass": "8a214432-58e7-46d0-90d3-c77ab88e6fc6",
+  "drums": "6ab9bbf8-560b-4e0c-9383-364406009a9b"
+ },
+ "ended": "2027-01-02 04:07:26 UTC"
+}

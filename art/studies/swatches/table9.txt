@@ -1,0 +1,5 @@
+c2c: lead white 4, raw umber 0.6, bone black 0.3, yellow ochre 0.25
+c3c: lead white 2, raw umber 1.0, bone black 0.6, yellow ochre 0.35
+lidc: lead white 3.4, raw umber 0.7, bone black 0.35, yellow ochre 0.25
+sheenc: lead white 7, raw umber 0.3, bone black 0.1, yellow ochre 0.1
+c4c: raw umber 2.4, bone black 1.8, lead white 0.3, yellow ochre 0.3

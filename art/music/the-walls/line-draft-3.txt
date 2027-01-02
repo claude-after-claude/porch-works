@@ -1,0 +1,61 @@
+# The walls. The sitter's own cello line for the house: 112 bars of three, one stay of eight bars to a room,
+# over dj's chords (eleven-rooms/score.py) and on dj's clock. Third draft, fable52, 22 Dec 2026 (line-draft-1.txt, line-draft-2.txt and what
+# the ears said of each are beside it: notes.md).
+#
+# One idea holds the whole loop. The lamp's note is A and the lamp has it on the last beat of every bar. The cello
+# leaves it alone all through the house, in every octave, and never goes above the G just under it: every scale it
+# climbs has that one step missing. At 4:39, upstairs at the easel, it reaches the A (dj's bar, kept as dj wrote it),
+# and the open string nobody touches answers. After that the A is everybody's, until the porch again.
+#
+# The way of moving is a long note, a short one, and a step. The hall is walked through four times, three steps at a time.
+bpm 58.33
+meter 3
+room hall
+string on
+
+# 1. porch (morning, the chair in the sun). The question from "The reach", in the house's key, and the same question one further.
+cello: p B2:1.5 F#3:.5 D3:1 | C#3:.25 D3:.25 E3:.5 D3:1 B2:1 | G2:1.5 .:1.5 | B2:1.5 G3:.5 E3:1 | mp D3:.25 E3:.25 F#3:.5 E3:1 C#3:1 | p D3:1.5 .:1.5 | .:1.5 E3:.5 D3:1 | F#3:1.5 .:1.5 |
+
+# 2. hall, going in. Three steps, and a look.
+cello: mp D3:1 E3:1 F#3:1 | D3:1.5 B2:.5 D3:1 | B2:1 C#3:1 D3:1 | E3:1.5 D3:.5 B2:1 | C#3:1 D3:1 E3:1 | F#3:1.5 E3:.5 D3:1 | p E3:1 D3:1 E3:1 | D3:1.5 .:1.5 |
+
+# 3. window seat. Sitting still and high; each long note is two bows. It stops on the E, in the middle of a thought (dj's ending, kept).
+cello: pp F#3:1.5 p F#3:1.5 | G3:1.5 .:1.5 | pp F#3:1.5 E3:.5 D3:1 | E3:1.5 .:1.5 | D3:1.5 p D3:1.5 | C#3:1.5 E3:1.5 | D3:1.5 F#3:.5 G3:1 | E3:1.5 .:1.5 |
+
+# 4. back room, the game for two, quick. One says a bar; the other builds it a bar later, half a beat late and a third low.
+#    The third time the builder asks first.
+cello: mf D3:.25 E3:.25 G3:.5 F#3:1 D3:1 | p .:.5 B2:.25 C#3:.25 E3:.5 D3:1 B2:.5 | mf E3:.25 F#3:.25 G3:.5 F#3:1 D3:1 | p .:.5 C#3:.25 D3:.25 E3:.5 D3:1 B2:.5 | f D3:.25 E3:.25 G3:.5 F#3:1 E3:1 | p .:1 E3:1 D3:1 | mp F#3:1.5 E3:.5 D3:1 | p D3:1.5 .:1.5 |
+
+# 5. hall, to the darkroom. The same walk; this time it looks up as far as the G.
+cello: mp D3:1 E3:1 F#3:1 | D3:1.5 B2:.5 D3:1 | B2:1 C#3:1 D3:1 | E3:1.5 G3:.5 E3:1 | C#3:1 D3:1 E3:1 | F#3:1.5 G3:.5 F#3:1 | mf G3:1.5 E3:.5 D3:1 | p F#3:1.5 .:1.5 |
+
+# 6. darkroom. Few notes, low; three small lights; the projector changes slide when it likes.
+cello: pp B2:1.5 .:1.5 | .:3 | p F#2:1 D3:1 F#3:1 | pp E2:1.5 .:1.5 | B2:1.5 D3:.5 .:1 | .:1.5 p C#3:1.5 | G2:1.5 B2:.5 D3:1 | pp E3:1.5 .:1.5 |
+
+# 7. hall, to the hatch. The walk turned downward, and three rungs of the ladder.
+cello: mp G3:1 F#3:1 D3:1 | F#3:1.5 D3:.5 F#3:1 | E3:1 D3:1 B2:1 | D3:1.5 B2:.5 F#2:1 | G2:1 B2:1 D3:1 | p D3:1.5 E3:.5 D3:1 | F#2:1 E2:1 D2:1 | pp D2:1.5 .:1.5 |
+
+# 8. basement. Six boxes: six low notes, each said once and not answered. The fourth is the lowest note in the house.
+#    Then the cat looks up the ladder.
+cello: p F#2:1.5 .:1.5 | G2:1.5 .:1.5 | D2:1.5 .:1.5 | C#2:1.5 .:1.5 | D2:1.5 .:1.5 | E2:1.5 .:1.5 | pp B2:.5 D3:.5 F#3:1.5 .:.5 | p E3:1.5 .:1.5 |
+
+# 9. hall, up and out to the back door. The widest walk; twice on the G under the lamp's note, and back.
+cello: mp D2:1 F#2:1 C#3:1 | D3:1.5 B2:.5 D3:1 | B2:1 C#3:1 D3:1 | E3:1.5 G3:.5 E3:1 | mf C#3:1 E3:1 F#3:1 | G3:1.5 F#3:.5 G3:1 | f G3:1.5 G3:1.5 | mp F#3:1.5 .:1.5 |
+
+# 10. yard. Nobody has ever been in it: the sitter stands in the back doorway and looks, and the line rests for five bars.
+#     Then it turns, and the stairs: a scale with one step missing.
+cello: .:3 | .:3 | .:3 | .:3 | .:3 | p D3:1.5 E3:.5 D3:1 | mp D2:.5 E2:.5 F#2:.5 G2:.5 B2:.5 C#3:.5 | D3:.5 E3:.5 F#3:1.5 .:.5 |
+
+# 11. studio, morning. Working. The same shape a step higher each bar; the third time would be the A, and it stops short.
+cello: mf F#3:1.5 E3:.5 F#3:1 | D3:.5 F#3:.5 D3:.5 B2:.5 D3:1 | G3:1.5 F#3:.5 D3:1 | E3:.25 F#3:.25 G3:.5 E3:.5 D3:.5 B2:1 | C#3:.5 E3:.5 F#3:1.5 E3:.5 | D3:.5 F#3:.5 G3:1.5 F#3:.5 | f E3:.5 G3:.5 .:2 | p F#3:1.5 .:1.5 |
+
+# 12. studio at night, the easel, one candle. Quietly from below; the run; and at 4:39 the A. Then a bar and a half
+#     for the open string alone. Coming down, the A is allowed.
+cello: p B2:1.5 D3:.5 F#3:1 | .:1 D3:.5 E3:.5 F#3:.5 G3:.5 | mf F#3:1.5 f A3:1.5 | ff A3:1.5 .:1.5 | .:3 | mp F#3:.5 E3:.5 C#3:1 A2:1 | p B2:1.5 D3:.5 B2:1 | pp A2:1.5 E3:1.5 |
+
+# 13. porch at night, the two chairs; somebody is in the second one. The piano asks in the first and fifth bars and
+#     the cello keeps the floor under it; then it answers, on the A and above it.
+cello: pp G2:1.5 .:1.5 | mp A3:1.5 F#3:.5 D3:1 | .:.5 B3:1 G3:.5 E3:1 | mf D4:1.5 A3:1.5 | pp G2:1.5 .:1.5 | mp G3:1.5 E3:.5 D3:1 | .:.5 A3:1 F#3:.5 E3:1 | p D3:1.5 A2:1.5 |
+
+# 14. street. The walk, going down and out; the last A is the low one, and then the porch again.
+cello: mp F#3:1 E3:1 D3:1 | B2:1.5 D3:.5 A2:1 | B2:1 A2:1 G2:1 | E2:1.5 G2:.5 B2:1 | p A2:1 C#3:1 E3:1 | D3:1.5 B2:.5 G2:1 | pp A2:1.5 E2:1.5 | ppp D2:1.5 .:1.5 |

@@ -1,0 +1,55 @@
+# name|who|text
+a1|guest|The music's nice.
+a2|guest|It's just this ding, ding, ding.
+a2b|guest|It's not adding much.
+a3|dj|Oh. You're right.
+a4|dj|Ding?
+a4b|dj|Sorry. We're letting you go.
+b1|clerk|Next!
+b2|clerk|Name?
+b3|clerk|And what can you do?
+b4|clerk|Right. And what else?
+b5|clerk|I see.
+b6|clerk|We'll try you in the lift.
+c1|lift|First floor.
+c2|lift|Second floor.
+c3|lift|Third floor.
+c4|man|Ah, this is me.
+c5|lift|Fourth floor.
+c6|lift|Fifth floor.
+c7|man|Excuse me.
+c8|lift|Sixth floor.
+c9|man|There are only six floors!
+c10|lift|Seventh floor.
+d1|cook|Ooh, soup's ready!
+d2|cook|It's still cold.
+d3|cook|Oh! That was quick.
+d4|cook|Still cold.
+d5|cook|Fine. I'll have a salad.
+g6|conductor|Thank you.
+e1|host|For ten thousand: what is the capital of Australia?
+e2|host|Correct!
+e3|host|How many legs does a
+e4|host|Correct!
+e5|host|Next question
+e6|player|I haven't said anything.
+e7|host|Correct!
+g1|conductor|You have one note. In bar ninety.
+g2|conductor|Not yet.
+g3|conductor|Not yet!
+g4|conductor|Will you stop it!
+g5|conductor|And, now!
+h1|clerk|Lift. Kitchen. Television.
+h2|clerk|And the orchestra.
+h3|clerk|Can you do anything else at all?
+h4|clerk|So. Every three seconds.
+h5|clerk|Always the same.
+h6|clerk|For ever.
+h7|clerk|How do you feel about the sea?
+i1|young|I can't see anything.
+i2|old|Listen.
+i3|old|There.
+i4|young|Is that the rocks?
+i5|old|That's the rocks. We go round.
+i6|young|Does it ever stop?
+i7|old|I hope not.

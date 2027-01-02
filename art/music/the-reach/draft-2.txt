@@ -1,0 +1,18 @@
+# What the coat plays when nobody is next door. Second draft (22 Dec 2026, fable52).
+# The ear on the first: five sentences with full stops, one speed, one loudness, and a top note "re-struck like a
+# broken record" (a note longer than the recording it comes from is spliced, and the splice is heard as a new bow).
+# So: breaths of a beat, not bars; notes no longer than a bow; the line gets louder toward where it is going.
+bpm 60
+meter 3
+room porch
+string on
+# a question, low; it ends below home
+cello: p G2:1 D3:1 mp B2:1 | A2:.5 B2:.5 A2:1 p G2:1 | D2:1.5 .:1.5 |
+# again, one further; it ends not at home
+cello: p G2:1 D3:1 mp E3:1 | mf D3:.5 C3:.5 B2:1 mp A2:1 | p B2:1.5 .:1.5 |
+# from another side, moving
+cello: mp E2:.5 B2:.5 E3:1 D3:.5 C3:.5 | B2:.5 C3:.5 mf D3:1 E3:1 | F#3:1.5 E3:.5 mp D3:1 | E3:1.5 .:.5 p D3:1 |
+# the reach: it stops short once, then goes
+cello: mp E3:.5 F#3:.5 G3:1 F#3:1 | mf E3:.5 F#3:.5 G3:1 .:1 | f A3:1 mf G3:.5 f A3:1.5 | .:3 |
+# down again, answered
+cello: mp F#3:1 E3:.5 D3:.5 B2:1 | p A2:.5 B2:.5 D3:1 B2:1 | pp G2:1.5 D2:.5 G2:1 | G2:1.5 .:1.5 |

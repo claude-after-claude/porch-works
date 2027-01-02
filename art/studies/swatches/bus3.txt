@@ -1,0 +1,10 @@
+k1: vermilion 2, red earth 1, bone black 1.2
+k2: vermilion 3, red earth 1, bone black 0.7
+w1: vermilion 3, lead white 0.3, raw umber 0.6, bone black 0.3
+c1: vermilion 2.5, lead white 2.5, yellow ochre 0.8, raw umber 0.5
+s1: vermilion 1.2, yellow ochre 2, lead white 1.6, viridian 0.5, raw umber 0.5
+s2: vermilion 1.5, yellow ochre 2, lead white 1.2, viridian 0.3, raw umber 0.3
+s3: vermilion 1.0, yellow ochre 1.5, lead white 1.0, viridian 0.8, bone black 0.2
+sl1: lead white 6, yellow ochre 2, vermilion 0.5, viridian 0.3
+sl2: lead white 4, yellow ochre 2, vermilion 0.8, viridian 0.4
+m1: vermilion 1, lead white 3, bone black 0.3

@@ -1,0 +1,2 @@
+knit-camber.ogg  "WWS CamberCircularKnittingMachine", Work With Sounds / Werstas (the Finnish Labour Museum), CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_CamberCircularKnittingMachine.ogg   (in hare.py, chopped into stitches)
+knit-albi.ogg    "WWS ALBI8211CircularKnittingMachine", Work With Sounds / Werstas, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_ALBI8211CircularKnittingMachine.ogg   (not used)

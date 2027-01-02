@@ -1,0 +1,30 @@
+bean: viridian 0.6, yellow ochre 2, raw umber 1.5, bone black 0.4
+tomato: vermilion 2, orange chrome 1, burnt sienna 0.5
+tb: bone black 3, raw umber 0.5
+tb2: bone black 3, lead white 0.5, raw umber 0.2
+tbw: bone black 3, raw umber 1.2, lead white 0.25
+glare: lead white 5, bone black 0.5, cobalt blue 0.15, raw umber 0.1
+g1: lead white 1.8, bone black 1.1, raw umber 0.3, cobalt blue 0.06
+g2: lead white 4, bone black 0.5, cobalt blue 0.1, raw umber 0.1
+g3: lead white 8, bone black 0.15, cobalt blue 0.06
+c1: lead white 10, cobalt blue 0.03, bone black 0.02
+c2: lead white 4, raw umber 1.0, bone black 0.2
+c3: lead white 2, raw umber 1.6, bone black 0.4
+c4: raw umber 3, bone black 1, lead white 0.4
+lid: lead white 3.4, raw umber 1.1, bone black 0.25
+sheen: lead white 7, raw umber 0.5, bone black 0.06
+flap: lead white 9, burnt sienna 0.25, yellow ochre 0.3, raw umber 0.1
+boxa: lead white 1, burnt sienna 2, vermilion 0.4, raw umber 0.8
+boxb: burnt sienna 3, vermilion 0.3, raw umber 1.0, bone black 0.3, lead white 0.3
+rug: lead white 5, raw umber 0.9, bone black 0.1, burnt sienna 0.1
+cloth: lead white 6, raw umber 0.6, yellow ochre 0.5
+hat: raw umber 2, burnt sienna 0.6, bone black 0.7, lead white 0.4
+orange: orange chrome 3, vermilion 0.5, lead white 0.2
+card_a: lead white 1.4, raw umber 1.5, yellow ochre 1, burnt sienna 0.6
+card_b: lead white 1.2, raw umber 1.8, yellow ochre 0.8, burnt sienna 0.3
+cushion: lead white 1.5, viridian 0.3, raw umber 1.2, bone black 0.5
+round_top: lead white 3, yellow ochre 2, burnt sienna 0.4, raw umber 0.3
+round_edge: raw umber 2, yellow ochre 1.2, burnt sienna 0.5, lead white 0.3
+bottle: cobalt violet 3, permanent alizarin 0.4, ultramarine blue 0.3, lead white 0.5
+bottle_d: cobalt violet 3, ultramarine blue 0.5, bone black 0.5
+white_box: lead white 10, raw umber 0.12, bone black 0.03

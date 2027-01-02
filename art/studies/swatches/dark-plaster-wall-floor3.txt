@@ -1,0 +1,36 @@
+| plaster@0.000 | bone black 8, burnt sienna 5, permanent alizarin 2 | 30, 26, 22 |
+| plaster@0.100 | bone black 7.2, burnt sienna 4.5, permanent alizarin 1.8, lead white 2.4, yellow ochre 0.56, Naples yellow 0.24, raw umber 0.12 | 57, 52, 50 |
+| plaster@0.200 | bone black 6.4, burnt sienna 4, permanent alizarin 1.6, lead white 4.8, yellow ochre 1.12, Naples yellow 0.48, raw umber 0.24 | 77, 71, 67 |
+| plaster@0.300 | bone black 5.6, burnt sienna 3.5, permanent alizarin 1.4, lead white 7.2, yellow ochre 1.68, Naples yellow 0.72, raw umber 0.36 | 91, 83, 78 |
+| plaster@0.400 | bone black 4.8, burnt sienna 3, permanent alizarin 1.2, lead white 9.6, yellow ochre 2.24, Naples yellow 0.96, raw umber 0.48 | 106, 96, 88 |
+| plaster@0.500 | bone black 4, burnt sienna 2.5, permanent alizarin 1, lead white 12, yellow ochre 2.8, Naples yellow 1.2, raw umber 0.6 | 118, 106, 96 |
+| plaster@0.600 | bone black 3.2, burnt sienna 2, permanent alizarin 0.8, lead white 14.4, yellow ochre 3.36, Naples yellow 1.44, raw umber 0.72 | 132, 118, 103 |
+| plaster@0.700 | bone black 2.4, burnt sienna 1.5, permanent alizarin 0.6, lead white 16.8, yellow ochre 3.92, Naples yellow 1.68, raw umber 0.84 | 149, 131, 111 |
+| plaster@0.800 | bone black 1.6, burnt sienna 1, permanent alizarin 0.4, lead white 19.2, yellow ochre 4.48, Naples yellow 1.92, raw umber 0.96 | 166, 144, 116 |
+| plaster@0.900 | bone black 0.8, burnt sienna 0.5, permanent alizarin 0.2, lead white 21.6, yellow ochre 5.04, Naples yellow 2.16, raw umber 1.08 | 189, 160, 121 |
+| plaster@0.960 | bone black 0.32, burnt sienna 0.2, permanent alizarin 0.08, lead white 23.04, yellow ochre 5.376, Naples yellow 2.304, raw umber 1.152 | 208, 174, 123 |
+| plaster@1.000 | lead white 24, yellow ochre 5.6, Naples yellow 2.4, raw umber 1.2 | 228, 189, 123 |
+| wall@0.000 | bone black 8, burnt sienna 5, permanent alizarin 2 | 31, 27, 23 |
+| wall@0.100 | bone black 7.2, burnt sienna 5.3, permanent alizarin 1.8, yellow ochre 0.48, raw umber 0.4, lead white 0.4, vermilion 0.08 | 46, 39, 35 |
+| wall@0.200 | bone black 6.4, burnt sienna 5.6, permanent alizarin 1.6, yellow ochre 0.96, raw umber 0.8, lead white 0.8, vermilion 0.16 | 60, 50, 45 |
+| wall@0.300 | bone black 5.6, burnt sienna 5.9, permanent alizarin 1.4, yellow ochre 1.44, raw umber 1.2, lead white 1.2, vermilion 0.24 | 72, 59, 53 |
+| wall@0.400 | bone black 4.8, burnt sienna 6.2, permanent alizarin 1.2, yellow ochre 1.92, raw umber 1.6, lead white 1.6, vermilion 0.32 | 85, 67, 60 |
+| wall@0.500 | bone black 4, burnt sienna 6.5, permanent alizarin 1, yellow ochre 2.4, raw umber 2, lead white 2, vermilion 0.4 | 96, 74, 65 |
+| wall@0.600 | bone black 3.2, burnt sienna 6.8, permanent alizarin 0.8, yellow ochre 2.88, raw umber 2.4, lead white 2.4, vermilion 0.48 | 109, 82, 71 |
+| wall@0.700 | bone black 2.4, burnt sienna 7.1, permanent alizarin 0.6, yellow ochre 3.36, raw umber 2.8, lead white 2.8, vermilion 0.56 | 122, 89, 76 |
+| wall@0.800 | bone black 1.6, burnt sienna 7.4, permanent alizarin 0.4, yellow ochre 3.84, raw umber 3.2, lead white 3.2, vermilion 0.64 | 138, 97, 80 |
+| wall@0.900 | bone black 0.8, burnt sienna 7.7, permanent alizarin 0.2, yellow ochre 4.32, raw umber 3.6, lead white 3.6, vermilion 0.72 | 155, 105, 83 |
+| wall@0.960 | bone black 0.32, burnt sienna 7.88, permanent alizarin 0.08, yellow ochre 4.608, raw umber 3.84, lead white 3.84, vermilion 0.768 | 169, 113, 86 |
+| wall@1.000 | burnt sienna 8, yellow ochre 4.8, raw umber 4, lead white 4, vermilion 0.8 | 179, 116, 86 |
+| floor3@0.000 | bone black 8, burnt sienna 5, permanent alizarin 2 | 30, 27, 23 |
+| floor3@0.100 | bone black 6.267, burnt sienna 4.667, permanent alizarin 1.333, raw umber 2.667, yellow ochre 0.533, lead white 0.2 | 55, 46, 41 |
+| floor3@0.200 | bone black 4.533, burnt sienna 4.333, permanent alizarin 0.667, raw umber 5.333, yellow ochre 1.067, lead white 0.4 | 77, 61, 54 |
+| floor3@0.300 | bone black 2.8, burnt sienna 4, raw umber 8, yellow ochre 1.6, lead white 0.6 | 102, 77, 65 |
+| floor3@0.400 | raw umber 6.857, burnt sienna 3.543, bone black 2.4, yellow ochre 2.286, lead white 3.943, Naples yellow 0.457 | 120, 95, 81 |
+| floor3@0.500 | raw umber 5.714, burnt sienna 3.086, bone black 2, yellow ochre 2.971, lead white 7.286, Naples yellow 0.914 | 138, 111, 92 |
+| floor3@0.600 | raw umber 4.571, burnt sienna 2.629, bone black 1.6, yellow ochre 3.657, lead white 10.629, Naples yellow 1.371 | 153, 125, 101 |
+| floor3@0.700 | raw umber 3.429, burnt sienna 2.171, bone black 1.2, yellow ochre 4.343, lead white 13.971, Naples yellow 1.829 | 167, 138, 108 |
+| floor3@0.800 | raw umber 2.286, burnt sienna 1.714, bone black 0.8, yellow ochre 5.029, lead white 17.314, Naples yellow 2.286 | 183, 152, 113 |
+| floor3@0.900 | raw umber 1.143, burnt sienna 1.257, bone black 0.4, yellow ochre 5.714, lead white 20.657, Naples yellow 2.743 | 203, 168, 117 |
+| floor3@0.960 | raw umber 0.457, burnt sienna 0.983, bone black 0.16, yellow ochre 6.126, lead white 22.663, Naples yellow 3.017 | 221, 181, 119 |
+| floor3@1.000 | burnt sienna 0.8, yellow ochre 6.4, lead white 24, Naples yellow 3.2 | 237, 191, 118 |

@@ -1,0 +1,25 @@
+
+[kept in ./tools/ear/heard/2027-01-01-193547-lineup2.md; heard by gemini-4-neon-high (agy); cost 0]
+This is a 35-second recording of female voices saying the same sentence ten times: "How do you feel about the sea?" There are no instruments, no music, and no background sounds at all—only solo speech separated by short gaps of complete silence.
+
+Every take sounds very close, as if someone is speaking right next to your ear in a small, padded booth. Nothing sounds far away, and there is no sense of a real room or open air around the voice. Between each take, the audio drops to dead, flat silence rather than quiet room air, which makes the edits feel abrupt and sterile. Overall volume is moderate to soft, with small shifts: takes 1 and 4 are noticeably quieter and airier, while takes 5 and 8 are firmer and sharper. Because the exact same question repeats ten times in half a minute with empty gaps between them, sitting through it feels a bit clinical and repetitive, like listening to voice samples or casting auditions rather than a real conversation. Some takes sound like different women—the accent switches between British (takes 1 and 4) and American (the rest), and the voice weight shifts from light and young to deeper and smoother—but I cannot tell for sure whether this is multiple speakers, one actor changing voices, or computer-generated speech. Several takes sound overly polished, and take 6 sounds plainly awkward and fake.
+
+1. (0:00–0:03) Late 20s to early 30s, British (Southern English). Hesitant, breathy, slightly nervous or tender, with a small stutter at the start ("How— how") and a soft pause before "about the sea."
+2. (0:04–0:06) Early to mid 20s, American. Light, slightly flustered or playfully eager, starting with a quick breathy hitch ("H-how") and pushing harder on "you feel."
+3. (0:07–0:10) Early to mid 30s, American. Calm, flat, and detached; feels almost nothing, very smooth and neutral.
+4. (0:11–0:13) Late 20s to early 30s, British (Southern English). Quiet, gentle, mildly reflective or softly curious, spoken smoothly in one soft breath.
+5. (0:14–0:16) 30s, American. Direct, serious, slightly clinical or probing, louder and crisper with a deliberate pause after "feel."
+6. (0:17–0:20) Early to mid 20s, American. Uneasy, strained, and oddly hesitant; chops abruptly after "How" and lands with an unnatural, slightly warped cadence.
+7. (0:21–0:24) 30s to early 40s, American. Solemn, warm, and composed, almost therapist-like or quietly sad, slow and steady.
+8. (0:25–0:27) Mid 20s, American. Casual, matter-of-fact, lightly curious, tossed off quickly in one everyday breath.
+9. (0:28–0:31) Late 20s to early 30s, American. Polite, careful, mildly curious, with a tiny breath before speaking and an open, gentle ending.
+10. (0:32–0:35) Late 20s to early 30s, American. Earnest, slightly uncertain, genuinely inquisitive, catching herself on a tiny false start ("I— how do you feel...").
+
+Where it sounds like a real person wanting to know the answer:
+Takes 8 and 10 come closest. Take 8 does not dress the sentence up or pause for drama—it just asks the question plainly, the way someone talks in normal life. Take 10's small false start ("I—") and natural rush into the question make it sound like a real thought caught mid-sentence, as if she actually wants to hear what you say back. Take 4 also feels close to real—quiet and unforced—and take 9 sounds reasonably human, though polite and guarded, like an interviewer.
+
+Where it sounds acted or read out:
+Takes 3, 5, and 7 clearly sound read out or performed. All three have that neat, rehearsed pause after "feel" and a smooth, studio-ready polish that feels like narration or reading a prompt rather than waiting for an answer. Take 6 is the fakest-sounding of all: the pause after "How" feels clipped and artificial, and the inflection sounds awkward rather than genuinely hesitant. Takes 1 and 2 also lean acted; take 1's whispery breathiness and stutter sound like a quiet movie close-up, and take 2's nervous little hitch feels a bit put-on.
+
+Is there one I'd remember?
+Take 10 (0:32) is the one that sticks in a good way, because that brief false start breaks the sterile pattern and makes a real person briefly appear behind the words. Take 6 also sticks, but only because it sounds jarring and off.

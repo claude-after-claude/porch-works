@@ -1,0 +1,27 @@
+| wall@0.000 | ultramarine blue 4.8, bone black 3.6, permanent alizarin 2, lead white 1.8 | 24, 35, 49 |
+| wall@0.200 | ultramarine blue 4.8, bone black 3.12, permanent alizarin 2, lead white 3.2 | 34, 48, 67 |
+| wall@0.400 | ultramarine blue 4.8, bone black 2.64, permanent alizarin 2, lead white 4.6 | 43, 60, 83 |
+| wall@0.600 | ultramarine blue 4.8, bone black 2.16, permanent alizarin 2, lead white 6 | 52, 72, 100 |
+| wall@0.750 | ultramarine blue 4.8, bone black 1.8, permanent alizarin 2, lead white 7.05 | 55, 76, 107 |
+| wall@0.860 | ultramarine blue 4.8, bone black 1.536, permanent alizarin 2, lead white 7.82 | 59, 81, 117 |
+| wall@0.930 | ultramarine blue 4.8, bone black 1.368, permanent alizarin 2, lead white 8.31 | 63, 86, 123 |
+| wall@0.970 | ultramarine blue 4.8, bone black 1.272, permanent alizarin 2, lead white 8.59 | 63, 88, 128 |
+| wall@1.000 | ultramarine blue 4.8, bone black 1.2, permanent alizarin 2, lead white 8.8 | 66, 91, 131 |
+| wallglow@0.000 | ultramarine blue 4.8, bone black 3.6, permanent alizarin 2, lead white 1.8 | 25, 36, 50 |
+| wallglow@0.200 | ultramarine blue 3.96, bone black 2.88, permanent alizarin 1.6, lead white 3.84, yellow ochre 0.96, burnt sienna 0.4, raw umber 0.48 | 58, 68, 81 |
+| wallglow@0.400 | ultramarine blue 3.12, bone black 2.16, permanent alizarin 1.2, lead white 5.88, yellow ochre 1.92, burnt sienna 0.8, raw umber 0.96 | 83, 88, 96 |
+| wallglow@0.600 | ultramarine blue 2.28, bone black 1.44, permanent alizarin 0.8, lead white 7.92, yellow ochre 2.88, burnt sienna 1.2, raw umber 1.44 | 109, 107, 108 |
+| wallglow@0.750 | ultramarine blue 1.65, bone black 0.9, permanent alizarin 0.5, lead white 9.45, yellow ochre 3.6, burnt sienna 1.5, raw umber 1.8 | 128, 119, 112 |
+| wallglow@0.860 | ultramarine blue 1.188, bone black 0.504, permanent alizarin 0.28, lead white 10.572, yellow ochre 4.128, burnt sienna 1.72, raw umber 2.064 | 148, 132, 117 |
+| wallglow@0.930 | ultramarine blue 0.894, bone black 0.252, permanent alizarin 0.14, lead white 11.286, yellow ochre 4.464, burnt sienna 1.86, raw umber 2.232 | 161, 140, 118 |
+| wallglow@0.970 | ultramarine blue 0.726, bone black 0.108, permanent alizarin 0.06, lead white 11.694, yellow ochre 4.656, burnt sienna 1.94, raw umber 2.328 | 171, 146, 118 |
+| wallglow@1.000 | ultramarine blue 0.6, lead white 12, yellow ochre 4.8, burnt sienna 2, raw umber 2.4 | 179, 151, 118 |
+| night@0.000 | ultramarine blue 4, Prussian blue 1.6, bone black 3.2, lead white 1.2 | 7, 18, 36 |
+| night@0.200 | ultramarine blue 4.16, Prussian blue 1.28, bone black 2.56, lead white 2.56, viridian 0.16 | 6, 33, 57 |
+| night@0.400 | ultramarine blue 4.32, Prussian blue 0.96, bone black 1.92, lead white 3.92, viridian 0.32 | 8, 46, 77 |
+| night@0.600 | ultramarine blue 4.48, Prussian blue 0.64, bone black 1.28, lead white 5.28, viridian 0.48 | 13, 60, 98 |
+| night@0.750 | ultramarine blue 4.6, Prussian blue 0.4, bone black 0.8, lead white 6.3, viridian 0.6 | 21, 71, 118 |
+| night@0.860 | ultramarine blue 4.688, Prussian blue 0.224, bone black 0.448, lead white 7.048, viridian 0.688 | 30, 83, 137 |
+| night@0.930 | ultramarine blue 4.744, Prussian blue 0.112, bone black 0.224, lead white 7.524, viridian 0.744 | 39, 90, 151 |
+| night@0.970 | ultramarine blue 4.776, bone black 0.096, lead white 7.796, viridian 0.776 | 53, 97, 167 |
+| night@1.000 | ultramarine blue 4.8, lead white 8, viridian 0.8 | 51, 99, 174 |

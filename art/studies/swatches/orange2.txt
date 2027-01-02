@@ -1,0 +1,20 @@
+ox_d: burnt sienna 3, orange chrome 0.8, vermilion 0.5
+ox_e: burnt sienna 3, Mars red 1, orange chrome 0.6
+ox_f: red earth 2, burnt sienna 2, orange chrome 0.6, bone black 0.15
+ox_g: burnt sienna 4, cadmium red 0.5, raw umber 0.3
+och_d: yellow ochre 3, cadmium yellow 0.4, burnt sienna 0.6, raw umber 0.2
+och_e: yellow ochre 3, cadmium yellow 0.5, burnt sienna 0.9
+front_b: yellow ochre 3, lead white 1.2, burnt sienna 0.5
+left_b: yellow ochre 3, lead white 2.6, burnt sienna 0.4
+side_b: lead white 7, yellow ochre 1.0, burnt sienna 0.15
+or_dd: orange chrome 2, burnt sienna 3, raw umber 0.6
+or_ll: orange chrome 2, cadmium yellow 1.6
+fl_lll: lead white 7, yellow ochre 1.1, burnt sienna 0.45, vermilion 0.1
+fl_d2: burnt sienna 3, raw umber 0.8, vermilion 0.2, bone black 0.15
+fl_k2: burnt sienna 3, raw umber 1, bone black 0.5, permanent alizarin 0.3
+lip2: lead white 2.4, vermilion 0.5, burnt sienna 1.2, yellow ochre 0.8
+beard2: burnt sienna 1.6, raw umber 1.6, bone black 0.4, lead white 0.8, yellow ochre 0.5
+let_p3: lead white 0.6, magenta 1, vermilion 0.6
+let_p4: lead white 0.8, carmine lake 1.2, vermilion 0.4
+let_p5: lead white 1, rose madder 2, magenta 0.5
+let_o2: lead white 2.6, vermilion 0.5, cadmium yellow 1.2, burnt sienna 0.2

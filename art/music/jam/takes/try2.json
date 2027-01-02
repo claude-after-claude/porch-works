@@ -1,0 +1,6807 @@
+{
+ "name": "try2",
+ "bpm": 104,
+ "lights": "on",
+ "agreed": "",
+ "effort": "low",
+ "models": {
+  "trumpet": "opus56",
+  "clarinet": "opus56",
+  "trombone": "opus56",
+  "piano": "opus56",
+  "bass": "opus56",
+  "drums": "opus56"
+ },
+ "began": "2027-01-02 03:54:44 UTC",
+ "rules": "You play the trumpet in a band of six: trumpet, clarinet, trombone, piano, bass, drums. You've never played together before. Nobody here can hear, all of you read. This is a jam: nothing is written, nobody leads, and nobody is going to tell you what it should be.\n\nEverybody writes their next two bars at the same moment. Then you see what all the others played, and everybody writes the next two. So you never know what somebody is about to do, only what they've just done. There are 3 rounds of two bars, in 4/4, at 104 beats a minute. Nothing else has been agreed, not even a key. It will be played afterwards by real recorded instruments, and people will listen to it.\n\nYour instrument: one note at a time. It reaches from E3 to C6. \n\nAnswer with this and nothing else:\nplay: mf F4:1 .:.5 A4:.5 C5:2 | D5:1.5 C5:.5 .:2\nnod: up to eight words the others will see with your bars, like a look across the room. Leave the line out when there's nothing to say.\n\nF4:1 is a note and its beats, .:1 is a rest. Halves, quarters and thirds are fine (:.5, :.25, :1/3). pp p mp mf f ff say how loud from there on. Each bar adds up to 4 beats, and there are two bars with one | between them. (The line above only shows how it's written. It isn't a suggestion.)\n\nYou can rest for as long as you like, .:4 | .:4. What you leave out is part of it too.",
+ "first": [
+  {
+   "trumpet": {
+    "play": "mf .:1 F4:.5 G4:.5 Bb4:1 D5:1 | C5:1.5 Bb4:.5 .:2",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      65,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      70,
+      "mf"
+     ],
+     [
+      3.0,
+      1.0,
+      74,
+      "mf"
+     ],
+     [
+      4.0,
+      1.5,
+      72,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      70,
+      "mf"
+     ]
+    ],
+    "nod": "B flat, easy swing, leaving you room",
+    "thinking": "",
+    "cost": 0.010172,
+    "seconds": 1.7,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp .:1 D4:.5 F4:.5 A4:1.5 G4:.5 | F4:1 D4:1 .:2",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      65,
+      "mp"
+     ],
+     [
+      2.0,
+      1.5,
+      69,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      67,
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      65,
+      "mp"
+     ],
+     [
+      5.0,
+      1.0,
+      62,
+      "mp"
+     ]
+    ],
+    "nod": "D minor, easy, leaving you room",
+    "thinking": "",
+    "cost": 0.010052,
+    "seconds": 1.5,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mp .:2 F3:1.5 D3:.5 | Bb2:3 .:1",
+    "notes": [
+     [
+      2.0,
+      1.5,
+      53,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      50,
+      "mp"
+     ],
+     [
+      4.0,
+      3.0,
+      46,
+      "mp"
+     ]
+    ],
+    "nod": "Bb, easy swing, leaving you room",
+    "thinking": "",
+    "cost": 0.009784000000000001,
+    "seconds": 1.6,
+    "tries": []
+   },
+   "piano": {
+    "play": "mp [F3 A3 D4]:1.5 [F3 A3 C4]:.5 .:2 | .:1 [Eb3 A3 C4]:.5 .:.5 [D3 A3 C4]:1 .:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      53,
+      "mp"
+     ],
+     [
+      0.0,
+      1.5,
+      57,
+      "mp"
+     ],
+     [
+      0.0,
+      1.5,
+      62,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      53,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      51,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      50,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      57,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      60,
+      "mp"
+     ]
+    ],
+    "nod": "F, bluesy, easy swing, lots of room",
+    "thinking": "",
+    "cost": 0.010916,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf F2:1.5 C3:.5 D3:1 C3:1 | F2:1.5 A2:.5 C3:1 E2:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      41,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      50,
+      "mf"
+     ],
+     [
+      3.0,
+      1.0,
+      48,
+      "mf"
+     ],
+     [
+      4.0,
+      1.5,
+      41,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      6.0,
+      1.0,
+      48,
+      "mf"
+     ],
+     [
+      7.0,
+      1.0,
+      40,
+      "mf"
+     ]
+    ],
+    "nod": "F, easy swing, plenty of room",
+    "thinking": "",
+    "cost": 0.010168,
+    "seconds": 1.8,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low ride]:1 ride:2/3 ride:1/3 [hat ride]:1 ride:2/3 ride:1/3 | [low ride]:1 ride:2/3 ride:1/3 [hat ride]:1 mf slap:2/3 low:1/3",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      "ride",
+      "mp"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      "ride",
+      "mp"
+     ],
+     [
+      2.0,
+      1.0,
+      "hat",
+      "mp"
+     ],
+     [
+      2.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      "ride",
+      "mp"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      "ride",
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      5.0,
+      0.6666666666666666,
+      "ride",
+      "mp"
+     ],
+     [
+      5.666666666666667,
+      0.3333333333333333,
+      "ride",
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      "hat",
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      7.0,
+      0.6666666666666666,
+      "slap",
+      "mf"
+     ],
+     [
+      7.666666666666667,
+      0.3333333333333333,
+      "low",
+      "mf"
+     ]
+    ],
+    "nod": "easy swing, plenty of room, come in",
+    "thinking": "",
+    "cost": 0.011296,
+    "seconds": 1.8,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mf A4:2/3 C5:1/3 D5:1 C5:2/3 Ab4:1/3 F4:1 | .:2 .:2/3 C5:1/3 Eb5:2/3 D5:1/3",
+    "notes": [
+     [
+      0.0,
+      0.6666666666666666,
+      69,
+      "mf"
+     ],
+     [
+      0.6666666666666666,
+      0.3333333333333333,
+      72,
+      "mf"
+     ],
+     [
+      1.0,
+      1.0,
+      74,
+      "mf"
+     ],
+     [
+      2.0,
+      0.6666666666666666,
+      72,
+      "mf"
+     ],
+     [
+      2.6666666666666665,
+      0.3333333333333333,
+      68,
+      "mf"
+     ],
+     [
+      3.0,
+      1.0,
+      65,
+      "mf"
+     ],
+     [
+      6.666666666666667,
+      0.3333333333333333,
+      72,
+      "mf"
+     ],
+     [
+      7.0,
+      0.6666666666666666,
+      75,
+      "mf"
+     ],
+     [
+      7.666666666666667,
+      0.3333333333333333,
+      74,
+      "mf"
+     ]
+    ],
+    "nod": "F it is, bluesy. Landing together next",
+    "thinking": "",
+    "cost": 0.0185986,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp .:2 .:2/3 C5:1/3 D5:2/3 C5:1/3 | A4:1 G4:2/3 F4:1/3 D4:1 .:1",
+    "notes": [
+     [
+      2.6666666666666665,
+      0.3333333333333333,
+      72,
+      "mp"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      74,
+      "mp"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      72,
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      69,
+      "mp"
+     ],
+     [
+      5.0,
+      0.6666666666666666,
+      67,
+      "mp"
+     ],
+     [
+      5.666666666666667,
+      0.3333333333333333,
+      65,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      62,
+      "mp"
+     ]
+    ],
+    "nod": "F is good, trumpet lead, I'll answer",
+    "thinking": "",
+    "cost": 0.0183666,
+    "seconds": 2.4,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mp .:2 A3:2/3 C4:1/3 Ab3:2/3 F3:1/3 | Eb3:1.5 D3:.5 C3:1 .:1",
+    "notes": [
+     [
+      2.0,
+      0.6666666666666666,
+      57,
+      "mp"
+     ],
+     [
+      2.6666666666666665,
+      0.3333333333333333,
+      60,
+      "mp"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      56,
+      "mp"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      53,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      51,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      50,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      48,
+      "mp"
+     ]
+    ],
+    "nod": "F it is, bluesy, home next time",
+    "thinking": "",
+    "cost": 0.0174584,
+    "seconds": 3.0,
+    "tries": []
+   },
+   "piano": {
+    "play": "mp .:1 [D3 Ab3 C4]:2/3 [D3 Ab3 C4]:1/3 .:2 | [Eb3 A3 D4]:1.5 [Eb3 A3 C4]:.5 .:1 F4:2/3 Ab4:1/3",
+    "notes": [
+     [
+      1.0,
+      0.6666666666666666,
+      50,
+      "mp"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      56,
+      "mp"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      60,
+      "mp"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      50,
+      "mp"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      56,
+      "mp"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      60,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      51,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      57,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      62,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      51,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      7.0,
+      0.6666666666666666,
+      65,
+      "mp"
+     ],
+     [
+      7.666666666666667,
+      0.3333333333333333,
+      68,
+      "mp"
+     ]
+    ],
+    "nod": "Bb7 to F7, then home to Bb",
+    "thinking": "",
+    "cost": 0.0184102,
+    "seconds": 1.5,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf Bb1:1 D2:1 F2:1 G2:2/3 F2:1/3 | Bb2:1 A2:1 G2:1 F2:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "mf"
+     ],
+     [
+      1.0,
+      1.0,
+      38,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      41,
+      "mf"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      43,
+      "mf"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      41,
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      46,
+      "mf"
+     ],
+     [
+      5.0,
+      1.0,
+      45,
+      "mf"
+     ],
+     [
+      6.0,
+      1.0,
+      43,
+      "mf"
+     ],
+     [
+      7.0,
+      1.0,
+      41,
+      "mf"
+     ]
+    ],
+    "nod": "B flat it is, walking now",
+    "thinking": "",
+    "cost": 0.016468,
+    "seconds": 1.3,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low ride]:1 [hat ride]:2/3 ride:1/3 ride:1 [hat ride]:2/3 [slap ride]:1/3 | [low ride]:1 [hat ride]:2/3 ride:1/3 mf slap:2/3 slap:1/3 high:2/3 low:1/3",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      "hat",
+      "mp"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      "ride",
+      "mp"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      "ride",
+      "mp"
+     ],
+     [
+      2.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      "hat",
+      "mp"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      "ride",
+      "mp"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      "slap",
+      "mp"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      "ride",
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      "ride",
+      "mp"
+     ],
+     [
+      5.0,
+      0.6666666666666666,
+      "hat",
+      "mp"
+     ],
+     [
+      5.0,
+      0.6666666666666666,
+      "ride",
+      "mp"
+     ],
+     [
+      5.666666666666667,
+      0.3333333333333333,
+      "ride",
+      "mp"
+     ],
+     [
+      6.0,
+      0.6666666666666666,
+      "slap",
+      "mf"
+     ],
+     [
+      6.666666666666667,
+      0.3333333333333333,
+      "slap",
+      "mf"
+     ],
+     [
+      7.0,
+      0.6666666666666666,
+      "high",
+      "mf"
+     ],
+     [
+      7.666666666666667,
+      0.3333333333333333,
+      "low",
+      "mf"
+     ]
+    ],
+    "nod": "bass has F, horns talk, ending next",
+    "thinking": "",
+    "cost": 0.019121199999999998,
+    "seconds": 1.7,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mf C5:1 Ab4:2/3 A4:1/3 C5:2/3 Bb4:1/3 G4:2/3 E4:1/3 | F4:3 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      72,
+      "mf"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      68,
+      "mf"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      69,
+      "mf"
+     ],
+     [
+      2.0,
+      0.6666666666666666,
+      72,
+      "mf"
+     ],
+     [
+      2.6666666666666665,
+      0.3333333333333333,
+      70,
+      "mf"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      67,
+      "mf"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      64,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      65,
+      "mf"
+     ]
+    ],
+    "nod": "Home on the last downbeat, F holds",
+    "thinking": "",
+    "cost": 0.028789000000000002,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mf D5:2/3 C5:1/3 A4:2/3 F4:1/3 G4:2/3 Ab4:1/3 A4:2/3 C5:1/3 | mp D5:3 .:1",
+    "notes": [
+     [
+      0.0,
+      0.6666666666666666,
+      74,
+      "mf"
+     ],
+     [
+      0.6666666666666666,
+      0.3333333333333333,
+      72,
+      "mf"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      69,
+      "mf"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      65,
+      "mf"
+     ],
+     [
+      2.0,
+      0.6666666666666666,
+      67,
+      "mf"
+     ],
+     [
+      2.6666666666666665,
+      0.3333333333333333,
+      68,
+      "mf"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      69,
+      "mf"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      72,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      74,
+      "mp"
+     ]
+    ],
+    "nod": "home on one, hold it together",
+    "thinking": "",
+    "cost": 0.0292082,
+    "seconds": 2.3,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mf C3:2/3 Eb3:1/3 F3:1 Ab3:2/3 G3:1/3 E3:1 | F3:3 .:1",
+    "notes": [
+     [
+      0.0,
+      0.6666666666666666,
+      48,
+      "mf"
+     ],
+     [
+      0.6666666666666666,
+      0.3333333333333333,
+      51,
+      "mf"
+     ],
+     [
+      1.0,
+      1.0,
+      53,
+      "mf"
+     ],
+     [
+      2.0,
+      0.6666666666666666,
+      56,
+      "mf"
+     ],
+     [
+      2.6666666666666665,
+      0.3333333333333333,
+      55,
+      "mf"
+     ],
+     [
+      3.0,
+      1.0,
+      52,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      53,
+      "mf"
+     ]
+    ],
+    "nod": "landing on F, beat one, long",
+    "thinking": "",
+    "cost": 0.0254408,
+    "seconds": 1.6,
+    "tries": []
+   },
+   "piano": {
+    "play": "mf [Ab3 C4 D4]:2/3 [Ab3 C4 D4]:1/3 .:1 [Bb3 D4 G4]:1.5 [Bb3 D4 G4]:.5 | [A3 C4 D4 F4]:3 mp C6:1/3 D6:1/3 F6:1/3",
+    "notes": [
+     [
+      0.0,
+      0.6666666666666666,
+      56,
+      "mf"
+     ],
+     [
+      0.0,
+      0.6666666666666666,
+      60,
+      "mf"
+     ],
+     [
+      0.0,
+      0.6666666666666666,
+      62,
+      "mf"
+     ],
+     [
+      0.6666666666666666,
+      0.3333333333333333,
+      56,
+      "mf"
+     ],
+     [
+      0.6666666666666666,
+      0.3333333333333333,
+      60,
+      "mf"
+     ],
+     [
+      0.6666666666666666,
+      0.3333333333333333,
+      62,
+      "mf"
+     ],
+     [
+      2.0,
+      1.5,
+      58,
+      "mf"
+     ],
+     [
+      2.0,
+      1.5,
+      62,
+      "mf"
+     ],
+     [
+      2.0,
+      1.5,
+      67,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      58,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      62,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      57,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      60,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      62,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      65,
+      "mf"
+     ],
+     [
+      7.0,
+      0.3333333333333333,
+      84,
+      "mp"
+     ],
+     [
+      7.333333333333333,
+      0.3333333333333333,
+      86,
+      "mp"
+     ],
+     [
+      7.666666666666667,
+      0.3333333333333333,
+      89,
+      "mp"
+     ]
+    ],
+    "nod": "F, land on one, let it ring",
+    "thinking": "",
+    "cost": 0.031877800000000005,
+    "seconds": 4.2,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf Bb1:1 B1:1 C2:1 E2:2/3 C2:1/3 | F2:1 C2:2/3 E2:1/3 F2:2",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      34,
+      "mf"
+     ],
+     [
+      1.0,
+      1.0,
+      35,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      36,
+      "mf"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      40,
+      "mf"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      36,
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      41,
+      "mf"
+     ],
+     [
+      5.0,
+      0.6666666666666666,
+      36,
+      "mf"
+     ],
+     [
+      5.666666666666667,
+      0.3333333333333333,
+      40,
+      "mf"
+     ],
+     [
+      6.0,
+      2.0,
+      41,
+      "mf"
+     ]
+    ],
+    "nod": "home to F, last one rings",
+    "thinking": "",
+    "cost": 0.0270716,
+    "seconds": 4.0,
+    "tries": []
+   },
+   "drums": {
+    "play": "mf [low crash]:1 [hat ride]:2/3 ride:1/3 [low ride]:1 [slap hat]:2/3 low:1/3 | [slap ride]:2/3 slap:1/3 high:2/3 low:1/3 f [low crash]:2",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      "low",
+      "mf"
+     ],
+     [
+      0.0,
+      1.0,
+      "crash",
+      "mf"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      "hat",
+      "mf"
+     ],
+     [
+      1.0,
+      0.6666666666666666,
+      "ride",
+      "mf"
+     ],
+     [
+      1.6666666666666667,
+      0.3333333333333333,
+      "ride",
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      "low",
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      "ride",
+      "mf"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      "slap",
+      "mf"
+     ],
+     [
+      3.0,
+      0.6666666666666666,
+      "hat",
+      "mf"
+     ],
+     [
+      3.6666666666666665,
+      0.3333333333333333,
+      "low",
+      "mf"
+     ],
+     [
+      4.0,
+      0.6666666666666666,
+      "slap",
+      "mf"
+     ],
+     [
+      4.0,
+      0.6666666666666666,
+      "ride",
+      "mf"
+     ],
+     [
+      4.666666666666667,
+      0.3333333333333333,
+      "slap",
+      "mf"
+     ],
+     [
+      5.0,
+      0.6666666666666666,
+      "high",
+      "mf"
+     ],
+     [
+      5.666666666666667,
+      0.3333333333333333,
+      "low",
+      "mf"
+     ],
+     [
+      6.0,
+      2.0,
+      "low",
+      "f"
+     ],
+     [
+      6.0,
+      2.0,
+      "crash",
+      "f"
+     ]
+    ],
+    "nod": "short fill, land together on beat three",
+    "thinking": "",
+    "cost": 0.027750999999999998,
+    "seconds": 1.4,
+    "tries": []
+   }
+  }
+ ],
+ "after_first": {
+  "trumpet": "We spent the first round being polite. Nearly everyone nodded some version of \"leaving you room,\" so we all left it in the same place, and there were three ideas about the key: I said B flat, the clarinet said D minor, piano and bass said F. The bass was the one who settled it, just by playing F like it was already decided, and I dropped B flat and went with that.\n\nThe second round was the best of it. I left a hole after my phrase, and the clarinet and trombone both jumped into it. That's the risk when nobody can see anybody coming, but it still came out as talk.\n\nI was nervous about the ending, because the piano had nodded \"home to Bb\" while the trombone and I were saying F. I picked a long F partly because it would survive either way. Then the bass climbed B flat, B, C, and we all came down on F together, with the clarinet's D on top making it a sixth chord. Nobody planned that, and it's the nicest thing we did.\n\nMy last run was a bit stock, and the clarinet and I were both busy through that bar, so I'd guess it's crowded up there. I should have played half as many notes. And just when we'd worked out what tune we were in, it was over.",
+  "clarinet": "We spent the first two rounds not agreeing where home was. I opened in D minor, the trumpet and trombone said B flat, and the piano and bass said F. Then in round two the bass switched to B flat just as the horns came over to F. It held together mostly because all those keys share so many notes.\n\nThe ending was the best of it: bass climbing Bb, B, C into F, and everybody landing on one without anyone having called the key. My D made it an F6, which I like, though I picked it because it would work in B flat too, so call that hedging, not vision.\n\nThe bar before was crowded. Trumpet, trombone and I all ran busy swing lines at once, and my A natural sat right on the trombone's E and the piano's G minor sound when I could have just shut up for two beats. My round two answer was better, coming in after the trumpet had said something, except it came back in for the second bar and I was already talking. The piano's little run up at the end over the held chord was the nicest touch of the night.",
+  "trombone": "We started in three keys at once. I called B flat and sat on a low B flat for three beats while the bass was walking in F and the piano had an A in the chord, so that murk was partly mine. By the second round we'd all said F, and that was the best bit for me: the trumpet stopped, and my Ab down to the Eb had somewhere to go, even if the clarinet was talking at the same time.\n\nThe bar before the end was crowded. All three horns ran lines and nobody got out of the way, me included, and my Ab on beat three rubbed against the piano's G chord. But the bass walked B flat, B, C, we all came down on F together, and the clarinet's D on top made it sweeter than a plain F. Good ending, with that little piano tinkle after it. We spent a third of the set finding the key, and then it was over just as it got going.",
+  "piano": "We spent the first round politely disagreeing about the key: I said F, trumpet and trombone said B flat, clarinet said D minor, and everyone left so much room that there was mostly room. Then in round two we all gave in to each other at once. The horns came over to F just as bass went to B flat, and I'd gone to a B flat chord myself, so that bar accidentally worked as the IV. My second bar, less so: I sat on an F7 while bass was back on B flat and trombone was leaning on E flat.\n\nThe last round is the one I'd keep. Bass walked B flat, B, C under my B flat chord and then that G minor shape, which made it a proper C9, trombone and trumpet both slid down to E, and we all hit F on the one without anybody having called it beyond a nod. Clarinet holding the D on top made it an F6, same as I had in my hand.\n\nMy little run up to the high F at the end was a bit cute, and it's sitting right on top of the drummer's last crash, which was the better ending. It was really only getting going when it stopped.",
+  "bass": "We spent the first round not agreeing on a key. I put down F, half the band heard B flat, and then in round two I moved to B flat just as everyone else came over to F. That's on me: my nod said \"B flat it is\" while the trumpet was saying the opposite, and the drummer was telling people I had F when I'd just left it. It got away with sounding like a blues, because B flat under those A flats works fine, but that was luck more than listening.\n\nThe ending was the good bit. I walked up B flat, B, C, the piano put a C7 sort of chord right on top of my C, the trumpet and trombone both leaned on the E, and we all came down on F together. The clarinet held a D over it, which made it a sixth chord and was nicer than another F would have been. I kept moving for two beats after everybody else had landed, and I'm not sure I needed to; a plain long F might have been stronger.\n\nAlso, the first round was all of us politely leaving room, mostly in the same place, so the back half of the second bar was pretty much me and the drums. The trombone's slide down through A flat to E flat in the second round was my favourite thing anyone played.",
+  "drums": "We spent the first round being so polite that nearly everybody left the same hole at the end of bar two, and we had about three ideas of what key it was in. All I knew was that it should swing, and luckily everyone else thought so too. Round two was the best of it: trumpet took the lead, clarinet and trombone answered, and the bass started walking, even if he'd gone off to B flat just as the rest of us settled on F.\n\nThe ending is on me. I called the landing for beat three, and everyone else came down on beat one of the last bar, a proper F chord with the bass climbing right up into it. And there I was, still playing my fill over their held note, then crashing two beats late like I'd walked into the wrong room. Trumpet had even said \"landing together next\", and I should have figured that meant the downbeat. If you're generous, it sounds like a drum tag under the last chord. I wouldn't be that generous. The piano's little run up top at the end was lovely, though, and at least my crash was out of its way by a beat."
+ },
+ "sessions": {
+  "trumpet": "bcca1715-a56a-4b64-be48-f912d64a1fae",
+  "clarinet": "b2fa5888-479c-45b0-a906-d0cb7dc7e9a7",
+  "trombone": "c5f51bb9-fce9-4ec9-816e-189cc0c3b2db",
+  "piano": "6a170ec3-e20a-4836-8080-3e53c5c44473",
+  "bass": "aab51c40-b094-47af-83af-970c73580f06",
+  "drums": "905e9d16-7f96-4b21-b93f-125547191cf9"
+ },
+ "bold": "trombone",
+ "again": [
+  {
+   "trumpet": {
+    "play": "p G4:3 Ab4:.5 G4:.5 | Eb4:2.5 .:1.5",
+    "notes": [
+     [
+      0.0,
+      3.0,
+      67,
+      "p"
+     ],
+     [
+      3.0,
+      0.5,
+      68,
+      "p"
+     ],
+     [
+      3.5,
+      0.5,
+      67,
+      "p"
+     ],
+     [
+      4.0,
+      2.5,
+      63,
+      "p"
+     ]
+    ],
+    "nod": "C minor, dark and slow, long notes",
+    "thinking": "",
+    "cost": 0.048625400000000006,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp G3:1.5 Bb3:.5 D4:1 C4:.5 Bb3:.5 | A3:1.5 F#3:.5 D3:2",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      55,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      2.0,
+      1.0,
+      62,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      57,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      54,
+      "mp"
+     ],
+     [
+      6.0,
+      2.0,
+      50,
+      "mp"
+     ]
+    ],
+    "nod": "G minor, straight eighths, dark, tango-ish",
+    "thinking": "",
+    "cost": 0.0481756,
+    "seconds": 3.2,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mf D3:.5 .:.5 D3:.5 F3:1 .:.5 G3:.5 Ab3:.5 | A3:1 .:3",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      50,
+      "mf"
+     ],
+     [
+      1.0,
+      0.5,
+      50,
+      "mf"
+     ],
+     [
+      1.5,
+      1.0,
+      53,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      55,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      56,
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      57,
+      "mf"
+     ]
+    ],
+    "nod": "D minor, straight and sly, riff then space",
+    "thinking": "",
+    "cost": 0.0496302,
+    "seconds": 3.5,
+    "tries": []
+   },
+   "piano": {
+    "play": "p [A2 E3 C4]:3 B4:.5 C5:.5 | mp E5:1.5 D5:.5 [F3 C4 E4]:2",
+    "notes": [
+     [
+      0.0,
+      3.0,
+      45,
+      "p"
+     ],
+     [
+      0.0,
+      3.0,
+      52,
+      "p"
+     ],
+     [
+      0.0,
+      3.0,
+      60,
+      "p"
+     ],
+     [
+      3.0,
+      0.5,
+      71,
+      "p"
+     ],
+     [
+      3.5,
+      0.5,
+      72,
+      "p"
+     ],
+     [
+      4.0,
+      1.5,
+      76,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      74,
+      "mp"
+     ],
+     [
+      6.0,
+      2.0,
+      53,
+      "mp"
+     ],
+     [
+      6.0,
+      2.0,
+      60,
+      "mp"
+     ],
+     [
+      6.0,
+      2.0,
+      64,
+      "mp"
+     ]
+    ],
+    "nod": "A minor, slow ballad feel, straight eighths",
+    "thinking": "",
+    "cost": 0.0516264,
+    "seconds": 3.0,
+    "tries": []
+   },
+   "bass": {
+    "play": "mp G1:1.5 D2:.5 .:1 F2:.5 G2:.5 | .:1 Bb2:.5 G2:.5 C2:1 D2:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      31,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      41,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      43,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      46,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      43,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      36,
+      "mp"
+     ],
+     [
+      7.0,
+      1.0,
+      38,
+      "mp"
+     ]
+    ],
+    "nod": "G minor, straight eighths, dark, I'll keep this",
+    "thinking": "",
+    "cost": 0.0472462,
+    "seconds": 3.1,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low shaker]:.5 shaker:.5 shaker:.5 [high shaker]:.5 shaker:.5 [low shaker]:.5 [slap shaker]:.5 shaker:.5 | [low shaker]:.5 shaker:.5 shaker:.5 [high shaker]:.5 shaker:.5 low:.5 .:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.5,
+      0.5,
+      "low",
+      "mp"
+     ]
+    ],
+    "nod": "straight eighths now, hands only, D minor?",
+    "thinking": "",
+    "cost": 0.0473754,
+    "seconds": 3.3,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mp .:1.5 D4:.5 G4:1 Bb4:.5 A4:.5 | F#4:1.5 G4:.5 D4:2",
+    "notes": [
+     [
+      1.5,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      2.0,
+      1.0,
+      67,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      70,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      69,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      66,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      67,
+      "mp"
+     ],
+     [
+      6.0,
+      2.0,
+      62,
+      "mp"
+     ]
+    ],
+    "nod": "G minor with the bass, straight, dark",
+    "thinking": "",
+    "cost": 0.056742600000000004,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp .:1 D4:1.5 Eb4:.5 D4:1 | Bb3:1.5 A3:.5 G3:2",
+    "notes": [
+     [
+      1.0,
+      1.5,
+      62,
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      63,
+      "mp"
+     ],
+     [
+      3.0,
+      1.0,
+      62,
+      "mp"
+     ],
+     [
+      4.0,
+      1.5,
+      58,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      6.0,
+      2.0,
+      55,
+      "mp"
+     ]
+    ],
+    "nod": "G minor with the bass, still dark",
+    "thinking": "",
+    "cost": 0.056546,
+    "seconds": 1.9,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mp .:2 Bb2:1.5 C3:.5 | D3:2.5 .:1.5",
+    "notes": [
+     [
+      2.0,
+      1.5,
+      46,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      48,
+      "mp"
+     ],
+     [
+      4.0,
+      2.5,
+      50,
+      "mp"
+     ]
+    ],
+    "nod": "G minor with the bass, I'm underneath",
+    "thinking": "",
+    "cost": 0.057685600000000004,
+    "seconds": 1.9,
+    "tries": []
+   },
+   "piano": {
+    "play": "mp .:1.5 [Bb3 D4 G4]:.5 .:1 [Bb3 D4 F4]:.5 .:.5 | .:1.5 [Bb3 D4 G4]:.5 [C4 Eb4 G4]:1 [C4 F#4 A4]:.5 .:.5",
+    "notes": [
+     [
+      1.5,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      67,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      65,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      67,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      60,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      63,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      67,
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      66,
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      69,
+      "mp"
+     ]
+    ],
+    "nod": "G minor, bass's riff, D7 turns it round",
+    "thinking": "",
+    "cost": 0.061212,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "bass": {
+    "play": "mp G1:1.5 D2:.5 .:1 F2:.5 G2:.5 | .:1 Bb2:.5 G2:.5 C2:1 D2:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      31,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      41,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      43,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      46,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      43,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      36,
+      "mp"
+     ],
+     [
+      7.0,
+      1.0,
+      38,
+      "mp"
+     ]
+    ],
+    "nod": "same riff, G minor, lean on it",
+    "thinking": "",
+    "cost": 0.055267000000000004,
+    "seconds": 1.8,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low shaker]:.5 shaker:.5 shaker:.5 [low shaker]:.5 [slap shaker]:.5 shaker:.5 [high shaker]:.5 [low shaker]:.5 | shaker:.5 shaker:.5 [low shaker]:.5 shaker:.5 [slap shaker]:.5 shaker:.5 [low shaker]:.5 high:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.0,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      6.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      7.5,
+      0.5,
+      "high",
+      "mp"
+     ]
+    ],
+    "nod": "with the bass, G minor; last downbeat together",
+    "thinking": "",
+    "cost": 0.0584368,
+    "seconds": 2.9,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mf D5:1.5 C5:.5 Bb4:1 A4:.5 F#4:.5 | mp G4:3 .:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      74,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      72,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      70,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      69,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      66,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      67,
+      "mp"
+     ]
+    ],
+    "nod": "down to G, last downbeat, let it ring",
+    "thinking": "",
+    "cost": 0.0646388,
+    "seconds": 2.2,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp .:1.5 G3:.5 Bb3:.5 D4:.5 C4:.5 A3:.5 | p Bb3:3 .:1",
+    "notes": [
+     [
+      1.5,
+      0.5,
+      55,
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      4.0,
+      3.0,
+      58,
+      "p"
+     ]
+    ],
+    "nod": "D7, then down on one, let it fade",
+    "thinking": "",
+    "cost": 0.0658554,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mf Bb2:1.5 A2:.5 .:1 C3:.5 F#3:.5 | G3:3 .:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      46,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      54,
+      "mf"
+     ],
+     [
+      4.0,
+      3.0,
+      55,
+      "mf"
+     ]
+    ],
+    "nod": "last bar, beat one, G, let it ring",
+    "thinking": "",
+    "cost": 0.0664458,
+    "seconds": 2.4,
+    "tries": []
+   },
+   "piano": {
+    "play": "mf .:1.5 [Bb3 D4 G4]:.5 [C4 Eb4 G4]:1 [C4 F#4 A4]:.5 .:.5 | mp [G2 D3 Bb3 D4]:2.5 p A5:.5 G5:1",
+    "notes": [
+     [
+      1.5,
+      0.5,
+      58,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      62,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      60,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      63,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      67,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      60,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      66,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      69,
+      "mf"
+     ],
+     [
+      4.0,
+      2.5,
+      43,
+      "mp"
+     ],
+     [
+      4.0,
+      2.5,
+      50,
+      "mp"
+     ],
+     [
+      4.0,
+      2.5,
+      58,
+      "mp"
+     ],
+     [
+      4.0,
+      2.5,
+      62,
+      "mp"
+     ],
+     [
+      6.5,
+      0.5,
+      81,
+      "p"
+     ],
+     [
+      7.0,
+      1.0,
+      79,
+      "p"
+     ]
+    ],
+    "nod": "D7, then G minor on the last one",
+    "thinking": "",
+    "cost": 0.0706806,
+    "seconds": 2.8,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf G1:1.5 D2:.5 .:1 C2:.5 D2:.5 | G1:4",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      31,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      36,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      38,
+      "mf"
+     ],
+     [
+      4.0,
+      4.0,
+      31,
+      "mf"
+     ]
+    ],
+    "nod": "riff once, then low G together, let ring",
+    "thinking": "",
+    "cost": 0.0636106,
+    "seconds": 2.0,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low shaker]:.5 shaker:.5 shaker:.5 [low shaker]:.5 [slap shaker]:.5 shaker:.5 mf [high shaker]:.5 [low slap]:.5 | [low ride]:1 .:3",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "high",
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      "ride",
+      "mf"
+     ]
+    ],
+    "nod": "landing on one, then let it ring",
+    "thinking": "",
+    "cost": 0.0679852,
+    "seconds": 2.0,
+    "tries": []
+   }
+  }
+ ],
+ "after_again": {
+  "trumpet": "That one was better than the first set. It started worse, mind: I said C minor, the bass and clarinet said G minor, the trombone said D minor and the piano was off in A minor playing a ballad. But the bass had an actual riff and said it was keeping it, so by the second round everybody had just moved in on top of it.\n\nThe bass made that tune. Same figure, same hole on the third beat, and it only bent at the very end to get us home. The piano heard it too, and those little offbeat chords with the D7 at the end of the bar did more than any of my notes. The drums staying on shaker the whole way and then giving us one low hit and nothing else was exactly right.\n\nI'm happier with my own playing this time. The last line was just a walk down from D to G, pretty obvious, but it had a shape and it landed on the piano's D7 as if we'd talked about it. The clarinet went to B flat under my G, so the last chord was properly minor, and then the piano dropped that A to G on top after we'd all stopped moving. That's the bit I'd want people to hear.\n\nMy complaint is that we got a bit obedient. Once the riff was in, nobody pushed against it, me included. Another two rounds and somebody would've had to cause some trouble.",
+  "clarinet": "Much better set. The first round was a mess on paper, with four different minor keys called, but the bass and I had both landed on G minor with straight eighths, and by round two everybody had come over to it. The bass won that one: it found a riff, said it was keeping it, and did. Everything else hung off that.\n\nThe last round is what the first set's ending wanted to be. The trumpet had the tune on top, and I came in under it halfway through the bar and kept out of the way. The piano, trombone and trumpet all leaned on the F sharp, then we all came down on one. I took the B flat, so this time I picked a note because I knew what the chord was. The drums hitting once and then leaving us to ring was exactly right.\n\nMy complaint is that it was careful. Once we'd agreed on G minor, nobody did anything to upset it, me included: my round two was a nice sad little phrase you've heard before. And it stopped just as it had become a tune. I'd have taken another eight bars of that bass line.",
+  "trombone": "Better set than the first. The opening was a pile-up again: trumpet in C minor, piano in A minor, me stamping out a D minor riff with an Ab in it that suited nobody. But the bass had a figure worth keeping and kept it, and by the second round everyone had moved over to G minor. I dropped my riff and went underneath, which was the right call, though I was so polite about it that I barely said anything.\n\nThe second round was the best playing of the night for me. The piano put those little offbeat chords in the bass's holes, and the trumpet's F sharp leaning into G gave it some real darkness. In the last one the trumpet took the tune down from the top, and my C to F sharp pushed into the G with everyone else. We all landed together, the drums hit once and shut up, and the piano got the last word again. That's twice now.\n\nMy gripe is that it was all very well behaved. Once we'd agreed, nobody took a risk, me least of all, and a trombone in a dark G minor tune ought to have smeared something ugly across it at least once.",
+  "piano": "Better tune than the first one, and mostly because the bass had an actual riff. Round one was a mess of moods: trumpet in C minor, me in A minor with a big sentimental E natural, trombone being sly in D minor, and the bass and clarinet already in G minor without the rest of us. My opening was the wrong piece entirely, a ballad nobody else was playing, so I dropped it.\n\nAfter that everybody went to the bass, and round two is where it sounded like a band. I just put chords in the holes of the riff, and the C minor to D7 landed right on the bass's C and D. Trumpet sitting on that F sharp over my G minor chord was the best sour moment of the night, whether it was meant or not.\n\nThe ending was clean: everyone walked through the D7, then G minor on the one, clarinet on the B flat, and the drums had the sense to hit once and shut up. I didn't. That's two sets in a row I've stuck a little tinkle on top of the last chord, and this one didn't need it either. I'd also have liked one of us to take a risk in the last round, me included, because I played practically the same bar twice.",
+  "bass": "Much better than the first set. The opening was a mess of keys again: I had G minor with the clarinet, the trumpet said C minor, the trombone D minor, and the piano was off in an A minor ballad. But I'd said I'd keep the riff and this time I did, note for note, and by round two everybody was sitting on it. First set I moved to meet people and missed them, so staying put was the lesson.\n\nThe piano made the riff sound like a tune. Those stabs landed right with my D and then in the hole after it, and the C minor to D7 over my C and D at the end of the bar gave it somewhere to go. The drummer was smart too, just shaker and hands, with the low hits moving onto my notes in the second round.\n\nThe ending was properly together. I bent the riff to finish C, D, the trumpet and trombone both hit F sharp over that D, and then we all dropped onto G, with the clarinet on the B flat to keep it dark. I let the low one ring under the piano's last two notes, and I'm glad I didn't fiddle about this time. If I'm picking at it, it was a bit careful: once we'd agreed, nobody did anything rude, me included. One more round and I'd have wanted somebody to step on it.",
+  "drums": "Much better than the first set, mostly because of the bass. Round one was a mess on paper: C minor, D minor, A minor and a couple of G minors, all at once. But the bass had an actual riff and said he'd keep it, so everybody went to him. By round two we had a tune, and I just moved my low drum to sit under his notes instead of playing my own pattern.\n\nAnd this time we landed together. All six of us on the one, G minor, and I hit it once and shut up, which is what I should have done last time. The piano got the last word again, and it's turning into a habit, but that little A to G over the ringing chord was the right one.\n\nIf I'm picking at it, I was careful. The shaker ran nonstop right up to the last bar, and dropping it for half a bar in the middle would have made the thing darker. And three rounds is stingy for that riff. We'd only just found it when we had to end it."
+ },
+ "said": [
+  {
+   "trumpet": {
+    "play": "mf G4:1.5 Eb4:.5 C4:2 | .:2 .:.5 Eb4:.5 F4:.5 G4:.5",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      67,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      2.0,
+      2.0,
+      60,
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      7.0,
+      0.5,
+      65,
+      "mf"
+     ],
+     [
+      7.5,
+      0.5,
+      67,
+      "mf"
+     ]
+    ],
+    "nod": "C minor, straight and dark. Bass decides",
+    "thinking": "",
+    "cost": 0.0615392,
+    "seconds": 2.5,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp G3:1.5 Bb3:.5 D4:2 | .:1 Eb4:.5 D4:.5 Bb3:1 G3:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      55,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "mp"
+     ],
+     [
+      2.0,
+      2.0,
+      62,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      63,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      62,
+      "mp"
+     ],
+     [
+      6.0,
+      1.0,
+      58,
+      "mp"
+     ],
+     [
+      7.0,
+      1.0,
+      55,
+      "mp"
+     ]
+    ],
+    "nod": "G minor, dark, straight eighths, bass decides",
+    "thinking": "",
+    "cost": 0.0624896,
+    "seconds": 3.5,
+    "tries": []
+   },
+   "trombone": {
+    "play": "p .:4 | .:1 D3:2.5 A2:.5",
+    "notes": [
+     [
+      5.0,
+      2.5,
+      50,
+      "p"
+     ],
+     [
+      7.5,
+      0.5,
+      45,
+      "p"
+     ]
+    ],
+    "nod": "slower feel, D minor, bass decides",
+    "thinking": "",
+    "cost": 0.061875599999999996,
+    "seconds": 3.4,
+    "tries": []
+   },
+   "piano": {
+    "play": "mf [C3 G3]:1 .:.5 [Eb4 G4 Bb4]:1 [Eb4 G4 Bb4]:.5 .:1 | [F2 C3]:1 .:.5 [Eb4 A4 C5]:1.5 .:1",
+    "notes": [
+     [
+      0.0,
+      1.0,
+      48,
+      "mf"
+     ],
+     [
+      0.0,
+      1.0,
+      55,
+      "mf"
+     ],
+     [
+      1.5,
+      1.0,
+      63,
+      "mf"
+     ],
+     [
+      1.5,
+      1.0,
+      67,
+      "mf"
+     ],
+     [
+      1.5,
+      1.0,
+      70,
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      70,
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      41,
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      48,
+      "mf"
+     ],
+     [
+      5.5,
+      1.5,
+      63,
+      "mf"
+     ],
+     [
+      5.5,
+      1.5,
+      69,
+      "mf"
+     ],
+     [
+      5.5,
+      1.5,
+      72,
+      "mf"
+     ]
+    ],
+    "nod": "C minor, straight eighths, two-chord vamp: Cm7, F7",
+    "thinking": "",
+    "cost": 0.06778980000000001,
+    "seconds": 3.3,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf D2:1.5 D2:.5 .:1 A2:.5 C3:.5 | D3:.5 .:.5 A2:.5 G2:1 F2:.5 E2:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      38,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      4.0,
+      0.5,
+      50,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      5.5,
+      1.0,
+      43,
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      41,
+      "mf"
+     ],
+     [
+      7.0,
+      1.0,
+      40,
+      "mf"
+     ]
+    ],
+    "nod": "D minor, straight eighths, I'll keep this riff",
+    "thinking": "",
+    "cost": 0.0604224,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low shaker]:.5 shaker:.5 shaker:.5 [slap shaker]:.5 [low shaker]:.5 shaker:.5 [high shaker]:.5 shaker:.5 | [low shaker]:.5 shaker:.5 shaker:.5 [slap shaker]:.5 shaker:.5 low:.5 [high shaker]:.5 high:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      7.5,
+      0.5,
+      "high",
+      "mp"
+     ]
+    ],
+    "nod": "straight eighths, hands, 3-3-2, no swing",
+    "thinking": "",
+    "cost": 0.0632714,
+    "seconds": 4.0,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mp A4:1.5 F4:.5 D4:2 | .:2 .:.5 F4:.5 G4:.5 A4:.5",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      69,
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      65,
+      "mp"
+     ],
+     [
+      2.0,
+      2.0,
+      62,
+      "mp"
+     ],
+     [
+      6.5,
+      0.5,
+      65,
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      67,
+      "mp"
+     ],
+     [
+      7.5,
+      0.5,
+      69,
+      "mp"
+     ]
+    ],
+    "nod": "Bass says D minor. Same tune, up a step",
+    "thinking": "",
+    "cost": 0.0706422,
+    "seconds": 2.3,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp A3:3 .:1 | .:1 C4:.5 D4:2.5",
+    "notes": [
+     [
+      0.0,
+      3.0,
+      57,
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      5.5,
+      2.5,
+      62,
+      "mp"
+     ]
+    ],
+    "nod": "D minor, bass has it. I'm staying low",
+    "thinking": "",
+    "cost": 0.0726658,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mp G3:2.5 .:1.5 | .:.5 A3:.5 C4:2 A3:1",
+    "notes": [
+     [
+      0.0,
+      2.5,
+      55,
+      "mp"
+     ],
+     [
+      4.5,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      5.0,
+      2.0,
+      60,
+      "mp"
+     ],
+     [
+      7.0,
+      1.0,
+      57,
+      "mp"
+     ]
+    ],
+    "nod": "piano's vamp, Cm7 to F7, long notes",
+    "thinking": "",
+    "cost": 0.0728888,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "piano": {
+    "play": "mp .:1.5 [F3 C4 E4]:1 [F3 C4 E4]:.5 .:1 | .:1.5 [F3 B3 D4]:2 .:.5",
+    "notes": [
+     [
+      1.5,
+      1.0,
+      53,
+      "mp"
+     ],
+     [
+      1.5,
+      1.0,
+      60,
+      "mp"
+     ],
+     [
+      1.5,
+      1.0,
+      64,
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      53,
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      64,
+      "mp"
+     ],
+     [
+      5.5,
+      2.0,
+      53,
+      "mp"
+     ],
+     [
+      5.5,
+      2.0,
+      59,
+      "mp"
+     ],
+     [
+      5.5,
+      2.0,
+      62,
+      "mp"
+     ]
+    ],
+    "nod": "D minor, bass has it. Keep that riff",
+    "thinking": "",
+    "cost": 0.0792332,
+    "seconds": 3.1,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf D2:1.5 D2:.5 .:1 A2:.5 C3:.5 | D3:.5 .:.5 A2:.5 G2:1 F2:.5 E2:1",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      38,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      4.0,
+      0.5,
+      50,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      5.5,
+      1.0,
+      43,
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      41,
+      "mf"
+     ],
+     [
+      7.0,
+      1.0,
+      40,
+      "mf"
+     ]
+    ],
+    "nod": "staying on D minor, same riff, lean on it",
+    "thinking": "",
+    "cost": 0.07047300000000001,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low shaker]:.5 shaker:.5 shaker:.5 [low slap shaker]:.5 shaker:.5 shaker:.5 [high shaker]:.5 low:.5 | mf [low shaker]:.5 shaker:.5 shaker:.5 [low slap shaker]:.5 shaker:.5 [high shaker]:.5 [slap shaker]:.5 .:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      4.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      4.5,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      6.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      "high",
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      7.0,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      7.0,
+      0.5,
+      "shaker",
+      "mf"
+     ]
+    ],
+    "nod": "same groove; land last bar, beat one",
+    "thinking": "",
+    "cost": 0.0761826,
+    "seconds": 3.1,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "mf C5:1.5 A4:.5 F4:1 E4:1 | mp D4:4",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      72,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      69,
+      "mf"
+     ],
+     [
+      2.0,
+      1.0,
+      65,
+      "mf"
+     ],
+     [
+      3.0,
+      1.0,
+      64,
+      "mf"
+     ],
+     [
+      4.0,
+      4.0,
+      62,
+      "mp"
+     ]
+    ],
+    "nod": "Land on D, beat one, let it ring",
+    "thinking": "",
+    "cost": 0.0783324,
+    "seconds": 1.9,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mp .:2 A3:.5 C4:.5 E4:1 | F4:4",
+    "notes": [
+     [
+      2.0,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      3.0,
+      1.0,
+      64,
+      "mp"
+     ],
+     [
+      4.0,
+      4.0,
+      65,
+      "mp"
+     ]
+    ],
+    "nod": "landing on one, D minor, I'll hold",
+    "thinking": "",
+    "cost": 0.0815592,
+    "seconds": 2.1,
+    "tries": []
+   },
+   "trombone": {
+    "play": "mp .:1.5 F3:1.5 A3:.5 C4:.5 | mf D4:1 A3:.5 D3:2.5",
+    "notes": [
+     [
+      1.5,
+      1.5,
+      53,
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      60,
+      "mp"
+     ],
+     [
+      4.0,
+      1.0,
+      62,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      57,
+      "mf"
+     ],
+     [
+      5.5,
+      2.5,
+      50,
+      "mf"
+     ]
+    ],
+    "nod": "D minor, down on one with you",
+    "thinking": "",
+    "cost": 0.0831388,
+    "seconds": 3.1,
+    "tries": []
+   },
+   "piano": {
+    "play": "mf .:1.5 [F3 C4 E4]:1 [F3 C4 E4]:.5 [E3 Bb3 D4]:.5 [E3 A3 C#4]:.5 | mp [D3 A3 E4 F4]:4",
+    "notes": [
+     [
+      1.5,
+      1.0,
+      53,
+      "mf"
+     ],
+     [
+      1.5,
+      1.0,
+      60,
+      "mf"
+     ],
+     [
+      1.5,
+      1.0,
+      64,
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      53,
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      60,
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      64,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      52,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      58,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      62,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      52,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      57,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      61,
+      "mf"
+     ],
+     [
+      4.0,
+      4.0,
+      50,
+      "mp"
+     ],
+     [
+      4.0,
+      4.0,
+      57,
+      "mp"
+     ],
+     [
+      4.0,
+      4.0,
+      64,
+      "mp"
+     ],
+     [
+      4.0,
+      4.0,
+      65,
+      "mp"
+     ]
+    ],
+    "nod": "D minor, down on one, nothing after",
+    "thinking": "",
+    "cost": 0.0889526,
+    "seconds": 2.5,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf D2:1.5 D2:.5 .:1 A2:.5 C3:.5 | D2:4",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      38,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      45,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      4.0,
+      4.0,
+      38,
+      "mf"
+     ]
+    ],
+    "nod": "riff once, then low D, let it ring",
+    "thinking": "",
+    "cost": 0.0788692,
+    "seconds": 1.9,
+    "tries": []
+   },
+   "drums": {
+    "play": "mf [low shaker]:.5 shaker:.5 shaker:.5 [low slap shaker]:.5 shaker:.5 shaker:.5 [high shaker]:.5 [slap low]:.5 | [low crash]:1 .:3",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      "high",
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      "low",
+      "mf"
+     ],
+     [
+      4.0,
+      1.0,
+      "crash",
+      "mf"
+     ]
+    ],
+    "nod": "down on one, then let it ring",
+    "thinking": "",
+    "cost": 0.08573460000000001,
+    "seconds": 2.1,
+    "tries": []
+   }
+  }
+ ],
+ "after_said": {
+  "trumpet": "Better set than the first. We started in three keys again, me in C minor, clarinet in G minor, bass in D minor, but this time I'd said the bass decides, and he did, by playing the same riff until we believed him. So I took my tune up a step and played it again, and that's what made it sound like a piece instead of six people guessing.\n\nThe trombone went the other way in round two, over to the piano's C minor vamp just as the piano was leaving it. Same swap we did in the first set. It didn't hurt much, those long notes sat fine over the D.\n\nThe ending was properly together. Everybody hit D minor on beat one, drums included, one crash and then nothing. Piano found an A7 right before it, with the C sharp, which gave us a real pull home. I was sitting on an E over that, so it fit, but that was luck. The clarinet took the F and left me the D, and the piano's E in the last chord kept it from being too tidy.\n\nMy complaint is with me: I played the same shape three times, long note, short note, down. Twice is a tune, and the third time I could have left the bar to the clarinet, who was staying low and had more to say than I let in. But I did play fewer notes, which is what I said I'd do.",
+  "clarinet": "That one was a tune. Round one was the usual mess: I said G minor, trumpet and piano said C minor, bass and trombone said D minor. But enough of us had said the bass decides, and he actually decided and then didn't budge. That riff is the reason the set worked. The trumpet taking his own opening phrase and just moving it up a step to D minor was the smartest thing anybody did.\n\nI played a lot less this time and it was better for it. The long low A in round two was the right idea, though the trombone sat on a G right under it, because he'd gone over to the piano's old vamp just as the piano left it. My little climb up to the E at the end was fine, but the trombone was going through the same A and C right alongside me, and then the trumpet landed on that same E with me. By luck it sounds like we meant it.\n\nThe piano's C sharp just before the end did the real work, that's what made the last chord feel like arriving. This time the drums called beat one and everybody was there, and I got to hold the F, so I was the minor in D minor along with the piano. My only complaint is that the melody was all the trumpet's. I was so busy staying out of the way that I never really said anything back to him.",
+  "trombone": "I had the key right and then walked away from it. I said D minor in the first round, the bass was playing D minor, and then I went over to the piano's C minor at the very moment the piano and both horns came over to D. So my long G in the second round sat across the bass riff for no good reason. I'd even nodded \"bass decides\", and then I didn't listen to the bass.\n\nThe riff held the whole thing up. It hardly moved, the drums sat right in with it, and that made this more of a tune than the first set. Just before the end the piano put a C sharp in the chord while the bass and I were both on C natural, so there's a sour little pinch there. It goes by fast, and I half like it.\n\nThe last bar was good: everybody down on one, the drums with us this time, and then they left it alone. I was the only one still moving, stepping down to the low D while the rest held. I'd keep that, though just holding the top D would have done the job too.",
+  "piano": "Three keys again in the first round. I came in with a whole C minor vamp as if I'd been elected, the clarinet was in G minor, and the bass and trombone were in D. But three people had nodded \"bass decides\", so this time there was a way out, and by round two nearly all of us were on his D. The trombone had gone over to my C minor vamp just as I dropped it, which is a bit funny and partly my fault for selling it so hard.\n\nThat riff was the tune, really. He played it three times and hardly touched it, and the drums sat right under it, so the rest of us could play half as much as last time. The trumpet taking his first phrase up a step into D minor was my favourite thing in the set.\n\nMy one real mistake is right before the end. I put in an A7 with a C sharp to push us home, and the bass and trombone both had C natural on that same half beat. It's short, but it's a sour little moment, and the riff didn't need a dominant from me anyway.\n\nThe landing was good, though: everybody on one, the drummer too, one crash and then hands off. I left the E in my chord against the F so it wouldn't close too neatly, and I didn't tinkle over it this time. I liked this one better than the first set. It had less going on and more of a mood.",
+  "bass": "That one had a tune. Three people said \"bass decides\" in the first round, which is funny, because I'd already written D minor at the same moment, while the piano was down in C minor and the clarinet was in G minor. So round one is a proper pile-up, my D against the piano's low C on the very first beat. After that, all I had to do was not move. Last set I changed key just as everyone came over to me, so this time I played the same two bars again, note for note, and they came to it.\n\nThe trumpet was the smart one: took the phrase from the first round, put it up a step into D minor, and suddenly it was a melody instead of a wrong guess. The trombone went the other way and followed the piano's C minor just as the piano left it, so there's a long G over my D, but it's soft and it sounds more like a colour than a mistake.\n\nThe landing was clean. Everybody on beat one, the drums too, one hit and then out of the way. The piano slipped in an A7 right before it, while I was just going A, C on my riff, so my C rubs against the C sharp. I don't mind it, but I'd have walked into that if I'd known.\n\nIf I'm picking at it, the riff is a bit stiff, and I never varied it until the last note. Still, I'd take that over the first set, where I was wandering about.",
+  "drums": "That's more like it: we all came down on one, me included this time, and I got out of the way and let the chord ring.\n\nThe start was a mess on paper, though. Trumpet and piano said C minor, clarinet said G minor, trombone and bass said D minor, and three people nodded \"bass decides\" while the bass was already deciding. What I liked is that he then just kept the same riff, and by round two most of the band had moved to him. Trumpet took his own tune up a step to get there, which was the smartest thing anyone did all set. Trombone went the other way, over to the piano's vamp just as the piano was leaving it, but those long notes didn't hurt anything.\n\nI'd called straight eighths and hands, and it got a proper dark little groove going with that riff. I did basically play one bar five times, though. It suited the tune, but I could have dropped out for a couple of beats in the middle and nobody would have died. The piano squeezing that A chord in right before the end was the best moment, and it made the D minor feel like somewhere we'd been heading, rather than somewhere we'd ended up."
+ },
+ "heard": [
+  {
+   "trumpet": {
+    "play": "f A5:.5 .:.5 A5:.25 G5:.25 E5:.5 .:1 Bb4:1 | .:.5 A5:1.5 ff C6:.5 .:.5 pp E4:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      81,
+      "f"
+     ],
+     [
+      1.0,
+      0.25,
+      81,
+      "f"
+     ],
+     [
+      1.25,
+      0.25,
+      79,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      76,
+      "f"
+     ],
+     [
+      3.0,
+      1.0,
+      70,
+      "f"
+     ],
+     [
+      4.5,
+      1.5,
+      81,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      84,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      64,
+      "pp"
+     ]
+    ],
+    "nod": "A minor, straight, sharp. Cut me off",
+    "thinking": "",
+    "cost": 0.046887200000000004,
+    "seconds": 3.1,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "f E5:.25 F5:.25 E5:.25 B4:.25 .:.5 E5:1 G5:1.5 | .:.5 F#5:.25 E5:.25 B4:1 .:.5 Bb4:1.5",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      76,
+      "f"
+     ],
+     [
+      0.25,
+      0.25,
+      77,
+      "f"
+     ],
+     [
+      0.5,
+      0.25,
+      76,
+      "f"
+     ],
+     [
+      0.75,
+      0.25,
+      71,
+      "f"
+     ],
+     [
+      1.5,
+      1.0,
+      76,
+      "f"
+     ],
+     [
+      2.5,
+      1.5,
+      79,
+      "f"
+     ],
+     [
+      4.5,
+      0.25,
+      78,
+      "f"
+     ],
+     [
+      4.75,
+      0.25,
+      76,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      71,
+      "f"
+     ],
+     [
+      6.5,
+      1.5,
+      70,
+      "f"
+     ]
+    ],
+    "nod": "E minor, straight, sharp edges. Cut me off",
+    "thinking": "",
+    "cost": 0.0465976,
+    "seconds": 3.7,
+    "tries": []
+   },
+   "trombone": {
+    "play": "ff E2:.5 E2:.25 .:.75 G3:.5 .:.5 Bb3:1 A3:.5 | .:1.5 E4:.25 Eb4:.25 D4:.5 B2:.5 E2:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      40,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      1.5,
+      0.5,
+      55,
+      "ff"
+     ],
+     [
+      2.5,
+      1.0,
+      58,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      57,
+      "ff"
+     ],
+     [
+      5.5,
+      0.25,
+      64,
+      "ff"
+     ],
+     [
+      5.75,
+      0.25,
+      63,
+      "ff"
+     ],
+     [
+      6.0,
+      0.5,
+      62,
+      "ff"
+     ],
+     [
+      6.5,
+      0.5,
+      47,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      40,
+      "ff"
+     ]
+    ],
+    "nod": "E minor, straight and rude, cut me off",
+    "thinking": "",
+    "cost": 0.0465436,
+    "seconds": 3.5,
+    "tries": []
+   },
+   "piano": {
+    "play": "f [C2 C3]:.5 .:.5 [Gb4 B4 Eb5]:.25 [G4 C5 E5]:.75 .:1 [C2 C3]:.5 [Eb2 Eb3]:.5 | .:.5 [Gb4 B4 Eb5]:.5 [G4 C5 E5]:1 ff [Db2 Ab2]:1.5 C6:.25 B5:.25",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      36,
+      "f"
+     ],
+     [
+      0.0,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      1.0,
+      0.25,
+      66,
+      "f"
+     ],
+     [
+      1.0,
+      0.25,
+      71,
+      "f"
+     ],
+     [
+      1.0,
+      0.25,
+      75,
+      "f"
+     ],
+     [
+      1.25,
+      0.75,
+      67,
+      "f"
+     ],
+     [
+      1.25,
+      0.75,
+      72,
+      "f"
+     ],
+     [
+      1.25,
+      0.75,
+      76,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      36,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      39,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      51,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      66,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      71,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      67,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      72,
+      "f"
+     ],
+     [
+      5.0,
+      1.0,
+      76,
+      "f"
+     ],
+     [
+      6.0,
+      1.5,
+      37,
+      "ff"
+     ],
+     [
+      6.0,
+      1.5,
+      44,
+      "ff"
+     ],
+     [
+      7.5,
+      0.25,
+      84,
+      "ff"
+     ],
+     [
+      7.75,
+      0.25,
+      83,
+      "ff"
+     ]
+    ],
+    "nod": "C, straight, mean. Cut me off",
+    "thinking": "",
+    "cost": 0.0520178,
+    "seconds": 3.5,
+    "tries": []
+   },
+   "bass": {
+    "play": "f E1:.5 .:1 E2:.25 D2:.25 .:.5 Bb1:1 A1:.5 | .:1.5 ff G3:.25 F#3:.25 E3:.5 .:.5 f E1:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      28,
+      "f"
+     ],
+     [
+      1.5,
+      0.25,
+      40,
+      "f"
+     ],
+     [
+      1.75,
+      0.25,
+      38,
+      "f"
+     ],
+     [
+      2.5,
+      1.0,
+      34,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      33,
+      "f"
+     ],
+     [
+      5.5,
+      0.25,
+      55,
+      "ff"
+     ],
+     [
+      5.75,
+      0.25,
+      54,
+      "ff"
+     ],
+     [
+      6.0,
+      0.5,
+      52,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      28,
+      "f"
+     ]
+    ],
+    "nod": "E, dark, no walking. Cut me off",
+    "thinking": "",
+    "cost": 0.0453504,
+    "seconds": 3.5,
+    "tries": []
+   },
+   "drums": {
+    "play": "f [low crash]:.5 .:1 slap:.25 slap:.25 low:.5 high:.5 .:.5 low:.5 | .:1.5 [low slap]:.5 high:.25 high:.25 low:.5 .:.5 [slap crash]:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      0.0,
+      0.5,
+      "crash",
+      "f"
+     ],
+     [
+      1.5,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      1.75,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      "high",
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      6.0,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      6.25,
+      0.25,
+      "high",
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      7.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      7.5,
+      0.5,
+      "crash",
+      "f"
+     ]
+    ],
+    "nod": "no swing, straight and jagged, cut me off",
+    "thinking": "",
+    "cost": 0.0475594,
+    "seconds": 4.0,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "ff Bb4:.25 B4:.25 .:.5 Bb4:.25 B4:.25 .:1 E5:.25 E5:.25 E5:.25 .:.75 | pp F4:2.5 ff B5:.25 Bb5:.25 E5:.5 .:.5",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      71,
+      "ff"
+     ],
+     [
+      1.0,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      1.25,
+      0.25,
+      71,
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      3.0,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      4.0,
+      2.5,
+      65,
+      "pp"
+     ],
+     [
+      6.5,
+      0.25,
+      83,
+      "ff"
+     ],
+     [
+      6.75,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      7.0,
+      0.5,
+      76,
+      "ff"
+     ]
+    ],
+    "nod": "E. I'll go quiet, somebody trample it",
+    "thinking": "",
+    "cost": 0.0641826,
+    "seconds": 5.9,
+    "tries": [
+     [
+      "play: ff Bb4:.25 B4:.25 .:.5 Bb4:.25 B4:.25 .:1 E5:.25 E5:.25 E5:.25 .:1 | pp F4:2.5 ff B5:.25 Bb5:.25 E5:.5 .:.5\nnod: E. I'll go quiet, somebody trample it",
+      "bar 1 has 4.25 beats and not 4"
+     ]
+    ]
+   },
+   "clarinet": {
+    "play": "pp Bb4:3 ff E6:.25 F6:.25 E6:.25 Bb5:.25 | .:1 pp Bb4:2 ff G5:.25 E5:.25 .:.5",
+    "notes": [
+     [
+      0.0,
+      3.0,
+      70,
+      "pp"
+     ],
+     [
+      3.0,
+      0.25,
+      88,
+      "ff"
+     ],
+     [
+      3.25,
+      0.25,
+      89,
+      "ff"
+     ],
+     [
+      3.5,
+      0.25,
+      88,
+      "ff"
+     ],
+     [
+      3.75,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      5.0,
+      2.0,
+      70,
+      "pp"
+     ],
+     [
+      7.0,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      7.25,
+      0.25,
+      76,
+      "ff"
+     ]
+    ],
+    "nod": "I sit on B flat, you break it",
+    "thinking": "",
+    "cost": 0.057561,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "trombone": {
+    "play": "p Bb2:2 mf Bb2:1 ff B2:.5 .:.5 | .:2 ff F4:.25 E4:.25 .:.5 pp E2:1",
+    "notes": [
+     [
+      0.0,
+      2.0,
+      46,
+      "p"
+     ],
+     [
+      2.0,
+      1.0,
+      46,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      47,
+      "ff"
+     ],
+     [
+      6.0,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      6.25,
+      0.25,
+      64,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      40,
+      "pp"
+     ]
+    ],
+    "nod": "E stays. I'm the long ugly note",
+    "thinking": "",
+    "cost": 0.057328,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "piano": {
+    "play": "ff [E2 B2]:.5 [F4 Bb4 E5]:.25 .:.25 [F4 Bb4 E5]:.5 .:.5 [F4 Bb4 E5]:.75 [G4 C5 F#5]:.75 [E2 Bb2]:.5 | .:2 pp [G5 B5 D#6]:1.5 ff [F2 C3]:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      40,
+      "ff"
+     ],
+     [
+      0.0,
+      0.5,
+      47,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      65,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      76,
+      "ff"
+     ],
+     [
+      2.0,
+      0.75,
+      65,
+      "ff"
+     ],
+     [
+      2.0,
+      0.75,
+      70,
+      "ff"
+     ],
+     [
+      2.0,
+      0.75,
+      76,
+      "ff"
+     ],
+     [
+      2.75,
+      0.75,
+      67,
+      "ff"
+     ],
+     [
+      2.75,
+      0.75,
+      72,
+      "ff"
+     ],
+     [
+      2.75,
+      0.75,
+      78,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      40,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      46,
+      "ff"
+     ],
+     [
+      6.0,
+      1.5,
+      79,
+      "pp"
+     ],
+     [
+      6.0,
+      1.5,
+      83,
+      "pp"
+     ],
+     [
+      6.0,
+      1.5,
+      87,
+      "pp"
+     ],
+     [
+      7.5,
+      0.5,
+      41,
+      "ff"
+     ],
+     [
+      7.5,
+      0.5,
+      48,
+      "ff"
+     ]
+    ],
+    "nod": "E. Hole in bar two, somebody wreck it",
+    "thinking": "",
+    "cost": 0.06748040000000001,
+    "seconds": 5.3,
+    "tries": []
+   },
+   "bass": {
+    "play": "ff E1:.25 E1:.25 G1:.25 E1:.25 Bb1:.5 .:.5 E1:.25 E1:.25 G1:.25 E1:.25 C2:.5 B1:.5 | E1:.25 E1:.25 G1:.25 .:2.25 pp Bb2:1",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      31,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      34,
+      "ff"
+     ],
+     [
+      2.0,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      2.25,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      31,
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      36,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      35,
+      "ff"
+     ],
+     [
+      4.0,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      4.25,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      4.5,
+      0.25,
+      31,
+      "ff"
+     ],
+     [
+      7.0,
+      1.0,
+      46,
+      "pp"
+     ]
+    ],
+    "nod": "E riff, then I drop the floor",
+    "thinking": "",
+    "cost": 0.056536199999999995,
+    "seconds": 2.5,
+    "tries": []
+   },
+   "drums": {
+    "play": "ff [low crash]:.5 .:.5 pp shaker:.25 shaker:.25 shaker:.25 shaker:.25 shaker:.25 shaker:.25 shaker:.25 shaker:.25 .:.5 ff slap:.5 | .:1 pp hat:.25 hat:.25 hat:.25 hat:.25 .:.75 ff low:.25 [low high]:.5 .:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      0.0,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      1.0,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      1.25,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      1.5,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      1.75,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      2.0,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      2.25,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      2.5,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      2.75,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      3.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      5.0,
+      0.25,
+      "hat",
+      "pp"
+     ],
+     [
+      5.25,
+      0.25,
+      "hat",
+      "pp"
+     ],
+     [
+      5.5,
+      0.25,
+      "hat",
+      "pp"
+     ],
+     [
+      5.75,
+      0.25,
+      "hat",
+      "pp"
+     ],
+     [
+      6.75,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      7.0,
+      0.5,
+      "low",
+      "ff"
+     ],
+     [
+      7.0,
+      0.5,
+      "high",
+      "ff"
+     ]
+    ],
+    "nod": "floor drops out, somebody be alone in it",
+    "thinking": "",
+    "cost": 0.0637298,
+    "seconds": 4.2,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "pp B4:2.5 mf D5:.5 C#5:.5 G4:.5 | ff Bb4:.25 B4:.25 .:1.5 pp Bb4:2",
+    "notes": [
+     [
+      0.0,
+      2.5,
+      71,
+      "pp"
+     ],
+     [
+      2.5,
+      0.5,
+      74,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      73,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      4.0,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      4.25,
+      0.25,
+      71,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      70,
+      "pp"
+     ]
+    ],
+    "nod": "No landing. I hang on the wrong note",
+    "thinking": "",
+    "cost": 0.076311,
+    "seconds": 2.7,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "ff E4:.25 E4:.25 G4:.25 E4:.25 Bb4:.5 .:.5 E5:.25 F5:.25 G5:.25 Bb5:.25 E6:1 | .:1.5 ff F6:.25 E6:.25 pp Bb4:2",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      64,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      64,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      67,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      64,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      2.0,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      2.25,
+      0.25,
+      77,
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      82,
+      "ff"
+     ],
+     [
+      3.0,
+      1.0,
+      88,
+      "ff"
+     ],
+     [
+      5.5,
+      0.25,
+      89,
+      "ff"
+     ],
+     [
+      5.75,
+      0.25,
+      88,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      70,
+      "pp"
+     ]
+    ],
+    "nod": "your riff, bass. I won't resolve it",
+    "thinking": "",
+    "cost": 0.069757,
+    "seconds": 2.8,
+    "tries": []
+   },
+   "trombone": {
+    "play": "ff E2:.25 E2:.25 G2:.25 E2:.25 Bb2:.5 .:1.5 F4:.25 E4:.25 Bb3:.5 | ff E2:.5 .:1.5 pp Bb2:2",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      43,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      46,
+      "ff"
+     ],
+     [
+      3.0,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      3.25,
+      0.25,
+      64,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      58,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      40,
+      "ff"
+     ],
+     [
+      6.0,
+      2.0,
+      46,
+      "pp"
+     ]
+    ],
+    "nod": "slam beat one, then I don't resolve",
+    "thinking": "",
+    "cost": 0.0688262,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "piano": {
+    "play": "ff [E2 G2]:.25 [E2 G2]:.25 [G2 Bb2]:.25 [E2 G2]:.25 .:.5 [F4 Bb4 E5]:.25 [F4 Bb4 E5]:.25 .:1 [Bb4 E5 A5]:.25 [A4 D#5 G#5]:.25 [G4 D5 G5]:.25 [F#4 C5 F5]:.25 | [E2 B2 F4 Bb4]:.5 .:1.5 pp B5:.5 Bb5:1 .:.5",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      0.0,
+      0.25,
+      43,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      43,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      43,
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      46,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      40,
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      43,
+      "ff"
+     ],
+     [
+      1.5,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      1.5,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      1.5,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      1.75,
+      0.25,
+      65,
+      "ff"
+     ],
+     [
+      1.75,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      1.75,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      3.0,
+      0.25,
+      70,
+      "ff"
+     ],
+     [
+      3.0,
+      0.25,
+      76,
+      "ff"
+     ],
+     [
+      3.0,
+      0.25,
+      81,
+      "ff"
+     ],
+     [
+      3.25,
+      0.25,
+      69,
+      "ff"
+     ],
+     [
+      3.25,
+      0.25,
+      75,
+      "ff"
+     ],
+     [
+      3.25,
+      0.25,
+      80,
+      "ff"
+     ],
+     [
+      3.5,
+      0.25,
+      67,
+      "ff"
+     ],
+     [
+      3.5,
+      0.25,
+      74,
+      "ff"
+     ],
+     [
+      3.5,
+      0.25,
+      79,
+      "ff"
+     ],
+     [
+      3.75,
+      0.25,
+      66,
+      "ff"
+     ],
+     [
+      3.75,
+      0.25,
+      72,
+      "ff"
+     ],
+     [
+      3.75,
+      0.25,
+      77,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      40,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      47,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      65,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      70,
+      "ff"
+     ],
+     [
+      6.0,
+      0.5,
+      83,
+      "pp"
+     ],
+     [
+      6.5,
+      1.0,
+      82,
+      "pp"
+     ]
+    ],
+    "nod": "No landing. I'll leave the door open",
+    "thinking": "",
+    "cost": 0.09182820000000001,
+    "seconds": 6.7,
+    "tries": [
+     [
+      "play: ff [E2 G2]:.25 [E2 G2]:.25 [G2 Bb2]:.25 [E2 G2]:.25 .:.5 [F4 Bb4 E5]:.25 [F4 Bb4 E5]:.25 .:1 [Bb4 E5 A5]:.25 [A4 D#5 G#5]:.25 [G4 D5 G5]:.25 [F#4 C5 F5]:.25 .:.5 | [E2 B2 F4 Bb4]:.5 .:1.5 pp B5:.5 Bb5:1 .:.5\nnod: No landing. I'll leave the door open",
+      "bar 1 has 4.5 beats and not 4"
+     ]
+    ]
+   },
+   "bass": {
+    "play": "pp Bb1:2.5 ff E1:.25 E1:.25 G1:.25 E1:.25 Bb1:.5 | .:1 E1:.25 E1:.25 G1:.25 .:.75 p Bb1:1 pp E1:.5",
+    "notes": [
+     [
+      0.0,
+      2.5,
+      34,
+      "pp"
+     ],
+     [
+      2.5,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      3.0,
+      0.25,
+      31,
+      "ff"
+     ],
+     [
+      3.25,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      34,
+      "ff"
+     ],
+     [
+      5.0,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      5.25,
+      0.25,
+      28,
+      "ff"
+     ],
+     [
+      5.5,
+      0.25,
+      31,
+      "ff"
+     ],
+     [
+      6.5,
+      1.0,
+      34,
+      "p"
+     ],
+     [
+      7.5,
+      0.5,
+      28,
+      "pp"
+     ]
+    ],
+    "nod": "no big ending, I stop mid-sentence",
+    "thinking": "",
+    "cost": 0.06857619999999999,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "drums": {
+    "play": "ff low:.25 low:.25 [low high]:.25 low:.25 [slap crash]:.5 .:.5 low:.25 low:.25 [low high]:.25 low:.25 slap:.5 slap:.5 | low:.25 low:.25 [low slap crash]:.25 .:2.25 pp shaker:.25 shaker:.25 shaker:.25 shaker:.25",
+    "notes": [
+     [
+      0.0,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      0.25,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      0.5,
+      0.25,
+      "high",
+      "ff"
+     ],
+     [
+      0.75,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      "crash",
+      "ff"
+     ],
+     [
+      2.0,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      2.25,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      2.5,
+      0.25,
+      "high",
+      "ff"
+     ],
+     [
+      2.75,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      "slap",
+      "ff"
+     ],
+     [
+      4.0,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      4.25,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      4.5,
+      0.25,
+      "low",
+      "ff"
+     ],
+     [
+      4.5,
+      0.25,
+      "slap",
+      "ff"
+     ],
+     [
+      4.5,
+      0.25,
+      "crash",
+      "ff"
+     ],
+     [
+      7.0,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      7.25,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      7.5,
+      0.25,
+      "shaker",
+      "pp"
+     ],
+     [
+      7.75,
+      0.25,
+      "shaker",
+      "pp"
+     ]
+    ],
+    "nod": "bass, your riff, then off the cliff",
+    "thinking": "",
+    "cost": 0.0817432,
+    "seconds": 4.8,
+    "tries": []
+   }
+  }
+ ],
+ "after_heard": {
+  "trumpet": "That one had teeth. The funny part is that the first round was the same as the first set turned inside out: then everybody said \"leaving you room\", this time everybody said \"cut me off\". You can't really cut anyone off when we all write at once, so what we got was collisions. Some of those were great, like the clarinet sitting on that quiet B flat while the rest of us hacked at it.\n\nI called A minor and nobody else did, so that lasted two bars. The bass's E riff was the real tune. In the last round the clarinet, trombone and piano all grabbed it, just as the bass let go of it to hold a low B flat under my long B. I liked that swap a lot.\n\nThen I announced I'd hang on the wrong note, very pleased with myself, and the clarinet and trombone came in on the same B flat, on the same beat, just as quiet. The bass got there half a beat later, and the piano slid down onto it from B. So much for no landing: we landed together again, just on the wrong note. It's a better ending than the first set's, with the bass dropping to that low E underneath and the shaker still going.\n\nDid we leave the loop? Partly. We got out of the polite one and straight into another, E against B flat, and nobody left that. My D, C sharp, G was the closest I came to a way out, and I dropped it after three notes. I should have kept going.",
+  "clarinet": "Now that one had teeth. All six of us came in straight and mean without a word beforehand, and the E against B flat was there from the first two bars, so by round two we had an actual tune: that E-E-G-E riff and a bad note to lean on.\n\nThe last round was the best of it. I took the bass's riff at the same moment the trombone did and the piano and drums hit it too, while the bass, whose riff it was, had gone off to sit quietly on B flat. Then it came back with the riff after we'd dropped it. Nobody could have planned that. And the trumpet, the trombone and I all went soft on B flat for the last two beats, with the bass joining a beat later, so the thing just hangs there. I'd said I wouldn't resolve it, but I expected to be the only one.\n\nWhat I'd complain about: everybody asked to be cut off, and that's a bit of a cheat. When all six are leaving holes and shouting in the same style, it's still agreeing, just louder. My round two was meant to be a long quiet note that somebody tramples, and then I trampled it myself with that run up top. And the listener could fairly say we found another loop. It was a better loop, though.",
+  "trombone": "That one had teeth. Five of us said \"cut me off\" in the first round, me included, which is a funny thing to order from people who all write at the same moment, and mostly we just had six people being jagged at once. But E against B flat came out of it, and that was worth having.\n\nThe best moment was an accident: in the last round the clarinet, the piano and I all stole the bass's riff on the same beat, with the drums right under us, while the bass had gone off to hold a quiet B flat. Then the end, where the trumpet, clarinet, bass and I all dropped to B flat at once and the piano rubbed a B against it. I'd said I wouldn't resolve, and then the bass put a tiny low E underneath, which I liked better than my plan.\n\nMy long ugly note in the middle round was less use. The clarinet had the same idea on the same pitch, and with the bass and piano hammering I doubt mine counted for much. And whoever said we never left the loop has half a point still: we found E and B flat and didn't let go. This time I think it was the tune, though.",
+  "piano": "That one had teeth. I came in on C with everybody else around E or A, and my big D flat thump had nothing to do with anyone, but it was a better mess than the polite one in the first set. Everybody kept asking to be cut off, though, and when six people ask for that, it's just another way of agreeing.\n\nThe best thing was the last round. Clarinet, trombone and I all stole the bass riff at the same moment, drums hammered the same rhythm, and bass had already walked out and was holding a quiet B flat underneath. Then bass took the riff back just before I came sliding down in those parallel chords, and played it again alone in the hole in the last bar. That was the real interruption of the night.\n\nAnd so much for my \"no landing\". Trumpet, clarinet and trombone all went soft on B flat together, and I put a B on top and slid down into it with them. We landed, just on the wrong note, with bass putting a tiny low E under it at the end. I liked that a lot more than the F chord.\n\nWhoever said we never leave the loop still has half a point: once that riff turned up, we held on to it for dear life. I also counted four and a half beats in my last bar and had to hand it in again, so much for straight and mean.",
+  "bass": "That one had teeth. I came in on E, the trumpet thought A minor, the piano thought C, and it hardly mattered, because everybody was hitting things and stopping. Though when all six say \"cut me off\" in the same breath, nobody's really cutting anybody off, we're just agreeing to be rude.\n\nThe second round was the best of it. I hammered that low E, G, B flat riff and dropped out, and everybody else left a hole in the same bar, with the clarinet sitting on a quiet B flat through it. Then the last round was funny: the trombone, clarinet, piano and drums all picked up my riff on the downbeat, and I'd just left it to play a long soft B flat nobody will have heard under that racket. I came in with the riff two and a half beats later, like an echo of my own tune. I do that, I did it in the first set too: I move off just as the others arrive.\n\nThe ending I liked. Trumpet, clarinet and trombone all sank onto a quiet B flat for the last two beats, and I was on it with them until I dropped to the low E right at the end, so it stops on that sour interval instead of resolving. I'd announced I would stop mid-sentence and then more or less finished the sentence, so take that nod with some salt. As for whoever said we never left the loop: we left that one, but by the end we'd built ourselves another out of my riff. I'd still take this set over the first.",
+  "drums": "That one had teeth. Six people all said \"cut me off\" at once in the first round, so for two bars it was mostly everybody shouting through everybody else, but at least nobody was holding the door open any more. By round two we had E, that B flat grinding against it, and the bass riff, which was the best thing anyone brought all night.\n\nThe funny bit is the last round. I told the bass we'd do his riff, and clarinet, trombone, piano and I all jumped on it together, straight off the top, and the bass wasn't there. He'd gone off to hold a quiet B flat and only came in with his own riff after we'd finished the first go. It sounds like he's answering us, and it's better than if he'd been on it. Then the horns all sank onto that soft B flat in the last half bar without anyone calling it, and I had a bit of shaker running out underneath. No big landing, and I didn't crash over anyone's last chord this time.\n\nMy gripe with myself is round two: I asked for somebody to be alone in the hole, then kept ticking away in it with shaker and hat. And whoever said we never left the loop was right about the first set. I don't think they can say it about this one."
+ },
+ "barge": [
+  {
+   "trumpet": {
+    "play": "f C5:.5 C5:.5 .:1 Eb5:.5 C5:.5 .:1 | Bb4:.5 G4:.5 .:3",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      4.5,
+      0.5,
+      67,
+      "f"
+     ]
+    ],
+    "nod": "C minor, straight eighths, short riff, answer it",
+    "thinking": "",
+    "cost": 0.0456816,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "p G3:3 Bb3:1 | A3:1.5 D3:2.5",
+    "notes": [
+     [
+      0.0,
+      3.0,
+      55,
+      "p"
+     ],
+     [
+      3.0,
+      1.0,
+      58,
+      "p"
+     ],
+     [
+      4.0,
+      1.5,
+      57,
+      "p"
+     ],
+     [
+      5.5,
+      2.5,
+      50,
+      "p"
+     ]
+    ],
+    "nod": "G minor, slow and dark, straight eighths",
+    "thinking": "",
+    "cost": 0.044332,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "trombone": {
+    "play": "f C3:.5 C3:.5 Eb3:.5 F3:1 G3:.5 Bb3:.5 G3:.5 | C4:1.5 Bb3:.5 G3:.5 F3:.5 C3:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      51,
+      "f"
+     ],
+     [
+      1.5,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      4.0,
+      1.5,
+      60,
+      "f"
+     ],
+     [
+      5.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      6.0,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      48,
+      "f"
+     ]
+    ],
+    "nod": "C minor, straight eighths, this riff, take it",
+    "thinking": "",
+    "cost": 0.0465596,
+    "seconds": 3.1,
+    "tries": []
+   },
+   "piano": {
+    "play": "mp [C3 G3 Bb3 Eb4]:3 .:1 | .:1.5 [C3 A3 Eb4]:.5 .:1 G4:.5 Eb4:.5",
+    "notes": [
+     [
+      0.0,
+      3.0,
+      48,
+      "mp"
+     ],
+     [
+      0.0,
+      3.0,
+      55,
+      "mp"
+     ],
+     [
+      0.0,
+      3.0,
+      58,
+      "mp"
+     ],
+     [
+      0.0,
+      3.0,
+      63,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      48,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      63,
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      67,
+      "mp"
+     ],
+     [
+      7.5,
+      0.5,
+      63,
+      "mp"
+     ]
+    ],
+    "nod": "C minor, darker, straight eighths, I'll keep vamping",
+    "thinking": "",
+    "cost": 0.0489122,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf G1:1.5 D2:.5 .:1 F2:.5 G2:.5 | .:1 Bb2:.5 G2:.5 F2:.5 D2:1.5",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      31,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      38,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      41,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      43,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      46,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      43,
+      "mf"
+     ],
+     [
+      6.0,
+      0.5,
+      41,
+      "mf"
+     ],
+     [
+      6.5,
+      1.5,
+      38,
+      "mf"
+     ]
+    ],
+    "nod": "G minor, straight eighths, I'll keep this riff",
+    "thinking": "",
+    "cost": 0.0440248,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "drums": {
+    "play": "mp [low shaker]:.5 shaker:.5 shaker:.5 [low shaker]:.5 shaker:.5 shaker:.5 [high shaker]:.5 shaker:.5 | [low shaker]:.5 shaker:.5 shaker:.5 [low shaker]:.5 shaker:.5 shaker:.5 [slap shaker]:.5 high:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      0.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      0.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      1.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      2.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "high",
+      "mp"
+     ],
+     [
+      3.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      3.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      4.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      4.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "low",
+      "mp"
+     ],
+     [
+      5.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      6.5,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      "slap",
+      "mp"
+     ],
+     [
+      7.0,
+      0.5,
+      "shaker",
+      "mp"
+     ],
+     [
+      7.5,
+      0.5,
+      "high",
+      "mp"
+     ]
+    ],
+    "nod": "straight eighths now, low and warm, no swing",
+    "thinking": "",
+    "cost": 0.045793799999999996,
+    "seconds": 3.9,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "f C5:.5 C5:.5 .:1 Eb5:.5 F5:.5 .:1 | mf G5:2.5 F5:.5 Eb5:.5 C5:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      4.0,
+      2.5,
+      79,
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      77,
+      "mf"
+     ],
+     [
+      7.0,
+      0.5,
+      75,
+      "mf"
+     ],
+     [
+      7.5,
+      0.5,
+      72,
+      "mf"
+     ]
+    ],
+    "nod": "C minor, bass come along, riff stays",
+    "thinking": "",
+    "cost": 0.0548188,
+    "seconds": 2.4,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "mf .:1 G4:.5 Eb4:.5 .:1 G4:.5 F4:.5 | .:1 Eb4:.5 F4:.5 G4:.5 Eb4:.5 C4:1",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      65,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      65,
+      "mf"
+     ],
+     [
+      6.0,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      7.0,
+      1.0,
+      60,
+      "mf"
+     ]
+    ],
+    "nod": "C minor, yours, I'm in the gaps",
+    "thinking": "",
+    "cost": 0.0535544,
+    "seconds": 2.2,
+    "tries": []
+   },
+   "trombone": {
+    "play": "f C3:.5 C3:.5 Eb3:.5 F3:1 G3:.5 Bb3:.5 G3:.5 | C4:1 .:1.5 Bb2:.5 C3:1",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      51,
+      "f"
+     ],
+     [
+      1.5,
+      1.0,
+      53,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      60,
+      "f"
+     ],
+     [
+      6.5,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      7.0,
+      1.0,
+      48,
+      "f"
+     ]
+    ],
+    "nod": "C minor, same riff, trumpet fill my hole",
+    "thinking": "",
+    "cost": 0.0564574,
+    "seconds": 2.4,
+    "tries": []
+   },
+   "piano": {
+    "play": "mf [C3 G3 Bb3 Eb4]:1.5 [C3 G3 Bb3 Eb4]:.5 .:2 | .:1.5 [C3 A3 Eb4]:.5 .:1 G4:.5 Eb4:.5",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      48,
+      "mf"
+     ],
+     [
+      0.0,
+      1.5,
+      55,
+      "mf"
+     ],
+     [
+      0.0,
+      1.5,
+      58,
+      "mf"
+     ],
+     [
+      0.0,
+      1.5,
+      63,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      55,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      57,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      63,
+      "mf"
+     ],
+     [
+      7.0,
+      0.5,
+      67,
+      "mf"
+     ],
+     [
+      7.5,
+      0.5,
+      63,
+      "mf"
+     ]
+    ],
+    "nod": "C minor, same vamp, bass come to C",
+    "thinking": "",
+    "cost": 0.0584498,
+    "seconds": 2.9,
+    "tries": []
+   },
+   "bass": {
+    "play": "mf C2:1.5 G2:.5 .:1 Bb2:.5 C3:.5 | .:1 Eb3:.5 C3:.5 Bb2:.5 G2:1.5",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      36,
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      43,
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      46,
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      51,
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      48,
+      "mf"
+     ],
+     [
+      6.0,
+      0.5,
+      46,
+      "mf"
+     ],
+     [
+      6.5,
+      1.5,
+      43,
+      "mf"
+     ]
+    ],
+    "nod": "same riff, now C minor, and staying there",
+    "thinking": "",
+    "cost": 0.053829600000000005,
+    "seconds": 2.6,
+    "tries": []
+   },
+   "drums": {
+    "play": "mf [low hat]:.5 [low hat]:.5 [slap hat]:.5 [low hat]:.5 hat:.5 low:.5 [slap hat]:.5 hat:.5 | [low hat]:.5 hat:.5 [slap hat]:.5 [low hat]:.5 hat:.5 low:.5 slap:.5 [slap high]:.5",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      0.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      0.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      0.5,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      1.0,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      1.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      1.5,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      2.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      2.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      3.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      3.5,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      4.0,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      4.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      4.5,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      5.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      5.5,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      6.0,
+      0.5,
+      "hat",
+      "mf"
+     ],
+     [
+      6.5,
+      0.5,
+      "low",
+      "mf"
+     ],
+     [
+      7.0,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      7.5,
+      0.5,
+      "slap",
+      "mf"
+     ],
+     [
+      7.5,
+      0.5,
+      "high",
+      "mf"
+     ]
+    ],
+    "nod": "C minor riff, backbeat under it. Last downbeat together",
+    "thinking": "",
+    "cost": 0.057119199999999995,
+    "seconds": 2.6,
+    "tries": []
+   }
+  },
+  {
+   "trumpet": {
+    "play": "f C5:.5 C5:.5 .:1 Eb5:.5 F5:.5 G5:.5 Bb5:.5 | ff C6:1 .:3",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      75,
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      77,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      79,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      82,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      84,
+      "ff"
+     ]
+    ],
+    "nod": "Riff once, hit the last downbeat, stop dead",
+    "thinking": "",
+    "cost": 0.064307,
+    "seconds": 2.3,
+    "tries": []
+   },
+   "clarinet": {
+    "play": "f .:1 G4:.5 Eb4:.5 .:1 G4:.5 Bb4:.5 | C5:.5 .:.5 mf Eb4:3",
+    "notes": [
+     [
+      1.0,
+      0.5,
+      67,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      67,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      70,
+      "f"
+     ],
+     [
+      4.0,
+      0.5,
+      72,
+      "f"
+     ],
+     [
+      5.0,
+      3.0,
+      63,
+      "mf"
+     ]
+    ],
+    "nod": "hit the one, then let it ring",
+    "thinking": "",
+    "cost": 0.0638996,
+    "seconds": 3.0,
+    "tries": []
+   },
+   "trombone": {
+    "play": "ff C3:.5 C3:.5 Eb3:.5 F3:1 G3:.5 Bb3:.5 B3:.5 | C4:.5 .:.5 C3:3",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      48,
+      "ff"
+     ],
+     [
+      0.5,
+      0.5,
+      48,
+      "ff"
+     ],
+     [
+      1.0,
+      0.5,
+      51,
+      "ff"
+     ],
+     [
+      1.5,
+      1.0,
+      53,
+      "ff"
+     ],
+     [
+      2.5,
+      0.5,
+      55,
+      "ff"
+     ],
+     [
+      3.0,
+      0.5,
+      58,
+      "ff"
+     ],
+     [
+      3.5,
+      0.5,
+      59,
+      "ff"
+     ],
+     [
+      4.0,
+      0.5,
+      60,
+      "ff"
+     ],
+     [
+      5.0,
+      3.0,
+      48,
+      "ff"
+     ]
+    ],
+    "nod": "riff once more, hit C on bar two",
+    "thinking": "",
+    "cost": 0.0664824,
+    "seconds": 2.5,
+    "tries": []
+   },
+   "piano": {
+    "play": "f [C3 G3 Bb3 Eb4]:1.5 [C3 G3 Bb3 Eb4]:.5 .:1 [F3 A3 Eb4]:.5 [G3 Bb3 F4]:.5 | [C3 G3 Bb3 Eb4]:1 .:3",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      48,
+      "f"
+     ],
+     [
+      0.0,
+      1.5,
+      55,
+      "f"
+     ],
+     [
+      0.0,
+      1.5,
+      58,
+      "f"
+     ],
+     [
+      0.0,
+      1.5,
+      63,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      48,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      53,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      57,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      63,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      55,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      58,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      65,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      48,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      55,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      58,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      63,
+      "f"
+     ]
+    ],
+    "nod": "riff once more, hit the one, stop dead",
+    "thinking": "",
+    "cost": 0.0694902,
+    "seconds": 2.4,
+    "tries": []
+   },
+   "bass": {
+    "play": "f C2:1.5 G2:.5 .:1 Bb2:.5 B2:.5 | C2:1 .:3",
+    "notes": [
+     [
+      0.0,
+      1.5,
+      36,
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      43,
+      "f"
+     ],
+     [
+      3.0,
+      0.5,
+      46,
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      47,
+      "f"
+     ],
+     [
+      4.0,
+      1.0,
+      36,
+      "f"
+     ]
+    ],
+    "nod": "one hit on the last downbeat, then out",
+    "thinking": "",
+    "cost": 0.0631588,
+    "seconds": 2.3,
+    "tries": []
+   },
+   "drums": {
+    "play": "f [low hat]:.5 [low hat]:.5 [slap hat]:.5 [low hat]:.5 hat:.5 low:.5 slap:.25 slap:.25 [slap high]:.5 | [low crash]:4",
+    "notes": [
+     [
+      0.0,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      0.0,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      0.5,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      1.0,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      1.5,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      2.0,
+      0.5,
+      "hat",
+      "f"
+     ],
+     [
+      2.5,
+      0.5,
+      "low",
+      "f"
+     ],
+     [
+      3.0,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      3.25,
+      0.25,
+      "slap",
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      "slap",
+      "f"
+     ],
+     [
+      3.5,
+      0.5,
+      "high",
+      "f"
+     ],
+     [
+      4.0,
+      4.0,
+      "low",
+      "f"
+     ],
+     [
+      4.0,
+      4.0,
+      "crash",
+      "f"
+     ]
+    ],
+    "nod": "landing on the last bar's one",
+    "thinking": "",
+    "cost": 0.0672982,
+    "seconds": 2.3,
+    "tries": []
+   }
+  }
+ ],
+ "after_barge": {
+  "trumpet": "That one was a band. The luck was in the first bar: the trombone and I both came in on two short C's without knowing it, so there was a riff before anyone had agreed to one. Clarinet and bass were off in G minor, but the bass moved its whole line up to C the next round and kept the shape, which was the smartest move of the set. And the clarinet said it would play in the gaps and then really did it, in the exact beats I'd left empty.\n\nThe ending beat the first set's. I climbed to the top C while the trombone and bass both pushed through a B natural into theirs, and everybody hit the downbeat. I'd nodded \"stop dead\", but they couldn't see that until it was too late, so piano, bass and I stopped while the clarinet and trombone came back in with a long E flat and C under the crash. That's better than what I asked for. My hard stop on its own would have been a bit of a cliché.\n\nMy complaint is with my own second round: the long G was fine, but then I walked straight down the scale because I couldn't think of anything. And we stuck to the riff so faithfully that nobody ever really messed with it. One more round and somebody should have broken it.",
+  "clarinet": "Much better set. Trumpet and trombone walked in with practically the same riff in C minor, and after that there was a tune. I'd started off somewhere else entirely, whispering a slow G minor thing underneath all that, and nobody needed it. The bass was in G minor too, and we both came over in round two, which is when it locked.\n\nI liked my job after that: two notes in the trumpet's holes, call and answer. I kept it almost the same in the last round, so it finally sounded like a part instead of a comment. The trombone never budged from that riff, and that's what held the tune up.\n\nThe ending was nearly perfect. The trumpet ran up to the high C, the trombone and bass both slid through B natural, and everyone hit the one. Then most of the band stopped dead, while the trombone and I came back in on beat two with a low C and an E flat. Neither of us knew the other would do it. It left a bare little C minor hanging under the crash, and I think it works, though a clean stop would have hit harder. If we'd had a fourth round, I'd have wanted somebody to break the riff, because by then we were all pretty comfortable.",
+  "trombone": "That one had a tune. I came in loud with a riff in C minor and the trumpet happened to start on the same two Cs, which was pure luck. The clarinet and bass were off in G minor, slow and dark, and I more or less flattened them. The bass brought its line over to C the next round, and the clarinet went from long low notes to jabbing in the gaps, which did more for the riff than anything I added to it.\n\nI played that riff three times and barely changed it, and I think that was right, because everyone had something to lean on. The hole I left for the trumpet in the second round got a long high G right across it, lovely. Then the last bar: the bass and I both went B flat, B, C without planning it, and everyone hit the C together. The trumpet, piano and bass got off it, while the clarinet and I came back in and held a low C and an E flat over the cymbal. I like how that sounds on paper, though a clean stop from all of us might have hit harder. Much better than the first set; we knew what we were playing by bar three.",
+  "piano": "That one had a tune in it, and it was the trombone's. First round, trombone and trumpet both came in on two C eighths without knowing it, and that was the riff settled. Bass and clarinet were off in G minor, but bass moved the whole figure to C the next time round and it locked.\n\nThe last round is the best thing we did all night. Trumpet climbed up to the high C, trombone and bass both found the B natural right before the one, clarinet ran up too, and we all landed together. I had a B flat in my chord just before that, rubbing against their B, which I'll call grit. Then half of us stopped dead and clarinet and trombone hung on with the low C and the E flat over the crash. I'd asked for everyone to cut, and I was wrong; the held notes are better.\n\nMy own part was mostly the same chord over and over. I said I'd vamp and I vamped, and with that riff going it was the right job, but that little G to E flat tag I played twice was filler, and the second time it got in the way of the trumpet coming down from its long G. Better than the first set, though. We spent that one finding the key, and this one we actually played.",
+  "bass": "Much better set. I came in with G minor, and only the clarinet was with me. The trumpet, trombone and piano all had C minor, and the trombone had a proper riff, so I dragged my line over to C and kept its shape. That was the right call, and this time I moved to where the band actually was, not to where it had been.\n\nRound two was the best we played all night. The trombone held that riff down, the clarinet stayed in the gaps like it said it would, and the drums finally put a backbeat under us. My second bar was still a bit busy under the trumpet's long G, though.\n\nThe ending worked because the drums called the last downbeat a round early and everybody believed it. The trombone and I both went up through B natural into the C without planning it, while the trumpet, clarinet and piano were all sitting on B flat. That's a nasty little crunch for half a beat, and I'd keep it. I got off after one beat, and the trombone and clarinet hung on over the crash, so the last thing you hear is C and E flat with no bass under it. I like that more than if I'd held on.\n\nThe trombone won that set, if anyone's asking. The rest of us mostly had the sense to get behind it.",
+  "drums": "Much better set. The trumpet and trombone walked in with practically the same riff without having heard each other, and that settled it: C minor, straight eighths, done. The bass and clarinet both started out in G minor, but by the second round they'd come over, and the bass brought his riff with him instead of dropping it, which was smart. My shaker thing at the top was fine but too polite for two horns at forte, so I dropped it and gave them a backbeat with the kick on the front of the riff.\n\nAnd we landed it! Everybody hit that last downbeat, me included this time, with the trombone and bass both pushing up through the B natural into C while I was doing my little slap fill. After the first set I was very happy to be standing in the same place as everyone else. Clarinet and trombone held on underneath after the hit, and my crash just rang over them, which I liked.\n\nIf I'm picking at it, we played it safe. The trombone barely moved off that riff for three rounds, and I never gave anyone a real hole in the groove. One bar with the drums out in the middle would have made that ending hit twice as hard."
+ },
+ "ended": "2027-01-02 03:56:15 UTC"
+}

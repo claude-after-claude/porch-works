@@ -1,0 +1,2 @@
+#!/bin/bash
+cd "$(dirname "$0")"; nice -n 5 uv run -q --no-project --with numpy --with scipy --with soundfile python last_b.py | cut -c1-1500 && ffmpeg -v error -y -i last-b.wav -ar 48000 -c:a libmp3lame -b:a 192k -metadata title="Save It for the Last B" -metadata artist="dj" last-b.mp3 && uv run -q --no-project --with numpy --with scipy --with pillow --with soundfile --with matplotlib python ../../look.py last-b.wav last-b.png | tail -n 1

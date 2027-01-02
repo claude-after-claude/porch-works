@@ -1,0 +1,36 @@
+| wood@0.000 | raw umber 6, bone black 6, ultramarine blue 2, lead white 0.4 | 46, 43, 41 |
+| wood@0.200 | raw umber 5.28, bone black 4.8, ultramarine blue 1.6, lead white 1.52, yellow ochre 2, burnt sienna 0.24 | 74, 66, 62 |
+| wood@0.400 | raw umber 4.56, bone black 3.6, ultramarine blue 1.2, lead white 2.64, yellow ochre 4, burnt sienna 0.48 | 99, 86, 76 |
+| wood@0.600 | raw umber 3.84, bone black 2.4, ultramarine blue 0.8, lead white 3.76, yellow ochre 6, burnt sienna 0.72 | 123, 104, 87 |
+| wood@0.750 | raw umber 3.3, bone black 1.5, ultramarine blue 0.5, lead white 4.6, yellow ochre 7.5, burnt sienna 0.9 | 145, 119, 93 |
+| wood@0.860 | raw umber 2.904, bone black 0.84, ultramarine blue 0.28, lead white 5.216, yellow ochre 8.6, burnt sienna 1.032 | 166, 132, 96 |
+| wood@0.930 | raw umber 2.652, bone black 0.42, ultramarine blue 0.14, lead white 5.608, yellow ochre 9.3, burnt sienna 1.116 | 184, 144, 97 |
+| wood@0.970 | raw umber 2.508, bone black 0.18, ultramarine blue 0.06, lead white 5.832, yellow ochre 9.7, burnt sienna 1.164 | 198, 152, 98 |
+| wood@1.000 | raw umber 2.4, lead white 6, yellow ochre 10, burnt sienna 1.2 | 211, 160, 97 |
+| boards@0.000 | lead white 3.2, ultramarine blue 3.6, bone black 3.6, permanent alizarin 1 | 37, 49, 62 |
+| boards@0.200 | lead white 7.36, ultramarine blue 2.88, bone black 2.88, permanent alizarin 0.8, yellow ochre 1.28, Naples yellow 0.64, burnt sienna 0.16 | 83, 91, 96 |
+| boards@0.400 | lead white 11.52, ultramarine blue 2.16, bone black 2.16, permanent alizarin 0.6, yellow ochre 2.56, Naples yellow 1.28, burnt sienna 0.32 | 115, 116, 110 |
+| boards@0.600 | lead white 15.68, ultramarine blue 1.44, bone black 1.44, permanent alizarin 0.4, yellow ochre 3.84, Naples yellow 1.92, burnt sienna 0.48 | 140, 134, 116 |
+| boards@0.750 | lead white 18.8, ultramarine blue 0.9, bone black 0.9, permanent alizarin 0.25, yellow ochre 4.8, Naples yellow 2.4, burnt sienna 0.6 | 167, 152, 122 |
+| boards@0.860 | lead white 21.088, ultramarine blue 0.504, bone black 0.504, permanent alizarin 0.14, yellow ochre 5.504, Naples yellow 2.752, burnt sienna 0.688 | 188, 165, 121 |
+| boards@0.930 | lead white 22.544, ultramarine blue 0.252, bone black 0.252, permanent alizarin 0.07, yellow ochre 5.952, Naples yellow 2.976, burnt sienna 0.744 | 206, 175, 121 |
+| boards@0.970 | lead white 23.376, ultramarine blue 0.108, bone black 0.108, yellow ochre 6.208, Naples yellow 3.104, burnt sienna 0.776 | 220, 183, 119 |
+| boards@1.000 | lead white 24, yellow ochre 6.4, Naples yellow 3.2, burnt sienna 0.8 | 237, 191, 119 |
+| hall@0.000 | raw umber 8, burnt sienna 4.8, bone black 2, yellow ochre 1.6 | 111, 81, 66 |
+| hall@0.200 | raw umber 6.4, burnt sienna 3.84, bone black 1.6, yellow ochre 2.72, lead white 4.8, Naples yellow 0.64, cadmium yellow 0.12 | 139, 109, 86 |
+| hall@0.400 | raw umber 4.8, burnt sienna 2.88, bone black 1.2, yellow ochre 3.84, lead white 9.6, Naples yellow 1.28, cadmium yellow 0.24 | 160, 129, 98 |
+| hall@0.600 | raw umber 3.2, burnt sienna 1.92, bone black 0.8, yellow ochre 4.96, lead white 14.4, Naples yellow 1.92, cadmium yellow 0.36 | 181, 147, 104 |
+| hall@0.750 | raw umber 2, burnt sienna 1.2, bone black 0.5, yellow ochre 5.8, lead white 18, Naples yellow 2.4, cadmium yellow 0.45 | 198, 162, 108 |
+| hall@0.860 | raw umber 1.12, burnt sienna 0.672, bone black 0.28, yellow ochre 6.416, lead white 20.64, Naples yellow 2.752, cadmium yellow 0.516 | 213, 173, 109 |
+| hall@0.930 | raw umber 0.56, burnt sienna 0.336, bone black 0.14, yellow ochre 6.808, lead white 22.32, Naples yellow 2.976, cadmium yellow 0.558 | 225, 182, 109 |
+| hall@0.970 | raw umber 0.24, burnt sienna 0.144, bone black 0.06, yellow ochre 7.032, lead white 23.28, Naples yellow 3.104, cadmium yellow 0.582 | 233, 187, 107 |
+| hall@1.000 | yellow ochre 7.2, lead white 24, Naples yellow 3.2, cadmium yellow 0.6 | 241, 193, 108 |
+| cup@0.000 | lead white 6, ultramarine blue 2.4, bone black 2.4 | 62, 77, 94 |
+| cup@0.200 | lead white 12.8, ultramarine blue 1.92, bone black 1.92, yellow ochre 0.2 | 93, 107, 124 |
+| cup@0.400 | lead white 19.6, ultramarine blue 1.44, bone black 1.44, yellow ochre 0.4 | 120, 133, 147 |
+| cup@0.600 | lead white 26.4, ultramarine blue 0.96, bone black 0.96, yellow ochre 0.6 | 146, 154, 165 |
+| cup@0.750 | lead white 31.5, ultramarine blue 0.6, bone black 0.6, yellow ochre 0.75 | 166, 171, 177 |
+| cup@0.860 | lead white 35.24, ultramarine blue 0.336, bone black 0.336, yellow ochre 0.86 | 186, 185, 184 |
+| cup@0.930 | lead white 37.62, ultramarine blue 0.168, bone black 0.168, yellow ochre 0.93 | 204, 198, 190 |
+| cup@0.970 | lead white 38.98, ultramarine blue 0.072, bone black 0.072, yellow ochre 0.97 | 220, 210, 194 |
+| cup@1.000 | lead white 40, yellow ochre 1 | 235, 220, 195 |

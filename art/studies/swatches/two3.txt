@@ -1,0 +1,6 @@
+topc: burnt sienna 1.5, lead white 0.9, cobalt blue 0.12, raw umber 0.6
+topc2: burnt sienna 1.5, lead white 1.4, cobalt blue 0.2, raw umber 0.5
+eyesky: bone black 2, lead white 1, Naples yellow 0.3
+eyesky2: bone black 2, lead white 0.5, Naples yellow 0.15
+ors: burnt sienna 2, vermilion 0.3, raw umber 0.8, bone black 0.15
+brow: lead white 4, chrome yellow 0.5, vermilion 0.15, yellow ochre 1.2

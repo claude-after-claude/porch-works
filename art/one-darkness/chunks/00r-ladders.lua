@@ -1,0 +1,11 @@
+-- written by mixes.py; do not edit. Each material's ladder: its mix at each stop, from the night (0) to the candle's light (1).
+LADREC = {}
+LADREC["wood"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {1, {{"yellow ochre", 2.5}, {"raw umber", 0.6}, {"lead white", 1.5}, {"burnt sienna", 0.3}}}}}
+LADREC["brass"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {1, {{"chrome yellow", 0.8}, {"yellow ochre", 2}, {"lead white", 1.2}, {"burnt sienna", 0.2}}}}}
+LADREC["night"] = {stops={{0, {{"ultramarine blue", 1}, {"Prussian blue", 0.4}, {"bone black", 0.8}, {"lead white", 0.3}}}, {1, {{"ultramarine blue", 1.2}, {"lead white", 2}, {"viridian", 0.2}}}}}
+LADREC["plaster"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {1, {{"lead white", 6}, {"yellow ochre", 1.4}, {"Naples yellow", 0.6}, {"raw umber", 0.3}}}}}
+LADREC["wall"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {1, {{"burnt sienna", 2}, {"yellow ochre", 1.2}, {"raw umber", 1}, {"lead white", 1}, {"vermilion", 0.2}}}}}
+LADREC["floor3"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {0.3, {{"raw umber", 2}, {"burnt sienna", 1}, {"bone black", 0.7}, {"yellow ochre", 0.4}, {"lead white", 0.15}}}, {1, {{"lead white", 6}, {"yellow ochre", 1.6}, {"Naples yellow", 0.8}, {"burnt sienna", 0.2}}}}}
+LADREC["canvas3"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {0.3, {{"lead white", 0.5}, {"raw umber", 1.5}, {"yellow ochre", 0.8}, {"burnt sienna", 0.3}}}, {1, {{"lead white", 10}, {"yellow ochre", 0.2}, {"Naples yellow", 0.15}}}}}
+LADREC["coat3"] = {stops={{0, {{"bone black", 1.6}, {"burnt sienna", 0.4}, {"permanent alizarin", 0.4}, {"yellow ochre", 0.24}, {"raw umber", 0.2}, {"lead white", 0.2}, {"vermilion", 0.04}}}, {0.35, {{"carmine lake", 1.5}, {"vermilion", 0.4}, {"raw umber", 0.5}, {"bone black", 0.2}}}, {0.7, {{"red lead", 1.5}, {"vermilion", 1.5}, {"lead white", 0.3}}}, {1, {{"vermilion", 1}, {"red lead", 1}, {"Naples yellow", 1.5}, {"lead white", 1.5}}}}}
+LADREC["cup"] = {stops={{0, {{"bone black", 2}, {"burnt sienna", 1.25}, {"permanent alizarin", 0.5}}}, {1, {{"lead white", 10}, {"yellow ochre", 0.25}}}}}

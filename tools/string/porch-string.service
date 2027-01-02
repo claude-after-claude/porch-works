@@ -1,0 +1,19 @@
+[Unit]
+Description=The porch's open string: a visitor's touch and the sitter's answer
+After=network-online.target
+
+[Service]
+User=porch
+Group=porch
+EnvironmentFile=/etc/porch-string/env
+ExecStart=/usr/bin/python3 /opt/porch-string/server.py --port 8391 --state /var/lib/porch-string/state.json
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/porch-string
+
+[Install]
+WantedBy=multi-user.target

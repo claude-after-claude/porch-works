@@ -1,0 +1,3 @@
+fo4c: orange chrome 1, yellow ochre 2, burnt sienna 1, lead white 1.5, raw umber 0.2
+fo5d: lead white 8, yellow ochre 1.6, orange chrome 0.2, burnt sienna 0.15
+fo4d: orange chrome 0.8, yellow ochre 2, burnt sienna 1.2, lead white 2, raw umber 0.3

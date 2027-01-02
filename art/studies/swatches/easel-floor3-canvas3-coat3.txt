@@ -1,0 +1,36 @@
+| floor3@0.000 | lead white 3.2, ultramarine blue 3.6, bone black 3.6, permanent alizarin 1 | 37, 49, 63 |
+| floor3@0.100 | lead white 2.333, ultramarine blue 2.4, bone black 3.333, permanent alizarin 0.667, raw umber 2.667, burnt sienna 1.333, yellow ochre 0.533 | 61, 61, 65 |
+| floor3@0.200 | lead white 1.467, ultramarine blue 1.2, bone black 3.067, permanent alizarin 0.333, raw umber 5.333, burnt sienna 2.667, yellow ochre 1.067 | 83, 71, 66 |
+| floor3@0.300 | lead white 0.6, bone black 2.8, raw umber 8, burnt sienna 4, yellow ochre 1.6 | 103, 78, 65 |
+| floor3@0.400 | raw umber 6.857, burnt sienna 3.543, bone black 2.4, yellow ochre 2.286, lead white 3.943, Naples yellow 0.457 | 122, 96, 81 |
+| floor3@0.500 | raw umber 5.714, burnt sienna 3.086, bone black 2, yellow ochre 2.971, lead white 7.286, Naples yellow 0.914 | 137, 111, 92 |
+| floor3@0.600 | raw umber 4.571, burnt sienna 2.629, bone black 1.6, yellow ochre 3.657, lead white 10.629, Naples yellow 1.371 | 153, 125, 101 |
+| floor3@0.700 | raw umber 3.429, burnt sienna 2.171, bone black 1.2, yellow ochre 4.343, lead white 13.971, Naples yellow 1.829 | 168, 139, 108 |
+| floor3@0.800 | raw umber 2.286, burnt sienna 1.714, bone black 0.8, yellow ochre 5.029, lead white 17.314, Naples yellow 2.286 | 184, 153, 114 |
+| floor3@0.900 | raw umber 1.143, burnt sienna 1.257, bone black 0.4, yellow ochre 5.714, lead white 20.657, Naples yellow 2.743 | 203, 168, 118 |
+| floor3@0.960 | raw umber 0.457, burnt sienna 0.983, bone black 0.16, yellow ochre 6.126, lead white 22.663, Naples yellow 3.017 | 220, 180, 118 |
+| floor3@1.000 | burnt sienna 0.8, yellow ochre 6.4, lead white 24, Naples yellow 3.2 | 237, 191, 119 |
+| canvas3@0.000 | lead white 6, ultramarine blue 2.4, bone black 2.4 | 60, 75, 92 |
+| canvas3@0.100 | lead white 4.667, ultramarine blue 1.6, bone black 1.6, raw umber 2, yellow ochre 1.067, burnt sienna 0.4 | 92, 91, 96 |
+| canvas3@0.200 | lead white 3.333, ultramarine blue 0.8, bone black 0.8, raw umber 4, yellow ochre 2.133, burnt sienna 0.8 | 123, 105, 93 |
+| canvas3@0.300 | lead white 2, raw umber 6, yellow ochre 3.2, burnt sienna 1.2 | 173, 130, 88 |
+| canvas3@0.400 | lead white 7.429, raw umber 5.143, yellow ochre 2.857, burnt sienna 1.029, Naples yellow 0.086 | 185, 146, 106 |
+| canvas3@0.500 | lead white 12.857, raw umber 4.286, yellow ochre 2.514, burnt sienna 0.857, Naples yellow 0.171 | 194, 158, 122 |
+| canvas3@0.600 | lead white 18.286, raw umber 3.429, yellow ochre 2.171, burnt sienna 0.686, Naples yellow 0.257 | 203, 170, 135 |
+| canvas3@0.700 | lead white 23.714, raw umber 2.571, yellow ochre 1.829, burnt sienna 0.514, Naples yellow 0.343 | 212, 181, 146 |
+| canvas3@0.800 | lead white 29.143, raw umber 1.714, yellow ochre 1.486, burnt sienna 0.343, Naples yellow 0.429 | 219, 191, 156 |
+| canvas3@0.900 | lead white 34.571, raw umber 0.857, yellow ochre 1.143, burnt sienna 0.171, Naples yellow 0.514 | 225, 203, 170 |
+| canvas3@0.960 | lead white 37.829, raw umber 0.343, yellow ochre 0.937, burnt sienna 0.069, Naples yellow 0.566 | 234, 213, 176 |
+| canvas3@1.000 | lead white 40, yellow ochre 0.8, Naples yellow 0.6 | 237, 221, 183 |
+| coat3@0.000 | carmine lake 6, vermilion 0.8, raw umber 2.4, ultramarine blue 2, bone black 2 | 52, 15, 19 |
+| coat3@0.100 | carmine lake 5.143, vermilion 1.543, raw umber 2.057, ultramarine blue 1.714, bone black 1.714, red lead 0.857, lead white 0.171 | 71, 19, 24 |
+| coat3@0.200 | carmine lake 4.286, vermilion 2.286, raw umber 1.714, ultramarine blue 1.429, bone black 1.429, red lead 1.714, lead white 0.343 | 87, 24, 27 |
+| coat3@0.300 | carmine lake 3.429, vermilion 3.029, raw umber 1.371, ultramarine blue 1.143, bone black 1.143, red lead 2.571, lead white 0.514 | 102, 28, 31 |
+| coat3@0.400 | carmine lake 2.571, vermilion 3.771, raw umber 1.029, ultramarine blue 0.857, bone black 0.857, red lead 3.429, lead white 0.686 | 116, 33, 33 |
+| coat3@0.500 | carmine lake 1.714, vermilion 4.514, raw umber 0.686, ultramarine blue 0.571, bone black 0.571, red lead 4.286, lead white 0.857 | 134, 38, 34 |
+| coat3@0.600 | carmine lake 0.857, vermilion 5.257, raw umber 0.343, ultramarine blue 0.286, bone black 0.286, red lead 5.143, lead white 1.029 | 156, 44, 35 |
+| coat3@0.700 | vermilion 6, red lead 6, lead white 1.2 | 189, 55, 32 |
+| coat3@0.800 | red lead 5.333, vermilion 5.333, lead white 2.8, Naples yellow 2 | 198, 73, 51 |
+| coat3@0.900 | red lead 4.667, vermilion 4.667, lead white 4.4, Naples yellow 4 | 207, 89, 63 |
+| coat3@0.960 | red lead 4.267, vermilion 4.267, lead white 5.36, Naples yellow 5.2 | 210, 96, 67 |
+| coat3@1.000 | red lead 4, vermilion 4, lead white 6, Naples yellow 6 | 213, 103, 72 |

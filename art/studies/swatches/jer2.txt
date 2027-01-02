@@ -1,0 +1,32 @@
+| fc4b | lead white 2.2, raw umber 1.4, burnt sienna 0.4, bone black 0.08, cobalt blue 0.06 | 146, 121, 114 |
+| fw2b | burnt sienna 3, raw sienna 0.6, orange chrome 0.15, bone black 0.05 | 146, 88, 39 |
+| wca | lead white 1.6, cobalt blue 0.25, bone black 0.35, raw umber 0.4, yellow ochre 0.1 | 93, 97, 108 |
+| wcb | lead white 2.4, cobalt blue 0.22, bone black 0.25, raw umber 0.3, yellow ochre 0.1 | 110, 115, 129 |
+| wcc | lead white 3.6, cobalt blue 0.2, bone black 0.14, raw umber 0.2, yellow ochre 0.1 | 128, 137, 154 |
+| wcd | lead white 5, cobalt blue 0.22, bone black 0.05, yellow ochre 0.1 | 142, 164, 190 |
+| wce | lead white 8, cobalt blue 0.16, yellow ochre 0.12 | 172, 186, 209 |
+| wcf | lead white 12, cobalt blue 0.1, yellow ochre 0.12 | 193, 201, 214 |
+| wwa | yellow ochre 2, bone black 0.5, raw umber 0.5, lead white 0.3 | 142, 113, 84 |
+| wwb | yellow ochre 2, bone black 0.3, raw umber 0.4, lead white 0.8 | 161, 128, 93 |
+| wwc | yellow ochre 1.6, bone black 0.18, lead white 1.6, raw umber 0.2 | 175, 141, 104 |
+| wwd | lead white 3, yellow ochre 1.2, bone black 0.1 | 196, 163, 124 |
+| wwe | lead white 5, yellow ochre 1.1, bone black 0.04 | 217, 183, 139 |
+| wwf | lead white 8, yellow ochre 1, chrome yellow 0.04 | 238, 201, 138 |
+| wwg | lead white 12, yellow ochre 0.8, chrome yellow 0.05 | 240, 209, 149 |
+| ra | bone black 2, burnt sienna 2, orange chrome 0.3 | 54, 45, 31 |
+| rb | burnt sienna 3, bone black 1, orange chrome 0.3 | 81, 59, 35 |
+| rc | burnt sienna 3, bone black 0.5, orange chrome 0.3 | 103, 70, 36 |
+| ha | bone brown 3, bone black 0.6, raw umber 0.5 | 59, 43, 38 |
+| hb | raw umber 2, bone brown 1, bone black 0.15 | 106, 76, 59 |
+| fa | raw umber 2, yellow ochre 0.9, burnt sienna 0.6, bone black 0.15 | 146, 107, 77 |
+| fb | yellow ochre 2, burnt sienna 0.9, raw umber 0.6, lead white 0.4 | 199, 145, 89 |
+| fcx | yellow ochre 2, burnt sienna 0.8, lead white 0.7, raw umber 0.4 | 205, 151, 92 |
+| rmA | bone black 1.5, cobalt blue 0.5, yellow ochre 0.3, lead white 0.5 | 44, 50, 51 |
+| rmB | bone black 1, cobalt blue 0.5, yellow ochre 0.3, lead white 1 | 59, 68, 75 |
+| rmC | bone black 0.8, cobalt blue 0.5, yellow ochre 0.35, lead white 1.6 | 72, 83, 91 |
+| lipA | burnt sienna 3, permanent alizarin 0.4, lead white 0.5 | 159, 99, 86 |
+| lipB | burnt sienna 2.4, vermilion 0.2, yellow ochre 0.5, lead white 0.6 | 179, 104, 82 |
+| lipC | burnt sienna 2, permanent alizarin 0.5, lead white 0.8, cobalt blue 0.08, raw umber 0.5 | 140, 100, 96 |
+| ew | lead white 1, raw umber 1, bone black 0.3, cobalt blue 0.15 | 97, 88, 92 |
+| nz | bone black 3, lead white 0.5, yellow ochre 0.15 | 30, 32, 31 |
+| nzl | lead white 2, bone black 1, yellow ochre 0.4, raw umber 0.5 | 98, 91, 88 |

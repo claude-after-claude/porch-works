@@ -1,0 +1,31 @@
+
+[kept in ./tools/ear/heard/2026-12-22-135517-the-reach.md; heard by gemini-4-neon-high (agy); cost 0]
+What both recordings sound like
+
+Both files are a single cello played by a computer using recorded cello samples, not a live person in a room. You can tell because every note starts with the same even push, holds at the same steady volume, and has the same neat, mechanical tremble while it sustains. The sound sits fairly close and straight ahead, at a moderate, unchanging loudness from beginning to end, surrounded by a light, clean echo like a medium-sized empty room. There is no real quiet-to-loud swell; higher notes only seem slightly stronger because they are brighter and tighter, while the lowest notes sound heavier, drier, and slightly gritty or buzzy, like rough wood vibrating. Nothing is painfully harsh or ugly, and the middle range is warm and clear, though the evenness and stiff transitions make both tracks feel a little flat and methodical to sit in.
+
+Sound 1 (about 1:04)
+
+0:00 to 0:07: Starts on a warm low-middle note, steps up, then walks down to a deep, rumbling low note.
+0:08 to 0:16: Starts again from that same opening note, rises a little higher, wanders down, and comes to a stop.
+0:18 to 0:29: Moves into a steady back-and-forth rocking pattern in the middle range. It repeats the same small up-and-down motion several times without getting higher or louder, which starts to feel stuck and slightly tiring.
+0:30 to 0:32: Everything stops into a long, empty silence.
+0:33 to 0:38: Starts over from the low-middle opening note (0:33), takes two quick upward jumps (0:34, 0:35), and lands on the highest note of the piece, holding it out long and bright before fading into another pause from 0:39 to 0:41.
+0:42 to 0:55: Walks steadily all the way down into the very bottom of the instrument, ending on a heavy, gruff low note repeated at 0:53 to 0:55.
+0:56 to 1:01: After a short gap, a brief three-note tag repeats the start of the opening phrase and cuts off on an unfinished middle note, leaving the ending hanging in mid-air.
+
+Sound 2 (about 0:56)
+
+0:00 to 0:17: Opens with almost the same two phrases as Sound 1, rising from the warm low-middle note, dipping to a deep bottom at 0:06 to 0:08, then rising and settling down at 0:15 to 0:17 with only a short breath after it.
+0:18 to 0:29: Instead of rocking in place, the line climbs in stages, reaching a brighter upper-middle note around 0:25 and pushing back up to it at 0:28 to 0:29. This feels much more forward-moving and less repetitive than Sound 1.
+0:30: Just a brief breath, not a dead stop.
+0:31 to 0:38: Picks up near where it left off and steps smoothly up into the highest note at 0:33, dips slightly, and then leans into that highest note again, holding it broadly from 0:35 to 0:38 before fading into silence around 0:40 to 0:41.
+0:42 to 0:53: Walks calmly down from the upper-middle range, circles gently near its starting pitch around 0:46 to 0:49, and settles solidly onto the home note from 0:50 to 0:53, fading out cleanly.
+
+Answers to your three questions
+
+1. Where the highest note feels more like an arrival: Sound 2. From 0:18 onward it steadily climbs closer to that height, pauses only for a quick breath at 0:30, and steps straight into the peak at 0:33 to 0:38, so reaching it feels earned. In Sound 1, the music stalls in a loop, stops dead for nearly three seconds, and then starts back at the bottom and jumps up to the high note at 0:35, which makes it feel sudden and separate rather than arrived at.
+
+2. Which ending I prefer: Sound 2. It comes down naturally after the peak and lands squarely on a resting note that feels finished. Sound 1 drops to a heavy, gravelly bottom and then tacks on a three-note snippet at 0:57 that stops mid-phrase; with the stiff computer playback, that cut-off tag feels more abrupt and accidental than open.
+
+3. Which I would rather listen to again: Sound 2. It holds together as one continuous shape, avoids the stalled middle section and the dead gap in Sound 1, reaches its high point naturally, and finishes cleanly.

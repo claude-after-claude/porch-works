@@ -1,0 +1,4 @@
+ox_k: burnt sienna 3, vermilion 0.6, orange chrome 0.3, bone black 0.6, raw umber 0.3
+ox_l: burnt sienna 3, cadmium red 0.5, orange chrome 0.5, bone black 0.7
+ox_m: burnt sienna 3, Indian red 0.5, orange chrome 0.8, bone black 0.6
+stip: raw umber 2, bone black 1.2, lead white 0.4, burnt sienna 0.3

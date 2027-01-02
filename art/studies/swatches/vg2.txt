@@ -1,0 +1,12 @@
+leg_pale: Naples yellow 2, zinc yellow 0.6, viridian 0.1, raw umber 0.5, lead white 0.5
+leg_green: zinc yellow 1, yellow ochre 1, viridian 0.3, raw umber 0.6, lead white 0.6
+leg_orange: yellow ochre 2, raw sienna 0.6, raw umber 0.4, lead white 0.4
+str_top: zinc yellow 1.2, Naples yellow 1.5, lead white 1, viridian 0.05, raw umber 0.15
+str_under: yellow ochre 2, zinc yellow 0.6, raw umber 0.1, lead white 0.3
+outline: viridian 0.5, cobalt blue 0.3, lead white 1.2, raw umber 1.0
+red_tile: red earth 1.2, burnt sienna 1, raw umber 2, bone black 0.3
+brown_tile: raw sienna 1.5, raw umber 2, lead white 0.3
+pink_tile: red earth 0.5, lead white 0.8, yellow ochre 1, raw umber 1.4
+olive: yellow ochre 1.5, viridian 0.25, raw umber 1.8
+joint: lead white 0.9, yellow ochre 0.8, viridian 0.12, raw umber 1.1
+green_stroke: yellow ochre 1.2, viridian 0.35, raw umber 1.0, lead white 0.5

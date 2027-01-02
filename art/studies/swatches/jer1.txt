@@ -1,0 +1,49 @@
+| fc1 | raw umber 2, burnt sienna 0.6, bone black 0.5 | 92, 68, 57 |
+| fc2 | raw umber 2, burnt sienna 0.5, lead white 0.35, bone black 0.3 | 111, 83, 71 |
+| fc3 | raw umber 2, lead white 0.9, burnt sienna 0.4, bone black 0.2, cobalt blue 0.08 | 118, 94, 86 |
+| fc4 | lead white 1.7, raw umber 1.6, burnt sienna 0.4, bone black 0.12, cobalt blue 0.08 | 134, 109, 103 |
+| fc5 | lead white 2.8, raw umber 1.2, burnt sienna 0.4, permanent alizarin 0.05, cobalt blue 0.05 | 166, 138, 128 |
+| fc6 | lead white 4, raw umber 0.9, burnt sienna 0.15, bone black 0.05 | 180, 155, 144 |
+| fc7 | lead white 5, raw umber 0.6, yellow ochre 0.15, cobalt blue 0.05 | 189, 170, 161 |
+| fw1 | burnt sienna 3, orange chrome 0.3, bone black 0.25 | 120, 77, 34 |
+| fw2 | burnt sienna 3, raw sienna 1.2, yellow ochre 0.4 | 167, 104, 72 |
+| fw3 | burnt sienna 2.4, yellow ochre 1.2, lead white 0.5 | 193, 131, 90 |
+| fw4 | burnt sienna 1.8, yellow ochre 1, lead white 1.6, orange chrome 0.1 | 205, 141, 79 |
+| fw5 | burnt sienna 1.2, yellow ochre 0.8, lead white 3, orange chrome 0.15, vermilion 0.08 | 211, 142, 83 |
+| fw6 | burnt sienna 0.9, yellow ochre 0.7, lead white 4.2, orange chrome 0.15 | 222, 162, 91 |
+| wc1 | lead white 1, cobalt blue 0.5, bone black 0.5, raw umber 0.5 | 62, 72, 86 |
+| wc2 | lead white 1.6, cobalt blue 0.45, bone black 0.35, raw umber 0.4 | 75, 89, 108 |
+| wc3 | lead white 2.6, cobalt blue 0.4, bone black 0.22, raw umber 0.3 | 94, 111, 138 |
+| wc4 | lead white 4, cobalt blue 0.4, bone black 0.1, raw umber 0.15 | 110, 137, 175 |
+| wc5 | lead white 6, cobalt blue 0.3, raw umber 0.15, yellow ochre 0.1 | 144, 162, 194 |
+| wc6 | lead white 9, cobalt blue 0.2, yellow ochre 0.15 | 168, 183, 207 |
+| ww1 | raw umber 2, yellow ochre 1, lead white 0.5, bone black 0.15 | 152, 116, 85 |
+| ww2 | raw umber 1.6, yellow ochre 1, lead white 1, bone black 0.1 | 164, 127, 93 |
+| ww3 | raw umber 1.2, yellow ochre 0.9, lead white 1.6, bone black 0.05 | 177, 141, 104 |
+| ww4 | lead white 3, yellow ochre 0.9, raw umber 0.7 | 206, 168, 122 |
+| ww5 | lead white 5, yellow ochre 0.8, raw umber 0.35 | 219, 185, 142 |
+| ww6 | lead white 8, yellow ochre 0.7, raw umber 0.15 | 232, 202, 161 |
+| ww7 | lead white 12, yellow ochre 0.6, chrome yellow 0.05 | 241, 212, 153 |
+| r1 | bone brown 3, burnt sienna 1, bone black 0.6 | 59, 43, 38 |
+| r2 | burnt sienna 3, bone brown 2, bone black 0.3 | 87, 59, 49 |
+| r3 | burnt sienna 3, bone brown 1, orange chrome 0.2, bone black 0.2 | 111, 73, 37 |
+| r4 | burnt sienna 3, orange chrome 0.3, bone black 0.1 | 141, 86, 32 |
+| r5 | burnt sienna 3, raw sienna 1, yellow ochre 0.6, lead white 0.15 | 173, 111, 77 |
+| r6 | burnt sienna 2, yellow ochre 1.2, raw sienna 0.8, lead white 0.6 | 194, 134, 88 |
+| r7 | burnt sienna 1.4, yellow ochre 1.2, lead white 1.4 | 208, 151, 103 |
+| h1 | bone black 2, bone brown 2 | 24, 16, 19 |
+| h2 | bone brown 3, bone black 1 | 40, 29, 29 |
+| h3 | bone brown 3, raw umber 1, bone black 0.3 | 76, 55, 45 |
+| h4 | raw umber 2, bone brown 1, lead white 0.2 | 123, 89, 66 |
+| h5 | raw umber 2, lead white 0.5, burnt sienna 0.2 | 146, 110, 84 |
+| h6 | raw umber 2, lead white 0.8, yellow ochre 0.2 | 157, 121, 91 |
+| f1 | raw umber 2, yellow ochre 0.9, burnt sienna 0.4, lead white 0.3 | 167, 124, 83 |
+| f2 | yellow ochre 2, burnt sienna 0.8, lead white 1, raw umber 0.3 | 210, 155, 95 |
+| f3 | yellow ochre 2, burnt sienna 0.7, lead white 1.4, orange chrome 0.1 | 222, 157, 79 |
+| rm1 | bone black 2, cobalt blue 0.3, raw umber 0.5, lead white 0.15 | 27, 27, 26 |
+| rm2 | bone black 1.5, cobalt blue 0.3, raw umber 0.6, lead white 0.5 | 42, 43, 45 |
+| rm3 | bone black 1, cobalt blue 0.3, raw umber 0.7, lead white 1, yellow ochre 0.1 | 66, 67, 70 |
+| rm4 | bone black 0.8, cobalt blue 0.3, raw umber 0.6, lead white 1.6, yellow ochre 0.15 | 80, 81, 87 |
+| bl1 | cobalt blue 1, bone black 1, lead white 0.5, raw umber 0.3 | 34, 44, 55 |
+| bl2 | cobalt blue 1, bone black 0.7, lead white 1, raw umber 0.3 | 43, 60, 77 |
+| bl3 | lead white 2, cobalt blue 0.6, bone black 0.5, raw umber 0.4 | 72, 86, 106 |

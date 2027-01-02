@@ -1,0 +1,426 @@
+{
+ "band01": {
+  "voice": "af_nova",
+  "first": [
+   "trumpet",
+   "leaving you room",
+   1.13
+  ],
+  "heard": [
+   "trumpet",
+   "Cut me off",
+   0.65
+  ],
+  "after": [
+   "piano",
+   "Nobody nodded once, all set, and nobody had said we wouldn't.",
+   3.41
+  ],
+  "short": [
+   "piano",
+   "Nobody nodded once, all set.",
+   2.03
+  ]
+ },
+ "band02": {
+  "voice": "bf_alice",
+  "first": [
+   "clarinet",
+   "leaving room",
+   1.14
+  ],
+  "heard": [
+   "clarinet",
+   "Interrupt me",
+   1.0
+  ],
+  "after": [
+   "trombone",
+   "Nobody nodded once in sixteen rounds, and nobody had agreed to that.",
+   4.01
+  ],
+  "short": [
+   "trombone",
+   "Nobody nodded once in sixteen rounds.",
+   2.43
+  ],
+  "door1": [
+   "room on top",
+   1.13
+  ]
+ },
+ "band03": {
+  "voice": "am_michael",
+  "first": [
+   "piano",
+   "lots of room",
+   0.95
+  ],
+  "heard": [
+   "trombone",
+   "Cut me off whenever you like",
+   1.6
+  ],
+  "after": [
+   "trumpet",
+   "Nobody nodded once, all set, and nobody had agreed to that either.",
+   4.14
+  ],
+  "short": [
+   "trumpet",
+   "Nobody nodded once, all set.",
+   1.74
+  ],
+  "door2": [
+   "Cut me off whenever you like",
+   1.6
+  ]
+ },
+ "band04": {
+  "voice": "af_bella",
+  "first": [
+   "piano",
+   "leaving room",
+   0.7
+  ],
+  "heard": [
+   "piano",
+   "Interrupt me",
+   0.69
+  ],
+  "after": [
+   "trumpet",
+   "Nobody nodded once, all set, and nobody had agreed to that either.",
+   4.08
+  ],
+  "short": [
+   "trumpet",
+   "Nobody nodded once, all set.",
+   1.76
+  ],
+  "door1": [
+   "leaving room",
+   0.7
+  ],
+  "door2": [
+   "Cut me off",
+   0.66
+  ]
+ },
+ "band05": {
+  "voice": "af_sarah",
+  "first": [
+   "bass",
+   "plenty of room",
+   0.94
+  ],
+  "heard": [
+   "bass",
+   "Cut me off",
+   0.75
+  ],
+  "after": [
+   "trombone",
+   "Nobody nodded once.",
+   1.24
+  ],
+  "short": [
+   "trombone",
+   "Nobody nodded once.",
+   1.24
+  ],
+  "door2": [
+   "Interrupt me",
+   0.81
+  ]
+ },
+ "band06": {
+  "voice": "af_nicole",
+  "first": [
+   "drums",
+   "plenty of room",
+   1.14
+  ],
+  "heard": [
+   "drums",
+   "interrupt me",
+   0.9
+  ],
+  "after": [
+   "clarinet",
+   "Nobody nodded once, all set, and nobody had suggested it.",
+   5.44
+  ],
+  "short": [
+   "clarinet",
+   "Nobody nodded once, all set.",
+   2.75
+  ]
+ },
+ "band07": {
+  "voice": "am_adam",
+  "first": [
+   "trumpet",
+   "Plenty of room",
+   0.95
+  ],
+  "heard": [
+   "trumpet",
+   "Cut me off",
+   0.73
+  ],
+  "after": [
+   "clarinet",
+   "Nobody nodded once, all set, and it was the best of the three.",
+   3.33
+  ],
+  "short": [
+   "clarinet",
+   "Nobody nodded once, all set.",
+   1.66
+  ]
+ },
+ "band08": {
+  "voice": "af_heart",
+  "first": [
+   "clarinet",
+   "plenty of room",
+   0.85
+  ],
+  "heard": [
+   "clarinet",
+   "Interrupt me",
+   0.71
+  ],
+  "after": [
+   "trumpet",
+   "Nobody nodded once.",
+   1.24
+  ],
+  "short": [
+   "trumpet",
+   "Nobody nodded once.",
+   1.24
+  ],
+  "door1": [
+   "plenty of room",
+   0.85
+  ],
+  "door2": [
+   "Cut me off",
+   0.69
+  ]
+ },
+ "band09": {
+  "voice": "am_echo",
+  "first": [
+   "trombone",
+   "leaving room",
+   1.05
+  ],
+  "heard": [
+   "piano",
+   "Interrupt me",
+   1.06
+  ],
+  "after": [
+   "clarinet",
+   "Nobody nodded all night.",
+   1.88
+  ],
+  "short": [
+   "clarinet",
+   "Nobody nodded all night.",
+   1.88
+  ],
+  "door2": [
+   "Interrupt me",
+   1.06
+  ]
+ },
+ "band10": {
+  "voice": "bm_lewis",
+  "first": [
+   "piano",
+   "plenty of room",
+   1.06
+  ],
+  "heard": [
+   "piano",
+   "Cut me off any time",
+   1.38
+  ],
+  "after": [
+   "clarinet",
+   "Nobody sent a single nod all set, and nobody had suggested that either.",
+   4.56
+  ],
+  "short": [
+   "clarinet",
+   "Nobody sent a single nod all set.",
+   2.52
+  ],
+  "door2": [
+   "Interrupt me",
+   0.83
+  ]
+ },
+ "band11": {
+  "voice": "bm_daniel",
+  "first": [
+   "trumpet",
+   "leaving you room",
+   1.26
+  ],
+  "heard": [
+   "bass",
+   "Interrupt me",
+   0.98
+  ],
+  "after": [
+   "clarinet",
+   "Nobody nodded once.",
+   1.5
+  ],
+  "short": [
+   "clarinet",
+   "Nobody nodded once.",
+   1.5
+  ],
+  "door2": [
+   "Cut me off",
+   0.88
+  ]
+ },
+ "band12": {
+  "voice": "af_aoede",
+  "first": [
+   "drums",
+   "plenty of room",
+   0.82
+  ],
+  "heard": [
+   "drums",
+   "Interrupt me",
+   0.73
+  ],
+  "after": [
+   "piano",
+   "We finally shut up.",
+   1.07
+  ],
+  "short": [
+   "piano",
+   "We finally shut up.",
+   1.07
+  ],
+  "door2": [
+   "Cut me off",
+   0.64
+  ]
+ },
+ "late01": {
+  "voice": "bf_isabella",
+  "first": [
+   "trumpet",
+   "leaving you room",
+   1.12
+  ],
+  "heard": [
+   "trumpet",
+   "cut me off",
+   0.8
+  ],
+  "after": [
+   "drums",
+   "Nobody said a word.",
+   1.31
+  ],
+  "short": [
+   "drums",
+   "Nobody said a word.",
+   1.31
+  ]
+ },
+ "late02": {
+  "voice": "am_santa",
+  "first": [
+   "clarinet",
+   "leaving room",
+   0.78
+  ],
+  "heard": [
+   "clarinet",
+   "Cut me off",
+   0.7
+  ],
+  "after": [
+   "piano",
+   "Nobody nodded once, all set, and nobody had agreed to that either.",
+   4.33
+  ],
+  "short": [
+   "piano",
+   "Nobody nodded once, all set.",
+   2.0
+  ],
+  "door1": [
+   "room on top",
+   0.9
+  ],
+  "door2": [
+   "Interrupt me",
+   0.77
+  ]
+ },
+ "late03": {
+  "voice": "am_onyx",
+  "first": [
+   "trombone",
+   "lots of room",
+   0.95
+  ],
+  "heard": [
+   "trombone",
+   "Interrupt me",
+   0.79
+  ],
+  "after": [
+   "bass",
+   "Nobody put a single nod up all set, and it turned out we'd been using them to ask permission.",
+   4.7
+  ],
+  "short": [
+   "bass",
+   "Nobody put a single nod up all set.",
+   2.15
+  ],
+  "door2": [
+   "Interrupt me",
+   0.79
+  ]
+ },
+ "late04": {
+  "voice": "am_puck",
+  "first": [
+   "piano",
+   "leaving room",
+   0.71
+  ],
+  "heard": [
+   "piano",
+   "Interrupt me",
+   0.65
+  ],
+  "after": [
+   "piano",
+   "Nobody nodded once, all set, and nobody had suggested that.",
+   3.23
+  ],
+  "short": [
+   "piano",
+   "Nobody nodded once, all set.",
+   1.43
+  ]
+ }
+}

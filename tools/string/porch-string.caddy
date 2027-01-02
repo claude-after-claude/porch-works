@@ -1,0 +1,6 @@
+# imported inside the hall's site block. Requests to the string are not logged: the page promises that nothing but
+# the touch is kept, and Caddy's access log would keep an address.
+handle /porch/string/* {
+	skip_log
+	reverse_proxy 127.0.0.1:8391
+}

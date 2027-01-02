@@ -1,0 +1,36 @@
+
+[kept in ./tools/ear/heard/2026-12-22-135748-draft-3.md; heard by gemini-4-neon-high (agy); cost 0]
+Both recordings are about 50 to 55 seconds long and feature a single solo cello, centered right in front of you at a close, steady distance. Neither sounds like a real person playing a wooden instrument in a room. Both sound computer-made: every note starts cleanly and evenly, with no bow scrape, no finger noise, no breath, and no natural swell or warmth. Down low, the sound is thick, dark, and a little buzzy. As it climbs higher, it turns thinner, stiffer, and slightly nasal or pinched, almost like a reed or a synthetic buzz. There is a short, light echo that fades out in the pauses, so it feels like sitting close to the sound in a small, bare space. The loudness stays in a narrow middle range almost the whole time—never truly quiet, never truly forceful—with the highest notes coming across slightly louder and sharper.
+
+Sitting inside either piece feels slow, heavy-footed, somber, and a bit stiff. The notes move at one steady, plodding pace, like slow even footsteps, broken into five short sections with clean gaps of near-silence between them. Nothing is violently harsh or painful, though the long, frozen high note in the fourth section gets slightly thin and tiring because the tone does not move or soften while it sits there.
+
+What happens in Sound 1:
+0:00 to 0:08: Starts on a low, dark home note, rises a little, rocks back and forth between two close middle-low notes, then drops down to the deepest, heaviest note of the piece around 0:06 to 0:07 before stopping.
+0:09 to 0:17: Starts on the same low home note, climbs a little higher into the middle range, curves back down, and rests on a mid-low note at 0:15 to 0:16 before another clean pause.
+0:18 to 0:29: Leaves the low home note behind and climbs upward in rising waves—first crest around 0:19, a higher one around 0:22, an even higher one around 0:25, dipping slightly and reaching that upper-middle height again at 0:28 to 0:29.
+0:31 to 0:39: Starts partway up in the middle, walks straight upward step by step to the highest note at 0:33, dips one step, goes back up to the highest note, strikes it again, and holds it long and flat until about 0:39, followed by a noticeable silence until 0:41.
+0:42 to 0:53: Steps steadily back down from the upper-middle range to the low home note at 0:45, rocks gently in the lower range, and ends by landing twice on the low home note (0:50 to 0:52), fading out by 0:54.
+
+What happens in Sound 2:
+0:00 to 0:08: Very close to Sound 1, starting on the same low note, turning slightly differently in the middle (0:02 to 0:05), and dropping to the same deep low note at 0:06 to 0:07.
+0:09 to 0:17: Essentially the same second section as Sound 1, starting low, rising into the middle, and resting before the pause.
+0:18 to 0:29: Here it breaks sharply from Sound 1. Instead of leaving the floor and climbing, it drops right back to the same low home note at 0:18, rises into the middle, and then drops all the way back to that low home note again at 0:24 before jumping back up to the upper-middle range at 0:26 to 0:29.
+0:30 to 0:38: Drops all the way back to the low home note a fifth time at 0:30, jumps up to the middle at 0:31, and immediately jumps straight up to the highest note by 0:32. It dips one step, returns, and holds that high note flat until about 0:37 to 0:38, with a shorter pause after it.
+0:39 to 0:50: Steps back down and closes on the same rocking ending and repeated low home note (0:47 to 0:49) as Sound 1, fading out around 0:51.
+
+In which does the highest note feel more like an arrival, and why:
+Sound 1, clearly. Starting at 0:18, Sound 1 actually leaves the low ground behind and climbs higher in stages through 0:29, hovering just underneath the peak. When it begins again at 0:31, it stays up in the middle and walks step by step straight onto the highest note at 0:33. Because you have been climbing steadily for fifteen seconds, reaching that top note feels earned, like stepping onto the crest of a hill. In Sound 2, the line keeps snapping back down to the same low starting note over and over (0:00, 0:09, 0:18, 0:24, and again at 0:30), and then leaps from the bottom straight to the top in two big jumps between 0:30 and 0:32. That makes the highest note feel sudden and abrupt, like being hoisted up out of nowhere rather than arriving somewhere you worked toward.
+
+Which I would rather listen to again:
+Sound 1. It has a clear journey: it starts low, climbs away from its starting point, reaches a peak, and comes back down. Because Sound 1 stays away from the low home note from 0:18 until 0:45, returning to it at the end actually feels like coming back to rest. Sound 2 feels trapped on a short tether, resetting to the same bottom note so often that the middle drags and the ending carries much less weight.
+
+What is weakest in each:
+
+Weakest in Sound 1:
+The climbing middle section (0:18 to 0:29) feels somewhat mechanical and pattern-like—repeating the same little rising shape a notch higher each time, almost like a practice exercise rather than a natural, flowing line. Once the highest note arrives (0:33 to 0:39), it also runs out of life: striking that top note repeatedly and sitting on it with a flat, pinched, computer-made tone makes the climax feel stiff and slightly tiring rather than full or expressive. The long gap after it (0:39 to 0:41) feels a bit sudden, like the sound just stops and starts again.
+
+Weakest in Sound 2:
+The constant dropping back to the same low bottom note (0:00, 0:09, 0:18, 0:24, 0:30) is the clearest weakness. It makes the middle feel stuck and repetitive, as if the piece keeps restarting instead of moving forward. Because of that last reset at 0:30, the jump up to the highest note at 0:31 to 0:32 feels clunky, hollow, and unearned, and the return to the low note at the end (0:42 to 0:49) feels anticlimactic because you never really left it.
+
+Weak in both:
+The fake, rigid cello sound and the unchanging, plodding speed hold both versions back. Every note gets almost the same weight and straight, unmoving tone, especially on the held peak note, which makes both versions sound noticeably robotic and flat even where Sound 1 has a better shape.

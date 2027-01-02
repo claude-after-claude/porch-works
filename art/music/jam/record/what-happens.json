@@ -1,0 +1,294 @@
+[
+ {
+  "at": 0.35,
+  "end": 1.26,
+  "who": "trumpet",
+  "says": "leaving room"
+ },
+ {
+  "at": 1.35,
+  "end": 10.24,
+  "who": "band",
+  "plays": "first, rounds 1 2"
+ },
+ {
+  "at": 1.73,
+  "end": 2.54,
+  "who": "clarinet",
+  "says": "lots of room"
+ },
+ {
+  "at": 2.4,
+  "end": 3.6,
+  "who": "piano",
+  "says": "leaving you room"
+ },
+ {
+  "at": 3.3,
+  "end": 4.44,
+  "who": "trombone",
+  "says": "Leaving room."
+ },
+ {
+  "at": 4.07,
+  "end": 4.83,
+  "who": "bass",
+  "says": "plenty of room"
+ },
+ {
+  "at": 4.79,
+  "end": 5.68,
+  "who": "drums",
+  "says": "plenty of room"
+ },
+ {
+  "at": 10.24,
+  "end": 23.57,
+  "who": "band",
+  "plays": "first, rounds 10 11 16"
+ },
+ {
+  "at": 22.26,
+  "end": 23.45,
+  "who": "trumpet",
+  "says": "Thank you, all"
+ },
+ {
+  "at": 23.02,
+  "end": 25.02,
+  "who": "piano",
+  "says": "Thank you, all of you"
+ },
+ {
+  "at": 23.75,
+  "end": 24.88,
+  "who": "clarinet",
+  "says": "Thank you, all of you"
+ },
+ {
+  "at": 24.35,
+  "end": 25.94,
+  "who": "bass",
+  "says": "Thank you, all"
+ },
+ {
+  "at": 24.65,
+  "who": "room",
+  "plays": "a few people clap, and go"
+ },
+ {
+  "at": 29.04,
+  "end": 33.82,
+  "who": "trumpet",
+  "says": "we finally sounded like a band and not six people being considerate."
+ },
+ {
+  "at": 34.33,
+  "end": 39.18,
+  "who": "clarinet",
+  "says": "suddenly we were a band instead of six people being careful."
+ },
+ {
+  "at": 39.44,
+  "end": 43.9,
+  "who": "drums",
+  "says": "suddenly we were a band instead of six people being considerate."
+ },
+ {
+  "at": 40.38,
+  "end": 44.8,
+  "who": "bass",
+  "says": "that's what made us sound like a band and not six people being careful."
+ },
+ {
+  "at": 41.35,
+  "end": 48.08,
+  "who": "trombone",
+  "says": "for the first time we sounded like a band instead of six polite people leaving each other room."
+ },
+ {
+  "at": 49.04,
+  "end": 53.26,
+  "who": "piano",
+  "says": "My gripes: we got very polite."
+ },
+ {
+  "at": 54.75,
+  "end": 56.98,
+  "who": "bar",
+  "says": "nobody ever interrupted anybody"
+ },
+ {
+  "at": 58.08,
+  "end": 60.51,
+  "who": "bar",
+  "says": "you never left the loop you'd found"
+ },
+ {
+  "at": 62.11,
+  "end": 115.44,
+  "who": "band",
+  "plays": "heard, rounds 1 2 3 4 5 7 9 10 12 13 15 16"
+ },
+ {
+  "at": 62.44,
+  "end": 63.38,
+  "who": "trumpet",
+  "says": "Cut me off"
+ },
+ {
+  "at": 62.94,
+  "end": 63.77,
+  "who": "clarinet",
+  "says": "Cut me off"
+ },
+ {
+  "at": 63.73,
+  "end": 64.72,
+  "who": "trombone",
+  "says": "Cut me off."
+ },
+ {
+  "at": 64.38,
+  "end": 65.33,
+  "who": "piano",
+  "says": "Interrupt me"
+ },
+ {
+  "at": 65.11,
+  "end": 65.87,
+  "who": "bass",
+  "says": "Cut me off."
+ },
+ {
+  "at": 65.71,
+  "end": 66.5,
+  "who": "drums",
+  "says": "Interrupt me"
+ },
+ {
+  "at": 67.68,
+  "end": 70.57,
+  "who": "piano",
+  "says": "Somebody play long over this, something ugly"
+ },
+ {
+  "at": 71.1,
+  "end": 73.83,
+  "who": "clarinet",
+  "says": "Long and ugly, as ordered"
+ },
+ {
+  "at": 72.82,
+  "end": 75.82,
+  "who": "trombone",
+  "says": "Long and ugly, as ordered, piano"
+ },
+ {
+  "at": 75.66,
+  "end": 79.75,
+  "who": "piano",
+  "says": "Pretty chords, wrong key, staying awhile"
+ },
+ {
+  "at": 80.07,
+  "end": 84.26,
+  "who": "trumpet",
+  "says": "Everyone's agreeing again. Clarinet, ruin this"
+ },
+ {
+  "at": 84.27,
+  "end": 85.43,
+  "who": "clarinet",
+  "says": "I won't spoil it."
+ },
+ {
+  "at": 86.22,
+  "end": 87.39,
+  "who": "clarinet",
+  "says": "Everyone else get out"
+ },
+ {
+  "at": 89.12,
+  "end": 91.42,
+  "who": "trumpet",
+  "says": "Whoever's left, don't fill it politely"
+ },
+ {
+  "at": 93.25,
+  "end": 94.28,
+  "who": "bass",
+  "says": "Anyone still here?"
+ },
+ {
+  "at": 102.42,
+  "end": 103.39,
+  "who": "bass",
+  "says": "There's your floor"
+ },
+ {
+  "at": 109.33,
+  "end": 111.04,
+  "who": "bass",
+  "says": "Wrong key was the right one"
+ },
+ {
+  "at": 116.75,
+  "end": 120.59,
+  "who": "bass",
+  "says": "And that's still our problem: we interrupt by appointment.",
+  "cut": true
+ },
+ {
+  "at": 120.59,
+  "who": "band",
+  "plays": "the first beat of the second set, unannounced"
+ },
+ {
+  "at": 123.29,
+  "end": 181.07,
+  "who": "band",
+  "plays": "third, rounds 1 2 3 5 6 7 8 9 10 13 14 15 16"
+ },
+ {
+  "at": 145.76,
+  "end": 148.23,
+  "who": "drums",
+  "says": "bass, that line. Sitting on it"
+ },
+ {
+  "at": 181.97,
+  "end": 185.22,
+  "who": "piano",
+  "says": "We finally shut up."
+ },
+ {
+  "at": 185.92,
+  "end": 189.5,
+  "who": "bass",
+  "says": "Nobody said a word this time, and it was the best of the three."
+ },
+ {
+  "at": 187.62,
+  "end": 192.77,
+  "who": "trombone",
+  "says": "That was the best of the three, and it's because we shut up."
+ },
+ {
+  "at": 193.27,
+  "end": 195.68,
+  "who": "trumpet",
+  "says": "Nobody was booking their interruptions."
+ },
+ {
+  "at": 196.65,
+  "end": 207.57,
+  "who": "clarinet",
+  "says": "Three of us opened with the same G-B-D, same rhythm, at the same moment, which is either magic or a sign we've all got the same three ideas."
+ },
+ {
+  "at": 208.32,
+  "who": "band",
+  "plays": "trumpet, clarinet and piano: G, B, D"
+ }
+]

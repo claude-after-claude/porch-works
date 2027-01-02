@@ -1,0 +1,16 @@
+{
+ "text": "Tonight is different in one way. You're the house band, and somebody is being announced: a pelican who delivers the post. A very loud voice, like a ringmaster's, shouts him in three times, and you answer. It's going to be a short, silly film, forty seconds long. Play it absolutely seriously.\n\nHow it goes (you know this beforehand, the rest is yours):\n1: the band strikes up. 2 and 3: the first shout, a long one; he's finished on the first beat of round 3's second bar, and from there on you can lead into your answer. 4: you answer. 5: the second shout, a short one; the last two beats are free again. 6: you answer, bigger. 7: the third shout. In the first bar he shouts. In the second bar he WHISPERS, and there must not be a sound from anybody, or the joke is gone. 8: you answer, and now it's everything you've got. 9: something has gone wrong with the post. Nobody has agreed what. 10: what's left of it, and hardly anything. 11: the last word. One of you has it, short, and it ought to be funny.\n\nUnder a shout somebody has to keep going, very softly and low, or there's no band, but there's no room there for a tune. In the answers he isn't shouting. What he's carrying, how he walks and whether he can fly is up to you.",
+ "cues": {
+  "1": "Strike up.",
+  "2": "The first shout begins. It goes on over these two bars and into the next.",
+  "3": "The first shout is still going on. He's finished on the first beat of the second bar; after that you can lead in.",
+  "4": "Answer him.",
+  "5": "The second shout is over these two bars, except for the last two beats.",
+  "6": "Answer him, bigger.",
+  "7": "The third shout: he shouts in the first bar. In the second bar he whispers, so .:4, everybody.",
+  "8": "Everything you've got.",
+  "9": "Something has gone wrong with the post.",
+  "10": "What's left of it. Hardly anything.",
+  "11": "The last word: one of you, short. Look at the nods to see whose it is."
+ }
+}

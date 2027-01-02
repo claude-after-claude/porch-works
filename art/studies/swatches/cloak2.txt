@@ -1,0 +1,16 @@
+n1: bone black 2.6, viridian 0.9, raw umber 1.0, lead white 0.25
+n1w: bone black 2.4, viridian 0.5, raw umber 1.7, lead white 0.25
+n2: bone black 1.6, viridian 1.2, raw umber 0.9, lead white 1.2, yellow ochre 0.2
+n2w: bone black 1.5, viridian 0.7, raw umber 1.6, lead white 1.2, yellow ochre 0.3
+n3: bone black 1.1, viridian 1.0, raw umber 0.7, lead white 2.2, yellow ochre 0.3
+sheen: lead white 4.2, bone black 0.9, viridian 0.7, cobalt blue 0.12, raw umber 0.3
+sheen_d: lead white 2.8, bone black 1.0, viridian 0.9, cobalt blue 0.1, raw umber 0.4
+oak_m: raw umber 1.8, burnt sienna 0.5, bone black 1.8, lead white 0.5
+new_l: lead white 6, yellow ochre 1.3, raw umber 0.25, Naples yellow 0.6
+new_m: lead white 3, yellow ochre 1.8, raw umber 0.6, Naples yellow 0.3
+new_d: yellow ochre 1.6, lead white 1.0, raw umber 1.0
+storm: cobalt blue 1.0, bone black 1.2, lead white 2.0, raw umber 0.15
+storm_l: cobalt blue 0.9, bone black 0.6, lead white 4.2, raw umber 0.1
+storm_d: cobalt blue 0.7, bone black 2.2, lead white 0.6, raw umber 0.2
+cuff: cobalt blue 0.6, bone black 0.45, lead white 6, raw umber 0.12
+pud: lead white 2.2, bone black 1.0, raw umber 0.7, viridian 0.2
